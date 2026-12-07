@@ -67,6 +67,7 @@
         <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#screenshots">Screenshots</a>
         <a href="#why">Why</a>
         <a href="#light">Lightweight</a>
         <a href="#status">Status</a>
@@ -97,11 +98,42 @@
         </div>
         <figure class="hero-shot">
           <picture>
-            <source srcset="/assets/img/desktop-1280.webp" type="image/webp">
-            <img src="/assets/img/desktop-1280.png" width="1280" height="800" alt="The current Gooseberry OS development desktop: a dark green abstract wallpaper, a top panel with the clock, and the dock with Files, Terminal, the web browser and Trash.">
+            <source srcset="/assets/img/desktop-1280.webp 1280w, /assets/img/desktop-1920.webp 1920w" sizes="(min-width: 1000px) 50vw, 100vw" type="image/webp">
+            <img src="/assets/img/desktop-1280.png" width="1280" height="720" alt="The Gooseberry OS desktop in light mode: the Files window showing the home folder and a terminal, on a soft green wallpaper, with the black top bar and the slim dark dock on the left with Files, Terminal, the web browser and Trash.">
           </picture>
-          <figcaption>The development desktop today, captured by our automated test in a virtual machine.</figcaption>
+          <figcaption>The development desktop today, captured by our automated tests in a virtual machine. Desktop: <a href="https://lab.slitaz.org/cocon/">Cocon</a>.</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section alt">
+      <div class="wrap">
+        <h2>Screenshots</h2>
+        <p class="section-lead">From power on to the desktop. Every picture is a real session, captured by our automated tests in a virtual machine.</p>
+        <div class="gallery">
+          <figure class="wide">
+            <picture>
+              <source srcset="/assets/img/shot-dark-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-dark-1280.png" width="1280" height="720" loading="lazy" alt="Gooseberry OS in dark mode: the Files window and a terminal on a dark green wallpaper, with the black top bar and the slim dock on the left.">
+            </picture>
+            <figcaption><strong>Dark mode.</strong> One switch turns the windows, the wallpaper and the window borders dark.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-splash-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-splash-1280.png" width="1280" height="800" loading="lazy" alt="The boot screen: the gooseberry logo in the middle of a black screen with a thin progress bar below it.">
+            </picture>
+            <figcaption><strong>Boot splash.</strong> The logo and a thin progress bar, then straight to the login screen.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-login-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-login-1280.png" width="1280" height="800" loading="lazy" alt="The login screen: a large clock and date above a white card with the user's initial, the user name and the password field.">
+            </picture>
+            <figcaption><strong>Login.</strong> The Cocon login screen with the Gooseberry accent.</figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note">The desktop is <a href="https://lab.slitaz.org/cocon/">Cocon</a>, by Christophe Lincoln and the SliTaz contributors, with Gooseberry’s theme and settings.</p>
       </div>
     </section>
 
@@ -119,8 +151,8 @@
             <p>Built on Debian 13 “trixie” with Debian’s own packages and kernel, so you get Debian’s stability and security updates. Gooseberry only adds packages on top.</p>
           </article>
           <article class="card">
-            <h3>A modern look <span class="tag">planned</span></h3>
-            <p>GNOME’s Adwaita style and Cantarell font, a dock on the left like Ubuntu to save vertical space, and soft transparency with blur and shadows.</p>
+            <h3>A modern look</h3>
+            <p>GNOME’s Adwaita style and Cantarell font, a dark top bar and a slim dock on the left, light and dark mode, and soft transparency and shadows.</p>
           </article>
           <article class="card">
             <h3>Private</h3>
@@ -164,24 +196,29 @@
             <h3 class="col-title ok">Works today</h3>
             <ul class="checks">
               <li>Cocon desktop packaged for Debian 13</li>
+              <li>Boot splash with the Gooseberry logo, straight to the login screen</li>
               <li>Graphical login with a proper system session</li>
-              <li>Panel and dock</li>
+              <li>Dark top bar and a slim dock on the left</li>
+              <li>Light and dark mode, with a choice of accent colour</li>
+              <li>Transparency and shadows (compositor)</li>
+              <li>Tap to click and natural scrolling on by default</li>
+              <li>Three-finger swipes to switch desktops and open the app list</li>
               <li>File manager with “Open terminal here” and Trash</li>
               <li>Dock shows your default web browser</li>
               <li>Uses your system terminal</li>
               <li>Password prompts for admin tasks</li>
               <li>Screen lock and logout</li>
+              <li>Compressed swap in memory (zram)</li>
+              <li>A notification when updates are available</li>
             </ul>
           </div>
           <div class="col">
             <h3 class="col-title next">Planned</h3>
             <ul class="todo">
-              <li>Dock on the left, Ubuntu style</li>
-              <li>Transparency with blur and shadows</li>
-              <li>Adwaita look with light and dark mode</li>
+              <li>Overview of open windows, GNOME style</li>
+              <li>Blur behind panels on hardware graphics</li>
               <li>Wi-Fi through NetworkManager</li>
               <li>Welcome app to add optional features</li>
-              <li>Tap to click and natural scrolling on by default</li>
               <li>Install the desktop on any Debian 13 from our apt repository</li>
               <li>Installable ISO image</li>
             </ul>
@@ -203,7 +240,7 @@
         </details>
         <details>
           <summary>What is Cocon?</summary>
-          <p>Cocon is a lightweight GTK desktop written by Christophe Lincoln for SliTaz GNU/Linux and released under a BSD license. Gooseberry packages it for Debian and adds patches so it works well there. Gooseberry is not affiliated with SliTaz.</p>
+          <p><a href="https://lab.slitaz.org/cocon/">Cocon</a> is a lightweight GTK desktop written by Christophe Lincoln and other SliTaz contributors for SliTaz GNU/Linux, released under a BSD license. Its panel, dock, file manager, login screen and settings are what you see in the screenshots. Gooseberry packages it for Debian and adds patches so it works well there. Gooseberry is not affiliated with SliTaz.</p>
         </details>
         <details>
           <summary>Will I be able to keep my current Debian?</summary>
@@ -230,8 +267,8 @@
             <p>The base system: packages, kernel and security updates.</p>
           </li>
           <li>
-            <h3><a href="https://hg.slitaz.org/cocon">Cocon</a></h3>
-            <p>The desktop, by Christophe Lincoln for SliTaz GNU/Linux. BSD license.</p>
+            <h3><a href="https://lab.slitaz.org/cocon/">Cocon</a></h3>
+            <p>The desktop: panel, dock, file manager, login screen, settings and more, by Christophe Lincoln and the SliTaz contributors for SliTaz GNU/Linux. BSD license. Gooseberry adds Debian packaging and patches.</p>
           </li>
           <li>
             <h3><a href="https://openbox.org/">Openbox</a></h3>
@@ -239,7 +276,11 @@
           </li>
           <li>
             <h3><a href="https://github.com/yshui/picom">picom</a></h3>
-            <p>The compositor for transparency and shadows (planned). MIT and MPL-2.0.</p>
+            <p>The compositor for transparency and shadows. MIT and MPL-2.0.</p>
+          </li>
+          <li>
+            <h3><a href="https://gitlab.freedesktop.org/plymouth/plymouth">Plymouth</a></h3>
+            <p>The boot splash. GPL-2.0 or later.</p>
           </li>
           <li>
             <h3><a href="https://gitlab.gnome.org/GNOME/adwaita-icon-theme">Adwaita icon theme</a></h3>

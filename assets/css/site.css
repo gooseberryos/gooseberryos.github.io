@@ -194,6 +194,18 @@ p { margin: 0 0 1em; }
 }
 .hero-shot figcaption { margin-top: .9rem; font-size: .9rem; color: var(--text-muted); text-align: center; }
 
+/* Screenshot gallery */
+.gallery { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.gallery figure { margin: 0; }
+.gallery .wide { grid-column: 1 / -1; }
+.gallery img {
+  border-radius: var(--radius-lg); border: 1px solid var(--border);
+  box-shadow: var(--shadow); width: 100%; height: auto;
+}
+.gallery figcaption { margin-top: .75rem; font-size: .95rem; color: var(--text-muted); }
+.gallery figcaption strong { color: var(--text-strong); font-weight: 600; }
+.gallery-note { margin-top: 2rem; font-size: .92rem; color: var(--text-muted); }
+
 /* Sections */
 .section { padding: clamp(3.5rem, 2.5rem + 4vw, 6.5rem) 0; }
 .section.alt { background: var(--bg-alt); border-block: 1px solid var(--border); }
