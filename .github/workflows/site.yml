@@ -34,8 +34,7 @@ jobs:
       - name: Get the Nu HTML Checker (vnu)
         run: |
           mkdir -p tests/vendor
-          curl -fsSL -o /tmp/vnu.zip https://github.com/validator/validator/releases/download/latest/vnu.jar_latest.zip
-          unzip -j -o /tmp/vnu.zip dist/vnu.jar -d tests/vendor
+          curl -fsSL -o tests/vendor/vnu.jar https://github.com/validator/validator/releases/download/latest/vnu.jar
 
       - name: Run all checks
         run: STRICT=1 CHROME="$(command -v google-chrome)" tests/check.sh
