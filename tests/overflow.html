@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>overflow probe</title></head>
+<body>
+<!-- Loads the home page in a frame of the width given in the URL hash and writes
+     "RESULT width=W scroll=S" into the DOM for tests/check.sh (via --dump-dom). -->
+<pre id="out">RESULT pending</pre>
+<script>
+  var w = parseInt(location.hash.slice(1), 10) || 360;
+  var f = document.createElement('iframe');
+  f.style.width = w + 'px'; f.style.height = '900px'; f.style.border = '0';
+  f.src = '/';
+  f.onload = function () {
+    setTimeout(function () {
+      var d = f.contentDocument.documentElement;
+      document.getElementById('out').textContent =
+        'RESULT width=' + w + ' scroll=' + d.scrollWidth;
+    }, 500);
+  };
+  document.body.appendChild(f);
+</script>
+</body></html>

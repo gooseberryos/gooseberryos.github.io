@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gooseberry OS — a light, modern desktop on a Debian base</title>
+  <meta name="description" content="An early hobby project: a lightweight Debian 13 based system with the Cocon desktop. Idle session memory 177 MB, against 575–649 MB for GNOME 48.">
+  <link rel="canonical" href="https://gooseberryos.github.io/">
+  <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gooseberry OS">
+  <meta property="og:title" content="Gooseberry OS — a light, modern desktop on a Debian base">
+  <meta property="og:description" content="An early hobby project: a lightweight Debian 13 based system with the Cocon desktop.">
+  <meta property="og:url" content="https://gooseberryos.github.io/">
+  <meta property="og:image" content="https://gooseberryos.github.io/assets/img/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Gooseberry OS logo, a green gooseberry, with the tagline: a light, modern desktop on a Debian base.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/Cantarell-VF.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Gooseberry OS",
+    "applicationCategory": "OperatingSystem",
+    "operatingSystem": "Linux (based on Debian 13)",
+    "description": "An early hobby project: a lightweight Debian 13 based system with the Cocon desktop.",
+    "url": "https://gooseberryos.github.io/",
+    "image": "https://gooseberryos.github.io/assets/img/social.png",
+    "softwareVersion": "In development",
+    "isAccessibleForFree": true,
+    "codeRepository": "https://github.com/gooseberryos"
+  }
+  </script>
+  <script>
+    /* Apply the saved theme before first paint to avoid a flash. */
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Gooseberry OS home">
+        <img src="/assets/img/logo.svg" width="36" height="36" alt="">
+        <span class="wordmark">Gooseberry <span>OS</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#why">Why</a>
+        <a href="#light">Lightweight</a>
+        <a href="#status">Status</a>
+        <a href="#faq">FAQ</a>
+        <a href="#credits">Credits</a>
+        <a class="gh" href="https://github.com/gooseberryos">GitHub</a>
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme">
+          <svg class="sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+          <svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="pill"><span class="dot" aria-hidden="true"></span>Early hobby project · in development</p>
+          <h1>A light, modern desktop on a&nbsp;Debian&nbsp;base.</h1>
+          <p class="lead">Gooseberry OS pairs a stable Debian 13 system with the Cocon desktop, keeps only what you need, and aims to look as good as the big desktops while using a fraction of their memory.</p>
+          <div class="cta">
+            <a class="btn primary" href="https://github.com/gooseberryos">Follow on GitHub</a>
+            <a class="btn ghost" href="#status">What works today</a>
+          </div>
+          <p class="fine">No download yet. Nothing here is ready for daily use.</p>
+        </div>
+        <figure class="hero-shot">
+          <picture>
+            <source srcset="/assets/img/desktop-1280.webp" type="image/webp">
+            <img src="/assets/img/desktop-1280.png" width="1280" height="800" alt="The current Gooseberry OS development desktop: a dark green abstract wallpaper, a top panel with the clock, and the dock with Files, Terminal, the web browser and Trash.">
+          </picture>
+          <figcaption>The development desktop today, captured by our automated test in a virtual machine.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="why" class="section">
+      <div class="wrap">
+        <h2>Why Gooseberry</h2>
+        <p class="section-lead">Small like the fruit, with everything inside that matters.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Light by design</h3>
+            <p>A small set of fast, native programs. Extras like printing, Bluetooth or file indexing will be offered on first start instead of running in the background on every machine.</p>
+          </article>
+          <article class="card">
+            <h3>Debian underneath</h3>
+            <p>Built on Debian 13 “trixie” with Debian’s own packages and kernel, so you get Debian’s stability and security updates. Gooseberry only adds packages on top.</p>
+          </article>
+          <article class="card">
+            <h3>A modern look <span class="tag">planned</span></h3>
+            <p>GNOME’s Adwaita style and Cantarell font, a dock on the left like Ubuntu to save vertical space, and soft transparency with blur and shadows.</p>
+          </article>
+          <article class="card">
+            <h3>Private</h3>
+            <p>No telemetry, no accounts. This website has no trackers and no cookies, and serves its own fonts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="light" class="section alt">
+      <div class="wrap">
+        <h2>Measured, not guessed</h2>
+        <p class="section-lead">Idle memory of the whole desktop session, including the display server.</p>
+        <div class="bars" role="table" aria-label="Idle desktop session memory">
+          <div class="bar-row" role="row">
+            <span class="bar-label" role="rowheader">Cocon (Gooseberry’s desktop)</span>
+            <span class="bar" role="cell" style="--v:177"><span class="bar-fill"></span><span class="bar-val">177 MB</span></span>
+          </div>
+          <div class="bar-row" role="row">
+            <span class="bar-label" role="rowheader">GNOME 48 on Wayland</span>
+            <span class="bar muted" role="cell" style="--v:649"><span class="bar-fill"></span><span class="bar-val">575–649 MB</span></span>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat"><span class="num">430 MB</span><span class="cap">RAM used by the whole system with Cocon</span></div>
+          <div class="stat"><span class="num">857–930 MB</span><span class="cap">RAM used by the whole system with GNOME 48</span></div>
+        </div>
+        <details class="method">
+          <summary>How we measured</summary>
+          <p>Debian 13 virtual machine (KVM, 4 GB RAM), 7 December 2026. Each desktop was started from a fresh boot with automatic login, then left idle for two minutes. Session memory is the sum of PSS (proportional set size, which counts shared memory only once) of all processes of the user plus the X server. GNOME was measured twice; both results are shown as a range. Cocon was measured on a system without GNOME installed. On the same system with GNOME’s packages installed, GNOME’s background services also start in the Cocon session and it used 326 MB; Gooseberry does not install those services by default.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="status" class="section">
+      <div class="wrap">
+        <h2>Where it stands</h2>
+        <p class="section-lead">Every item under “Works today” is checked by an automated test in a virtual machine on each build.</p>
+        <div class="columns">
+          <div class="col">
+            <h3 class="col-title ok">Works today</h3>
+            <ul class="checks">
+              <li>Cocon desktop packaged for Debian 13</li>
+              <li>Graphical login with a proper system session</li>
+              <li>Panel and dock</li>
+              <li>File manager with “Open terminal here” and Trash</li>
+              <li>Dock shows your default web browser</li>
+              <li>Uses your system terminal</li>
+              <li>Password prompts for admin tasks</li>
+              <li>Screen lock and logout</li>
+            </ul>
+          </div>
+          <div class="col">
+            <h3 class="col-title next">Planned</h3>
+            <ul class="todo">
+              <li>Dock on the left, Ubuntu style</li>
+              <li>Transparency with blur and shadows</li>
+              <li>Adwaita look with light and dark mode</li>
+              <li>Wi-Fi through NetworkManager</li>
+              <li>Welcome app to add optional features</li>
+              <li>Tap to click and natural scrolling on by default</li>
+              <li>Install the desktop on any Debian 13 from our apt repository</li>
+              <li>Installable ISO image</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section alt">
+      <div class="wrap narrow">
+        <h2>Questions</h2>
+        <details>
+          <summary>Can I use it today?</summary>
+          <p>Not yet. Gooseberry OS is an early hobby project. There is no download and no installer yet. Follow the project on GitHub to see progress.</p>
+        </details>
+        <details>
+          <summary>Is this Debian?</summary>
+          <p>Gooseberry OS is based on Debian and uses Debian’s packages, but it is an independent project. It is not made, endorsed or supported by the Debian project.</p>
+        </details>
+        <details>
+          <summary>What is Cocon?</summary>
+          <p>Cocon is a lightweight GTK desktop written by Christophe Lincoln for SliTaz GNU/Linux and released under a BSD license. Gooseberry packages it for Debian and adds patches so it works well there. Gooseberry is not affiliated with SliTaz.</p>
+        </details>
+        <details>
+          <summary>Will I be able to keep my current Debian?</summary>
+          <p>That is the plan. The Gooseberry desktop will be installable from an apt repository on an existing Debian 13 system, as an extra session next to your current desktop, without renaming or rebranding your system.</p>
+        </details>
+        <details>
+          <summary>Does it collect data?</summary>
+          <p>No. Gooseberry OS has no telemetry. This website has no analytics, no cookies and no third-party requests.</p>
+        </details>
+        <details>
+          <summary>How can I help?</summary>
+          <p>Watch the repositories on GitHub, try things as they land, and open issues. Translations will be welcome once there is something to translate.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="credits" class="section">
+      <div class="wrap">
+        <h2>Credits</h2>
+        <p class="section-lead">Gooseberry OS stands on the work of these free software projects.</p>
+        <ul class="credits">
+          <li>
+            <h3><a href="https://www.debian.org/">Debian</a></h3>
+            <p>The base system: packages, kernel and security updates.</p>
+          </li>
+          <li>
+            <h3><a href="https://hg.slitaz.org/cocon">Cocon</a></h3>
+            <p>The desktop, by Christophe Lincoln for SliTaz GNU/Linux. BSD license.</p>
+          </li>
+          <li>
+            <h3><a href="https://openbox.org/">Openbox</a></h3>
+            <p>The window manager. GPL-2.0 or later.</p>
+          </li>
+          <li>
+            <h3><a href="https://github.com/yshui/picom">picom</a></h3>
+            <p>The compositor for transparency and shadows (planned). MIT and MPL-2.0.</p>
+          </li>
+          <li>
+            <h3><a href="https://gitlab.gnome.org/GNOME/adwaita-icon-theme">Adwaita icon theme</a></h3>
+            <p>Icons, from the GNOME project. CC BY-SA 3.0 or LGPL-3, and CC BY-SA 4.0.</p>
+          </li>
+          <li>
+            <h3><a href="https://gitlab.gnome.org/GNOME/cantarell-fonts">Cantarell</a></h3>
+            <p>The typeface of the desktop and this website. SIL Open Font License 1.1.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand small" href="/">
+          <img src="/assets/img/logo.svg" width="28" height="28" alt="">
+          <span class="wordmark">Gooseberry <span>OS</span></span>
+        </a>
+        <p>An independent hobby project. Not affiliated with or endorsed by Debian or SliTaz.</p>
+      </div>
+      <div class="legal">
+        <p>Debian is a registered trademark owned by Software in the Public Interest, Inc.</p>
+        <p>Cantarell font: SIL Open Font License 1.1 (<a href="/assets/fonts/OFL.txt">license</a>).</p>
+        <p>© 2026 Gooseberry OS contributors.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

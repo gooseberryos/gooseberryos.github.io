@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Gooseberry OS</title>
+  <!-- Small-size symbol, drawn for 16-32 px: fills the square, bold veins. -->
+  <defs>
+    <radialGradient id="b" cx="0.36" cy="0.34" r="0.8">
+      <stop offset="0" stop-color="#c8ef9c"/>
+      <stop offset="0.45" stop-color="#7cc95a"/>
+      <stop offset="1" stop-color="#2f7432"/>
+    </radialGradient>
+    <clipPath id="c"><ellipse cx="16" cy="17.5" rx="12.5" ry="13.5"/></clipPath>
+  </defs>
+  <ellipse cx="16" cy="17.5" rx="12.5" ry="13.5" fill="url(#b)"/>
+  <g clip-path="url(#c)" fill="none" stroke="#efffd9" stroke-opacity="0.75" stroke-width="1.3" stroke-linecap="round">
+    <path d="M16 7 L16 26.5"/>
+    <path d="M15.4 7 C 11 11, 9.6 18, 11.2 25"/>
+    <path d="M16.6 7 C 21 11, 22.4 18, 20.8 25"/>
+  </g>
+  <ellipse cx="11" cy="11.5" rx="3.2" ry="1.7" transform="rotate(-38 11 11.5)" fill="#fff" fill-opacity="0.7"/>
+  <path d="M16 4.8 L13.6 1.2 L16.6 3.6 L19.4 1.6 L17.2 4.8 Z" fill="#6b4220"/>
+  <ellipse cx="16" cy="4.8" rx="2" ry="1.3" fill="#6b4220"/>
+</svg>
