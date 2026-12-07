@@ -71,6 +71,7 @@
         <a href="#why">Why</a>
         <a href="#light">Lightweight</a>
         <a href="#status">Status</a>
+        <a href="#install">Install</a>
         <a href="#faq">FAQ</a>
         <a href="#credits">Credits</a>
         <a class="gh" href="https://github.com/gooseberryos">GitHub</a>
@@ -94,7 +95,7 @@
             <a class="btn primary" href="https://github.com/gooseberryos">Follow on GitHub</a>
             <a class="btn ghost" href="#status">What works today</a>
           </div>
-          <p class="fine">No download yet. Nothing here is ready for daily use.</p>
+          <p class="fine">A preview of the desktop is <a href="#install">installable on Debian 13</a>. Nothing here is ready for daily use.</p>
         </div>
         <figure class="hero-shot">
           <picture>
@@ -210,6 +211,7 @@
               <li>Screen lock and logout</li>
               <li>Compressed swap in memory (zram)</li>
               <li>A notification when updates are available</li>
+              <li>Install on Debian 13 from our signed apt repository</li>
             </ul>
           </div>
           <div class="col">
@@ -219,7 +221,6 @@
               <li>Blur behind panels on hardware graphics</li>
               <li>Wi-Fi through NetworkManager</li>
               <li>Welcome app to add optional features</li>
-              <li>Install the desktop on any Debian 13 from our apt repository</li>
               <li>Installable ISO image</li>
             </ul>
           </div>
@@ -227,12 +228,42 @@
       </div>
     </section>
 
-    <section id="faq" class="section alt">
+    <section id="install" class="section alt">
+      <div class="wrap narrow">
+        <h2>Try it on Debian 13</h2>
+        <p>The desktop packages are in a signed apt repository for Debian 13 “trixie” on 64-bit PCs (amd64). They are a preview: try them in a virtual machine or on a spare computer first.</p>
+        <p>Add the repository and its signing key, then install the desktop:</p>
+<pre class="code"><code>sudo apt install curl
+sudo curl -fsSLo /usr/share/keyrings/gooseberry-archive-keyring.asc \
+  https://gooseberryos.github.io/apt/gooseberry-archive-keyring.asc
+printf '%s\n' 'Types: deb' 'URIs: https://gooseberryos.github.io/apt' \
+  'Suites: trixie' 'Components: main' \
+  'Signed-By: /usr/share/keyrings/gooseberry-archive-keyring.asc' \
+  | sudo tee /etc/apt/sources.list.d/gooseberry.sources
+sudo apt update
+sudo apt install gooseberry-desktop</code></pre>
+        <p>Then log out and choose the <strong>Cocon Desktop</strong> session on your login screen.</p>
+        <p>Signing key fingerprint: <code class="fpr">1199 C23A D5B7 8F80 5390 7EA0 91F5 0419 C0C5 8D3F</code></p>
+        <details>
+          <summary>What else changes on the system</summary>
+          <ul>
+            <li><strong>Boot splash:</strong> the Gooseberry logo at start-up and shutdown (Plymouth), and “quiet splash” on the kernel command line. To keep your current boot screen, install with <code>sudo apt install gooseberry-desktop gooseberry-boot-</code></li>
+            <li><strong>Compressed swap in memory</strong> (zram) for the whole system.</li>
+            <li><strong>Touchpads</strong> in X11 sessions: tap to click and natural scrolling.</li>
+            <li><strong>Defaults in other X11 desktops:</strong> the Gooseberry GTK theme, the Cantarell font and the settings in /etc/xdg/gooseberry, unless a desktop or user sets its own.</li>
+            <li><strong>A daily check for updates</strong> that shows a notification when packages can be upgraded.</li>
+          </ul>
+          <p>To remove everything: <code>sudo apt purge gooseberry-desktop gooseberry-settings gooseberry-theme gooseberry-boot cocon</code></p>
+        </details>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
       <div class="wrap narrow">
         <h2>Questions</h2>
         <details>
           <summary>Can I use it today?</summary>
-          <p>Not yet. Gooseberry OS is an early hobby project. There is no download and no installer yet. Follow the project on GitHub to see progress.</p>
+          <p>As a preview. Gooseberry OS is an early hobby project. You can <a href="#install">install the desktop on Debian 13</a> from our apt repository; there is no ISO image or installer yet. Follow the project on GitHub to see progress.</p>
         </details>
         <details>
           <summary>Is this Debian?</summary>
@@ -244,7 +275,7 @@
         </details>
         <details>
           <summary>Will I be able to keep my current Debian?</summary>
-          <p>That is the plan. The Gooseberry desktop will be installable from an apt repository on an existing Debian 13 system, as an extra session next to your current desktop, without renaming or rebranding your system.</p>
+          <p>Yes. The <a href="#install">Gooseberry packages</a> add Cocon as an extra session next to your current desktop and do not rename your system. A few system-wide defaults change; the install section lists them.</p>
         </details>
         <details>
           <summary>Does it collect data?</summary>
@@ -257,7 +288,7 @@
       </div>
     </section>
 
-    <section id="credits" class="section">
+    <section id="credits" class="section alt">
       <div class="wrap">
         <h2>Credits</h2>
         <p class="section-lead">Gooseberry OS stands on the work of these free software projects.</p>

@@ -299,3 +299,11 @@ details p { color: var(--text); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* install commands */
+pre.code { margin: 1rem 0 1.25rem; padding: 1rem 1.1rem; overflow-x: auto; border-radius: 12px;
+  background: #11161a; color: #e6ece8; border: 1px solid var(--border); font-size: .88rem; line-height: 1.55; }
+pre.code code, code.fpr { font-family: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace; }
+code.fpr { overflow-wrap: anywhere; }
+#install details ul { margin: .5rem 0 1rem; padding-left: 1.2rem; }
+#install details li { margin: .35rem 0; }

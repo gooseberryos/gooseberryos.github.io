@@ -1,0 +1,128 @@
+Package: cocon
+Architecture: amd64
+Version: 0~hg20261205.r232-11
+Priority: optional
+Section: x11
+Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
+Installed-Size: 2508
+Depends: libasound2t64 (>= 1.0.16), libavcodec61 (>= 7:7.1.6), libavformat61 (>= 7:7.1.6), libavutil59 (>= 7:7.1.6), libc6 (>= 2.38), libcairo2 (>= 1.10.0), libcrypt1 (>= 1:4.1.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.76.0), libgtk-3-0t64 (>= 3.21.5), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.20.0), libpangocairo-1.0-0 (>= 1.14.0), libswresample5 (>= 7:7.1.6), libswscale8 (>= 7:7.1.6), libx11-6 (>= 2:1.2.99.901), libxext6, libxft2 (>> 2.1.1), libxi6 (>= 2:1.8), libxrandr2 (>= 2:1.5.0), libxss1, libxtst6 (>= 2:1.2.5), openbox, dbus-x11, xauth, gvfs, xserver-xorg | xorg
+Recommends: obconf, hicolor-icon-theme, xinput, gnome-terminal | x-terminal-emulator, lxpolkit, libpam-systemd, sudo | doas
+Filename: pool/main/c/cocon/cocon_0~hg20261205.r232-11_amd64.deb
+Size: 897792
+MD5sum: 0ac28a4f865f118c1c4ffe86b8787091
+SHA1: f8ad43444fcc51a92b5dbc47de4d3d8ecf1fd1c6
+SHA256: 2136901fde70cf957824aa50bb927893f43827a0ce42a6e731358d486e9faec6
+SHA512: dbfba961e993efcb2ac9455ebf915374ead3a10f56146a73b454544e2ea42932e7e0b99fa9bdb8a8f348b16dbd39b4007592c4374e82c28a58a9fd1d2f94bac9
+Homepage: https://lab.slitaz.org/cocon/
+Description: light GTK3 desktop of SliTaz (unofficial build)
+ Cocon is a small desktop built on Openbox: a top panel, a dock, a
+ fullscreen app menu, quick settings, a file manager that draws the
+ desktop, and small tools (text editor, image viewer, media player,
+ system monitor, screenshot, SSH remote, preferences).
+ .
+ It adds a "Cocon Desktop" X11 session to the login manager, next to
+ existing desktops, and ships the Cocon login manager (cocon-dm, not
+ enabled by default), the screen locker (cocon-lock) and the admin
+ password dialog (cocon-su).
+ .
+ This is an unofficial Debian build.
+
+Package: gooseberry-boot
+Architecture: all
+Version: 0.1.3
+Priority: optional
+Section: x11
+Source: gooseberry-desktop
+Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
+Installed-Size: 45
+Depends: plymouth, plymouth-themes, initramfs-tools
+Filename: pool/main/g/gooseberry-desktop/gooseberry-boot_0.1.3_all.deb
+Size: 20356
+MD5sum: ebd2a48aac07ffe4bea403f68ea4eb6f
+SHA1: 3f33ca27eccd3626989d8739cd60cb9be23b53a5
+SHA256: c3af50f2fe21eb1c666a4c0ae99d4f73fa3a8509f7c9c67061cc7d39b82402d5
+SHA512: 5d016dab578264efad6dde60a23bf5fb75f97c35abf028426c600e0df84b54d37fb652fed3d1a7bee3939199ab611e313da2b9ede806a06b2bb5ec9627e4b9dc
+Homepage: https://gooseberryos.github.io/
+Description: Gooseberry OS boot splash
+ The Gooseberry OS logo with a thin progress bar on black while the
+ system starts (Plymouth theme "gooseberry", two-step plugin), and the
+ same logo without the bar at shutdown. Disk encryption passwords are
+ asked below the logo.
+ .
+ Adds "quiet splash" to the kernel command line through
+ /etc/default/grub.d and makes the theme the Plymouth default. The
+ initramfs and GRUB configuration are updated on install and removal.
+
+Package: gooseberry-desktop
+Architecture: all
+Version: 0.1.3
+Priority: optional
+Section: x11
+Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
+Installed-Size: 10
+Depends: cocon (>= 0~hg20261205.r232-10), gooseberry-settings (= 0.1.3), gooseberry-theme (= 0.1.3)
+Recommends: gooseberry-boot (= 0.1.3), libgl1-mesa-dri
+Filename: pool/main/g/gooseberry-desktop/gooseberry-desktop_0.1.3_all.deb
+Size: 3220
+MD5sum: 674b7e1facbdee6a89285fd1cd4478a2
+SHA1: e2c562945281058db34221248bceb7a6edd56280
+SHA256: 320a16ad4ace42aeb0c048eaea16d95ab6645d17f6b110ffbcb3f36810b0750d
+SHA512: 55ec15c33e49d1c725eeda980d4ee1cc649142f1f94f515eaac9f8c41611ec2170fd7aef60d2a4b32e44d67f08ea36bf98021fb9f8d728c394b759aef7c055a5
+Homepage: https://gooseberryos.github.io/
+Description: Gooseberry OS desktop
+ Gooseberry OS is a light, modern desktop on a Debian base. This
+ metapackage installs the Cocon desktop with the Gooseberry settings
+ and theme.
+
+Package: gooseberry-settings
+Architecture: all
+Version: 0.1.3
+Priority: optional
+Section: x11
+Source: gooseberry-desktop
+Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
+Installed-Size: 75
+Depends: cocon (>= 0~hg20261205.r232-10), gooseberry-theme (= 0.1.3), fonts-cantarell, adwaita-icon-theme, picom, xserver-xorg-input-libinput, zram-tools, libnotify-bin, init-system-helpers (>= 1.52)
+Filename: pool/main/g/gooseberry-desktop/gooseberry-settings_0.1.3_all.deb
+Size: 13864
+MD5sum: 6a7eb9724a35b775630d6e8f0ad2ee1e
+SHA1: 6fca821370c7d2038494526a019f6737e1d892ce
+SHA256: dbd3aa01efb81f296b599d9f802d95e5f93f37e53a5db27f2234fcbbee24dde3
+SHA512: 94333fc7037c116e605157800dfd66e60eefe61096f92ee71553375fb1ca7d2e694b1e647e997d243d125c0201218dada70214869e4b4db66765e5a4d9208ee1
+Homepage: https://gooseberryos.github.io/
+Description: Gooseberry OS default settings
+ The default settings of the Gooseberry OS desktop:
+  - GTK theme Gooseberry (Adwaita with the berry accent), Adwaita icons
+    and cursor, Cantarell font, light and dark modes;
+  - the dock on the left;
+  - picom with blur, shadows and rounded corners (xrender when OpenGL
+    is not available);
+  - tap to click and natural scrolling on touchpads;
+  - compressed swap in RAM (zram);
+  - a notification when package updates are available (systemd user
+    timer, no daemon).
+ .
+ Defaults of other packages live in /etc/xdg/gooseberry, which comes
+ first in XDG_CONFIG_DIRS; no file of another package is changed.
+
+Package: gooseberry-theme
+Architecture: all
+Version: 0.1.3
+Priority: optional
+Section: x11
+Source: gooseberry-desktop
+Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
+Installed-Size: 156
+Depends: gnome-themes-extra
+Filename: pool/main/g/gooseberry-desktop/gooseberry-theme_0.1.3_all.deb
+Size: 102688
+MD5sum: 8ee4c8f9cf2aa9cde57c77665ff9f538
+SHA1: 6aa87a8c7491bad543d9297be2e09893062c95bd
+SHA256: 4204a585008d21102e9cec7c38a01118b5165ec2039f13104a3eaf598b6ca4d0
+SHA512: d3a5063f2534bc5ad8b2ba9336cd6cb74ce9fdb795897b0ef2202160dab02cd7ce40de331b17a7b199c0a947984eae6c7b27e26c8f37a2f0681d4aee9bf0e432
+Homepage: https://gooseberryos.github.io/
+Description: Gooseberry OS theme and wallpapers
+ Light and dark themes of Gooseberry OS: GTK 3 Adwaita with the berry
+ accent, plain Adwaita for GTK 2, and matching Openbox window themes.
+ Also the default light and dark wallpapers.
+

@@ -31,3 +31,22 @@ settings, set Pages → Source to "GitHub Actions".
 
 Every number and every "works today" item must come from the automated VM tests in
 `gooseberry-tests`. Mark anything else as planned.
+
+## apt repository
+
+`apt/` is the signed apt repository for Debian 13 (suite `trixie`, component `main`, amd64),
+served at <https://gooseberryos.github.io/apt>. Rebuild it from the newest tested packages of
+`../cocon/dist` and `../gooseberry-desktop/dist`:
+
+```sh
+scripts/build-apt-repo.sh
+```
+
+The signing key (`apt/gooseberry-archive-keyring.asc`, fingerprint
+`1199C23AD5B78F8053907EA091F50419C0C58D3F`) lives in `../apt-signing`, outside every git
+repository. Never commit the private key. Before publishing, install from the repository in a VM:
+
+```sh
+python3 -m http.server 8931 --bind 127.0.0.1 &      # in this directory
+APT_REPO=http://10.0.2.2:8931/apt ../gooseberry-tests/run.sh --desktop
+```

@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Mon, 07 Dec 2026 17:30:57 +0000
+Description: Gooseberry OS desktop packages for Debian 13
+Label: Gooseberry OS
+Origin: Gooseberry OS
+Suite: trixie
+MD5Sum:
+ 0575942b99b4835adb20295a10aeca98             6330 main/binary-amd64/Packages
+ aef461e781b422b153b920054795fc79             2829 main/binary-amd64/Packages.gz
+ c408804a35f7135178d529bc8ac8efdf             2828 main/binary-amd64/Packages.xz
+SHA1:
+ 973c2937be91dc73fb70adeb46babf8b6608b9f8             6330 main/binary-amd64/Packages
+ 56421072dbd337147e1616bb027df83f018bd56e             2829 main/binary-amd64/Packages.gz
+ 3e72ce734272b21d1ba3f960e2a0ebe4afd15ba8             2828 main/binary-amd64/Packages.xz
+SHA256:
+ 8aecf7e3a1fd333e7b60a183e4931588c38fa83cf7deaccc9304b17222054c44             6330 main/binary-amd64/Packages
+ ef83292aa671a93abc10ac423a88e7a3e9c527ba2650b353a2733da235691fbc             2829 main/binary-amd64/Packages.gz
+ c8386c969df9f4a3fa1c08d30127ba854bcbd46bf728f1e12a9d83e0e247412a             2828 main/binary-amd64/Packages.xz
+SHA512:
+ eaa8a4abfda06ae01a1ee5f2db78b766bd48ce63b73d90040f8f31a4d5d8e83e736b9a61910d91607efb53c7381bf4a73b12c82538b6c3842b64bcc0b1bb7c6a             6330 main/binary-amd64/Packages
+ 374446c752dd0b8ef59f119254c25f6eb8107f2bb6149d028e26fe1933fa74d830febe8462a72f846d8c714daab2f3ac2c2bfff20b10d576bcaf97e561c85b31             2829 main/binary-amd64/Packages.gz
+ 6336b2b66499d987e7701a5542ea996afc39721930ad25cbf1d5a3055c9bc4c7bfa34da42873a717c2be61b2e7c1657d476e9dcee0c0843afe848036d52a6312             2828 main/binary-amd64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQRmcI61bePgFOQfqCR9QQZwMWNPwUCaxbtUQAKCRCR9QQZwMWN
+P9mjAPsFXRbf3EBTg1m5ndn9iVtt+X9aykymdjVGdAV2j6XnXAEA9z5h8U1ySl+8
+YJhCUrxxyu5uA3A2ZmdkWiBFFkU8xAk=
+=dIxI
+-----END PGP SIGNATURE-----
