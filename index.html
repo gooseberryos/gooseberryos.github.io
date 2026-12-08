@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gooseberry OS — a light, modern desktop on a Debian base</title>
-  <meta name="description" content="An early hobby project: a lightweight Debian 13 based system with the Cocon desktop. Idle desktop session memory 204 MiB, against 630 MiB for GNOME 48.">
+  <meta name="description" content="An early hobby project: a lightweight Debian 13 based system with the Cocon desktop. Idle desktop session memory 193 MiB, against 630 MiB for GNOME 48.">
   <link rel="canonical" href="https://gooseberryos.github.io/">
   <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
@@ -177,7 +177,7 @@
         <div class="bars" role="table" aria-label="Idle desktop session memory">
           <div class="bar-row" role="row">
             <span class="bar-label" role="rowheader">Gooseberry (Cocon desktop)</span>
-            <span class="bar" role="cell" style="--v:204"><span class="bar-fill"></span><span class="bar-val">204 MiB</span></span>
+            <span class="bar" role="cell" style="--v:193"><span class="bar-fill"></span><span class="bar-val">193 MiB</span></span>
           </div>
           <div class="bar-row" role="row">
             <span class="bar-label" role="rowheader">GNOME 48 on Wayland</span>
@@ -185,13 +185,13 @@
           </div>
         </div>
         <div class="stats">
-          <div class="stat"><span class="num">470 MiB</span><span class="cap">RAM used by the whole system with Gooseberry</span></div>
+          <div class="stat"><span class="num">471 MiB</span><span class="cap">RAM used by the whole system with Gooseberry</span></div>
           <div class="stat"><span class="num">968 MiB</span><span class="cap">RAM used by the whole system with GNOME 48</span></div>
           <div class="stat"><span class="num">261 MiB</span><span class="cap">disk space the Gooseberry desktop adds, against 2.4 GiB for GNOME</span></div>
         </div>
         <details class="method">
           <summary>How we measured</summary>
-          <p>Debian 13 virtual machine (KVM, 4 GiB RAM, 2 CPUs), 8 December 2026. Each desktop got its own fresh VM with the same base packages and the same login manager (LightDM with automatic login), and was left idle for two minutes after login; the median of five samples, ten seconds apart, is shown. Gooseberry is the Cocon desktop with the current development versions of the Gooseberry packages (0.3.0) and their recommended packages; GNOME is Debian’s <code>gnome-core</code> with its recommended packages, on Wayland. Session memory is the sum of PSS (proportional set size, which counts shared memory only once) of all processes of the user plus the X server (for GNOME, Xwayland runs as the user and is included). RAM used is the memory the kernel cannot give back (MemTotal minus MemAvailable). The benchmark script is <a href="https://github.com/gooseberryos/gooseberry-tests">bench.sh in gooseberry-tests</a>.</p>
+          <p>Debian 13 virtual machine (KVM, 4 GiB RAM, 2 CPUs), 8 December 2026. Each desktop got its own fresh VM with the same base packages and the same login manager (LightDM with automatic login), and was left idle for two minutes after login; the median of five samples, ten seconds apart, is shown. Gooseberry is the Cocon desktop with the current development versions of the Gooseberry packages (0.3.1) and their recommended packages; GNOME is Debian’s <code>gnome-core</code> with its recommended packages, on Wayland. Session memory is the sum of PSS (proportional set size, which counts shared memory only once) of all processes of the user plus the X server (for GNOME, Xwayland runs as the user and is included). RAM used is the memory the kernel cannot give back (MemTotal minus MemAvailable). The benchmark script is <a href="https://github.com/gooseberryos/gooseberry-tests">bench.sh in gooseberry-tests</a>.</p>
         </details>
       </div>
     </section>
