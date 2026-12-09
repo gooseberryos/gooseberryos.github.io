@@ -113,6 +113,74 @@
         </ul>
         <p>After login, the installed system used about 360 MiB of memory in our 2 GB test machine, the whole system included. The <a href="/#light">lightweight section</a> on the home page compares the desktop session with GNOME.</p>
 
+        <h2 id="screenshots">A look around</h2>
+        <p>All pictures come from the automated tests of this release, in a virtual machine: nothing is edited.</p>
+        <div class="gallery post-gallery">
+          <figure>
+            <picture>
+              <source srcset="/assets/img/blog/alpha-boot-menu.webp" type="image/webp">
+              <img src="/assets/img/blog/alpha-boot-menu.png" width="1024" height="768" loading="lazy" alt="The Gooseberry OS 0.5.3 boot menu: the gooseberry logo above the entries Try or Install Gooseberry OS, safe graphics and Utilities, with a countdown, on the dark green wallpaper.">
+            </picture>
+            <figcaption><strong>Boot menu.</strong> The live system starts by itself after ten seconds.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/blog/alpha-installer.webp" type="image/webp">
+              <img src="/assets/img/blog/alpha-installer.png" width="1280" height="800" loading="lazy" alt="The Gooseberry OS installer on its welcome page: the steps on the left, a large gooseberry, the language choice and a green Next button.">
+            </picture>
+            <figcaption><strong>Installer.</strong> Calamares in the Gooseberry look: location, keyboard, partitions, user, done.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/blog/alpha-lock-screen.webp" type="image/webp">
+              <img src="/assets/img/blog/alpha-lock-screen.png" width="1280" height="720" loading="lazy" alt="The lock screen on the blurred wallpaper: the time, the date, the user’s initial and name, and a password field.">
+            </picture>
+            <figcaption><strong>Login and lock screens</strong> on the blurred wallpaper.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-apps-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-apps-1280.png" width="1280" height="720" loading="lazy" alt="The app grid on the dimmed wallpaper: a search field above the installed applications, with categories on the left.">
+            </picture>
+            <figcaption><strong>App grid.</strong> Super+A, with search and categories.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-quick-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-quick-1280.png" width="1280" height="720" loading="lazy" alt="The quick settings in dark mode, open from the top bar: dark mode switch, sound slider, network address, memory in use, and log out, restart and shut down buttons.">
+            </picture>
+            <figcaption><strong>Quick settings</strong> from the top bar.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-light-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-light-1280.png" width="1280" height="720" loading="lazy" alt="Gooseberry OS in light mode: the Files window showing a Documents folder, and the Text Editor showing a weekend trip plan, on a light green wallpaper.">
+            </picture>
+            <figcaption><strong>Light mode</strong> with Files and Text Editor.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-dark-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-dark-1280.png" width="1280" height="720" loading="lazy" alt="Gooseberry OS in dark mode: the Image Viewer showing a night sky, and a dark terminal listing the system: Cocon desktop, Gooseberry-Dark theme, Gooseberry icons and Cantarell font.">
+            </picture>
+            <figcaption><strong>Dark mode</strong> with Image Viewer and the terminal.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-browser-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-browser-1280.png" width="1280" height="720" loading="lazy" alt="GNOME Web showing the Gooseberry OS home page, and the Files window showing a Pictures folder, with the dock on the left.">
+            </picture>
+            <figcaption><strong>GNOME Web</strong>, the light default browser.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-welcome-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-welcome-1280.png" width="1280" height="720" loading="lazy" alt="The Welcome window on its look page: previews of the light, mixed and dark modes and eight accent colours.">
+            </picture>
+            <figcaption><strong>Welcome tour:</strong> pick light, mixed or dark and an accent colour.</figcaption>
+          </figure>
+        </div>
+
         <h2>Built on Cocon, from SliTaz</h2>
         <p>The desktop you see is <a href="https://lab.slitaz.org/cocon/">Cocon</a>, a lightweight GTK desktop written by Christophe Lincoln and the other contributors of <a href="https://www.slitaz.org/">SliTaz GNU/Linux</a>, a small and fast independent distribution. Its panel, dock, overview and app grid, file manager, login screen and settings come from Cocon, released under a BSD license. Gooseberry OS packages Cocon for Debian, adds patches so it fits a Debian system and the GNOME-like flow, and brings its own theme and settings. Our thanks go to the SliTaz developers: without their work this release would not exist.</p>
         <p>Gooseberry OS is an independent project, not affiliated with or endorsed by SliTaz. Problems found in Gooseberry OS should be reported to us, not to SliTaz.</p>

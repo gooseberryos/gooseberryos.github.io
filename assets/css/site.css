@@ -356,3 +356,6 @@ code.fpr { overflow-wrap: anywhere; }
 .post-list h2 a { color: var(--text-strong); text-decoration: none; }
 .post-list h2 a:hover { color: var(--accent); }
 .post-list p:last-child { margin: 0; }
+.post-gallery { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1.25rem; margin: 1.5rem 0 1rem; }
+.post-gallery figcaption { font-size: .88rem; }
+.post-gallery img { aspect-ratio: 16 / 10; object-fit: cover; }
