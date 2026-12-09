@@ -220,16 +220,21 @@
               <li>Compressed swap in memory (zram)</li>
               <li>A notification when updates are available</li>
               <li>Install on Debian 13 from our signed apt repository</li>
+              <li>Overview of open windows and an app grid, GNOME style (Super, Super+A)</li>
+              <li>Running apps on the dock</li>
+              <li>Wi-Fi through NetworkManager, hidden networks, captive portal sign-in</li>
+              <li>Bluetooth switch, sound and battery in the top bar</li>
+              <li>Login and lock screens on the blurred wallpaper</li>
+              <li>Welcome tour with optional features: printing, Bluetooth, office, codecs, Flatpak and more</li>
+              <li>No drivers for obsolete hardware (floppy, parallel port, ISDN…)</li>
             </ul>
           </div>
           <div class="col">
             <h3 class="col-title next">Planned</h3>
             <ul class="todo">
-              <li>Overview of open windows, GNOME style</li>
               <li>Blur behind panels on hardware graphics</li>
-              <li>Wi-Fi through NetworkManager</li>
-              <li>Welcome app to add optional features</li>
-              <li>Installable ISO image</li>
+              <li>Installable ISO image (live session and Calamares installer: built and tested, first release to come)</li>
+              <li>Translations</li>
             </ul>
           </div>
         </div>
@@ -260,8 +265,10 @@ sudo apt install gooseberry-desktop</code></pre>
             <li><strong>Touchpads</strong> in X11 sessions: tap to click and natural scrolling.</li>
             <li><strong>Defaults in other X11 desktops:</strong> the Gooseberry GTK theme, the Cantarell font and the settings in /etc/xdg/gooseberry, unless a desktop or user sets its own.</li>
             <li><strong>A daily check for updates</strong> that shows a notification when packages can be upgraded.</li>
+            <li><strong>Obsolete hardware drivers</strong> (floppy, parallel port, ISDN, ATM, ARCnet, FDDI, amateur radio, AppleTalk, X.25, gameport) are not loaded, and new kernel packages install without them. Delete <code>/etc/dpkg/dpkg.cfg.d/gooseberry-legacy-modules</code> and <code>/etc/modprobe.d/gooseberry-legacy.conf</code> to get them back.</li>
+            <li><strong>Captive portals:</strong> NetworkManager checks connectivity against Debian’s test page (network-test.debian.org), as on Debian’s own desktops, so hotel and café sign-in pages open by themselves. Remove <code>network-manager-config-connectivity-debian</code> to turn it off.</li>
           </ul>
-          <p>To remove everything: <code>sudo apt purge gooseberry-desktop gooseberry-settings gooseberry-theme gooseberry-boot cocon</code></p>
+          <p>To remove everything: <code>sudo apt purge gooseberry-desktop gooseberry-settings gooseberry-theme gooseberry-boot gooseberry-welcome cocon</code></p>
         </details>
       </div>
     </section>
@@ -271,7 +278,7 @@ sudo apt install gooseberry-desktop</code></pre>
         <h2>Questions</h2>
         <details>
           <summary>Can I use it today?</summary>
-          <p>As a preview. Gooseberry OS is an early hobby project. You can <a href="#install">install the desktop on Debian 13</a> from our apt repository; there is no ISO image or installer yet. Follow the project on GitHub to see progress.</p>
+          <p>As a preview. Gooseberry OS is an early hobby project. You can <a href="#install">install the desktop on Debian 13</a> from our apt repository; the ISO image with an installer is built and tested and comes with the first release. Follow the project on GitHub to see progress.</p>
         </details>
         <details>
           <summary>Is this Debian?</summary>
@@ -287,7 +294,7 @@ sudo apt install gooseberry-desktop</code></pre>
         </details>
         <details>
           <summary>Does it collect data?</summary>
-          <p>No. Gooseberry OS has no telemetry. This website has no analytics, no cookies and no third-party requests.</p>
+          <p>No. Gooseberry OS has no telemetry. The only automatic connections are Debian’s: the daily package list update and NetworkManager’s connectivity check (to open captive portal sign-in pages). This website has no analytics, no cookies and no third-party requests.</p>
         </details>
         <details>
           <summary>How can I help?</summary>

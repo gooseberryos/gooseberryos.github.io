@@ -32,7 +32,7 @@ rm -rf "$REPO/pool" "$REPO/dists"
 mkdir -p "$REPO/pool/main/c/cocon" "$REPO/pool/main/g/gooseberry-desktop" \
 	"$REPO/dists/$SUITE/main/binary-amd64"
 cp "$cocon" "$REPO/pool/main/c/cocon/"
-for p in gooseberry-desktop gooseberry-settings gooseberry-theme gooseberry-boot; do
+for p in gooseberry-desktop gooseberry-settings gooseberry-theme gooseberry-boot gooseberry-welcome; do
 	cp "$TOP/gooseberry-desktop/dist/${p}_${gbver}_all.deb" "$REPO/pool/main/g/gooseberry-desktop/"
 done
 
