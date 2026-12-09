@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog — Gooseberry OS</title>
+  <meta name="description" content="News and release announcements from Gooseberry OS, a light, modern desktop on a Debian 13 base with the Cocon desktop.">
+  <link rel="canonical" href="https://gooseberryos.github.io/blog/">
+  <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gooseberry OS">
+  <meta property="og:title" content="Blog — Gooseberry OS">
+  <meta property="og:description" content="News and release announcements from Gooseberry OS.">
+  <meta property="og:url" content="https://gooseberryos.github.io/blog/">
+  <meta property="og:image" content="https://gooseberryos.github.io/assets/img/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Gooseberry OS logo, a green gooseberry, with the tagline: a light, modern desktop on a Debian base.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/Cantarell-VF.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Gooseberry OS home">
+        <img src="/assets/img/logo.svg" width="36" height="36" alt="">
+        <span class="wordmark">Gooseberry <span>OS</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="/#screenshots">Screenshots</a>
+        <a href="/#why">Why</a>
+        <a href="/#status">Status</a>
+        <a href="/#download">Download</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/test-results.html">Test results</a>
+        <a class="gh" href="https://github.com/gooseberryos">GitHub</a>
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme">
+          <svg class="sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+          <svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="wrap narrow">
+        <h1>Blog</h1>
+        <p class="section-lead">Release announcements and news from Gooseberry OS.</p>
+        <ul class="post-list">
+          <li>
+            <p class="post-meta"><time datetime="2026-12-09">9 December 2026</time> · <span class="tag">Alpha release</span></p>
+            <h2><a href="/blog/gooseberry-os-0.5.3-alpha.html">Gooseberry OS 0.5.3 Alpha: the first ISO</a></h2>
+            <p>The first installable image: a live session and a graphical installer, on a Debian 13 base with the Cocon desktop. What is in it, how to try it, and the known issues.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand small" href="/">
+          <img src="/assets/img/logo.svg" width="28" height="28" alt="">
+          <span class="wordmark">Gooseberry <span>OS</span></span>
+        </a>
+        <p>An independent hobby project. Not affiliated with or endorsed by Debian or SliTaz.</p>
+      </div>
+      <div class="legal">
+        <p>Debian is a registered trademark owned by Software in the Public Interest, Inc.</p>
+        <p>Cantarell font: SIL Open Font License 1.1 (<a href="/assets/fonts/OFL.txt">license</a>).</p>
+        <p>© 2026 Gooseberry OS contributors.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

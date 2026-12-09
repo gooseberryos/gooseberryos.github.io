@@ -335,3 +335,24 @@ code.fpr { overflow-wrap: anywhere; }
 .all-checks { margin: 1rem 0; border: 1px solid var(--border); padding: .75rem 1rem; background: var(--surface); }
 .all-checks summary { cursor: pointer; font-weight: 600; color: var(--text-strong); }
 .all-checks .results { margin-top: .75rem; }
+
+/* Blog */
+.post-meta { font-size: .92rem; color: var(--text-muted); margin: 0 0 .75rem; }
+.post-meta .tag { color: var(--accent); font-weight: 600; }
+.post h2 { margin-top: 2.5rem; font-size: clamp(1.4rem, 1.2rem + .8vw, 1.9rem); }
+.post h1 { font-size: clamp(2rem, 1.4rem + 2.6vw, 3.2rem); }
+.post ul { padding-left: 1.25rem; }
+.post li { margin-bottom: .4rem; }
+.post-figure { margin: 2rem 0; }
+.post-figure img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); }
+.post-figure figcaption { margin-top: .5rem; font-size: .88rem; color: var(--text-muted); }
+.download-box { padding: 1.25rem 1.5rem; border: 1px solid var(--border); border-left: 6px solid var(--accent); background: var(--surface); border-radius: 12px; margin: 1.5rem 0; }
+.download-box p { margin: .25rem 0; }
+.download-box .btn { margin: .25rem .5rem .5rem 0; }
+code.fpr { overflow-wrap: anywhere; }
+.post-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; }
+.post-list li { padding: 1.25rem 1.5rem; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+.post-list h2 { font-size: 1.4rem; margin: 0 0 .5rem; }
+.post-list h2 a { color: var(--text-strong); text-decoration: none; }
+.post-list h2 a:hover { color: var(--accent); }
+.post-list p:last-child { margin: 0; }

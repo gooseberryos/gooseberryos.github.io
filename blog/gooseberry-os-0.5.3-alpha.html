@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gooseberry OS 0.5.3 Alpha: the first ISO — Gooseberry OS</title>
+  <meta name="description" content="Gooseberry OS 0.5.3 Alpha is out: the first installable ISO, with a live session and the Calamares installer. Debian 13 base, Cocon desktop.">
+  <link rel="canonical" href="https://gooseberryos.github.io/blog/gooseberry-os-0.5.3-alpha.html">
+  <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Gooseberry OS">
+  <meta property="og:title" content="Gooseberry OS 0.5.3 Alpha: the first ISO">
+  <meta property="og:description" content="The first installable ISO of Gooseberry OS, with a live session and the Calamares installer. Debian 13 base, Cocon desktop.">
+  <meta property="og:url" content="https://gooseberryos.github.io/blog/gooseberry-os-0.5.3-alpha.html">
+  <meta property="og:image" content="https://gooseberryos.github.io/assets/img/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Gooseberry OS logo, a green gooseberry, with the tagline: a light, modern desktop on a Debian base.">
+  <meta property="article:published_time" content="2026-12-09">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/Cantarell-VF.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Gooseberry OS 0.5.3 Alpha: the first ISO",
+    "datePublished": "2026-12-09",
+    "image": "https://gooseberryos.github.io/assets/img/social.png",
+    "url": "https://gooseberryos.github.io/blog/gooseberry-os-0.5.3-alpha.html",
+    "author": { "@type": "Organization", "name": "Gooseberry OS", "url": "https://gooseberryos.github.io/" },
+    "publisher": { "@type": "Organization", "name": "Gooseberry OS", "url": "https://gooseberryos.github.io/" }
+  }
+  </script>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Gooseberry OS home">
+        <img src="/assets/img/logo.svg" width="36" height="36" alt="">
+        <span class="wordmark">Gooseberry <span>OS</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="/#screenshots">Screenshots</a>
+        <a href="/#why">Why</a>
+        <a href="/#status">Status</a>
+        <a href="/#download">Download</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/test-results.html">Test results</a>
+        <a class="gh" href="https://github.com/gooseberryos">GitHub</a>
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme">
+          <svg class="sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+          <svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="section post">
+      <div class="wrap narrow">
+        <p class="post-meta"><a href="/blog/">Blog</a> · <time datetime="2026-12-09">9 December 2026</time> · <span class="tag">Alpha release</span></p>
+        <h1>Gooseberry OS 0.5.3 Alpha: the first ISO</h1>
+        <p class="section-lead">Gooseberry OS now comes as an installable image. Boot it from a USB stick or in a virtual machine, try the live desktop, and install it with a graphical installer. This is an alpha release: it is for trying out and testing, not yet for the computer you depend on.</p>
+
+        <div class="download-box">
+          <p><a class="btn primary" href="https://github.com/gooseberryos/gooseberry-live/releases/download/v0.5.3/gooseberry-os-0.5.3-amd64.iso">Download the ISO (1.2 GB)</a>
+          <a class="btn ghost" href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.5.3">Release page</a></p>
+          <p class="fine">gooseberry-os-0.5.3-amd64.iso · 64-bit PCs (amd64) · BIOS and UEFI</p>
+          <p class="fine">SHA-256: <code class="fpr">aa2cea8f08a7ce7ca1eef6cf4b341e5bd2002aa13795a7a57d4ed4f821f938ae</code></p>
+        </div>
+
+        <figure class="post-figure">
+          <picture>
+            <source srcset="/assets/img/desktop-1280.webp" type="image/webp">
+            <img src="/assets/img/desktop-1280.png" width="1280" height="720" loading="lazy" alt="The Gooseberry OS 0.5.3 desktop in the default mixed mode: the Files window showing a Pictures folder, and the Image Viewer showing a green meadow, with the dark top bar and the dock on the left.">
+          </picture>
+          <figcaption>The 0.5.3 desktop, as captured by our automated tests.</figcaption>
+        </figure>
+
+        <h2>What is in it</h2>
+        <ul>
+          <li><strong>A Debian 13 “trixie” base</strong> with Linux 6.12 and Debian’s security updates.</li>
+          <li><strong>The Cocon desktop</strong> (GTK 3 and Openbox) with a dark top bar, a dock on the left, and a GNOME-style overview and app grid (Super and Super+A). App search shows name matches first and offers a web search when nothing matches.</li>
+          <li><strong>Quick settings</strong> in the top bar: dark mode, sound, network, log out, restart and shut down, plus battery and Bluetooth on computers that have them.</li>
+          <li><strong>Light, mixed and dark modes</strong> with eight accent colours, chosen in the Welcome tour or in Settings.</li>
+          <li><strong>Touchpad gestures:</strong> three-finger swipes switch desktops and open the overview. Tap to click and natural scrolling are on by default.</li>
+          <li><strong>A Welcome tour</strong> that adds what you need with one switch each: Firefox, Bluetooth, printing, scanning, an office suite, multimedia codecs and Flatpak apps.</li>
+          <li><strong>A light set of apps:</strong> GNOME Web, Files, Text Editor, Image Viewer, Media Player and a terminal.</li>
+          <li><strong>Update notifications</strong> with an Install Updates button, and compressed swap in memory (zram).</li>
+          <li><strong>Firmware</strong> for common Wi-Fi, graphics and sound chips (Intel, AMD, Realtek, MediaTek, Broadcom, Atheros).</li>
+          <li><strong>The Calamares installer</strong>, with the Gooseberry look and a short slideshow while it installs.</li>
+        </ul>
+        <p>After login, the installed system used about 360 MiB of memory in our 2 GB test machine, the whole system included. The <a href="/#light">lightweight section</a> on the home page compares the desktop session with GNOME.</p>
+
+        <h2>What “alpha” means here</h2>
+        <p>Every build is tested automatically in a virtual machine: the boot menu, the live session, a full install with the installer, then the installed system from first boot to logout. This release passed all 222 checks with BIOS firmware and was also tested with UEFI firmware; the <a href="/test-results.html">test results page</a> shows each check with screenshots.</p>
+        <p>What has not been done yet is testing on real computers. Laptops and desktops differ in graphics, Wi-Fi, sleep and touchpads in ways a virtual machine does not show. That is the main reason this is an alpha, and the main way you can help.</p>
+        <p>Settings, defaults and the look may still change between releases, and the system is in English only for now.</p>
+
+        <h2>System requirements</h2>
+        <ul>
+          <li>A 64-bit PC (amd64) with BIOS or UEFI firmware.</li>
+          <li>2 GB of memory (the installer needs at least 1 GB).</li>
+          <li>10 GB of disk space.</li>
+          <li><strong>Secure Boot turned off.</strong> This release does not include a signed boot loader yet.</li>
+        </ul>
+
+        <h2>How to try it</h2>
+        <p><strong>In a virtual machine</strong> (the safest way): create a new machine in GNOME Boxes, virt-manager or VirtualBox with 2 GB of memory and a 10 GB disk, and start it from the ISO.</p>
+        <p><strong>On a computer:</strong> write the ISO to a USB stick of 2 GB or more with GNOME Disks (“Restore Disk Image”), balenaEtcher or <code>dd</code>, then start the computer from the stick. Writing the image erases everything on the stick.</p>
+        <p>First check that the download is complete. On Linux:</p>
+<pre class="code"><code>sha256sum gooseberry-os-0.5.3-amd64.iso</code></pre>
+        <p>The result must match the SHA-256 above.</p>
+        <p>The live session starts without a password. To install, click <strong>Install Gooseberry OS</strong> at the top of the dock. The installer can erase a whole disk or use partitions you prepare yourself. <strong>Back up your files first</strong>: an alpha installer is not the place to trust with your only copy.</p>
+
+        <h2>Known issues</h2>
+        <ul>
+          <li>Secure Boot is not supported yet (see above).</li>
+          <li>No blur behind the panels yet; it is planned for computers with hardware graphics.</li>
+          <li>Only English is available. Translations are planned.</li>
+          <li>An installed system gets Debian’s updates, but not yet updates of the Gooseberry packages themselves. Until it does, a newer Gooseberry release means a new install.</li>
+          <li>The ISO’s volume label still reads “Gooseberry OS 0.4”. It is only a name and changes nothing in the system.</li>
+        </ul>
+
+        <h2 id="feedback">Feedback</h2>
+        <p>If you try it, especially on real hardware, please tell us what worked and what did not. Open an issue at <a href="https://github.com/gooseberryos/gooseberry-live/issues">github.com/gooseberryos/gooseberry-live/issues</a>, and include your computer model, BIOS or UEFI, and what you saw.</p>
+
+        <h2>Source code</h2>
+        <p>Gooseberry OS is free software. The image is built from Debian packages, the Cocon desktop and our own packages:</p>
+        <ul>
+          <li><a href="https://github.com/gooseberryos/gooseberry-live">gooseberry-live</a>: the ISO build (live-build) and the installer settings.</li>
+          <li><a href="https://github.com/gooseberryos/gooseberry-desktop">gooseberry-desktop</a>: theme, settings, boot look and the Welcome tour.</li>
+          <li><a href="https://github.com/gooseberryos/cocon">cocon</a>: the Debian packaging of the Cocon desktop, with our patches.</li>
+          <li><a href="https://github.com/gooseberryos/gooseberry-tests">gooseberry-tests</a>: the automated tests behind the results page.</li>
+        </ul>
+        <p>The sources of the Debian packages in the image are in the Debian archive; the list of packages and versions is attached to the <a href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.5.3">release page</a>.</p>
+        <p>Thanks to the Cocon developers at SliTaz, the Debian project, and the GNOME and Calamares projects, whose work this release is built on. The <a href="/#credits">credits</a> list them all.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand small" href="/">
+          <img src="/assets/img/logo.svg" width="28" height="28" alt="">
+          <span class="wordmark">Gooseberry <span>OS</span></span>
+        </a>
+        <p>An independent hobby project. Not affiliated with or endorsed by Debian or SliTaz.</p>
+      </div>
+      <div class="legal">
+        <p>Debian is a registered trademark owned by Software in the Public Interest, Inc.</p>
+        <p>Cantarell font: SIL Open Font License 1.1 (<a href="/assets/fonts/OFL.txt">license</a>).</p>
+        <p>© 2026 Gooseberry OS contributors.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

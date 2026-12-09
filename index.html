@@ -38,7 +38,8 @@
     "description": "An early hobby project: a lightweight Debian 13 based system with the Cocon desktop.",
     "url": "https://gooseberryos.github.io/",
     "image": "https://gooseberryos.github.io/assets/img/social.png",
-    "softwareVersion": "In development",
+    "softwareVersion": "0.5.3 Alpha",
+    "downloadUrl": "https://github.com/gooseberryos/gooseberry-live/releases/download/v0.5.3/gooseberry-os-0.5.3-amd64.iso",
     "isAccessibleForFree": true,
     "codeRepository": "https://github.com/gooseberryos"
   }
@@ -71,9 +72,10 @@
         <a href="#why">Why</a>
         <a href="#light">Lightweight</a>
         <a href="#status">Status</a>
-        <a href="#install">Install</a>
+        <a href="#download">Download</a>
         <a href="#faq">FAQ</a>
         <a href="#credits">Credits</a>
+        <a href="/blog/">Blog</a>
         <a href="/test-results.html">Test results</a>
         <a class="gh" href="https://github.com/gooseberryos">GitHub</a>
         <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme">
@@ -89,15 +91,15 @@
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="wrap hero-grid">
         <div class="hero-text">
-          <p class="pill"><span class="dot" aria-hidden="true"></span>Early hobby project · in development</p>
+          <p class="pill"><span class="dot" aria-hidden="true"></span><a href="/blog/gooseberry-os-0.5.3-alpha.html">0.5.3 Alpha is out: the first ISO</a></p>
           <h1>A light, modern desktop on a&nbsp;Debian&nbsp;base.</h1>
           <p class="lead">Gooseberry OS pairs a stable Debian 13 system with the Cocon desktop, keeps only what you need, and aims to look as good as the big desktops while using a fraction of their memory.</p>
           <div class="cta">
-            <a class="btn primary" href="https://github.com/gooseberryos">Follow on GitHub</a>
+            <a class="btn primary" href="#download">Download 0.5.3 Alpha</a>
             <a class="btn ghost" href="#status">What works today</a>
             <a class="btn ghost" href="/test-results.html">Test results</a>
           </div>
-          <p class="fine">A preview of the desktop is <a href="#install">installable on Debian 13</a>. Nothing here is ready for daily use.</p>
+          <p class="fine">An early hobby project. The alpha is for trying out in a virtual machine or on a spare computer, not yet for daily use.</p>
         </div>
         <figure class="hero-shot">
           <picture>
@@ -264,13 +266,16 @@
               <li>Login and lock screens on the blurred wallpaper</li>
               <li>Welcome tour with optional features: printing, Bluetooth, office, codecs, Flatpak and more</li>
               <li>No drivers for obsolete hardware (floppy, parallel port, ISDN…)</li>
+              <li>Installable ISO image: live session and the Calamares installer, BIOS and UEFI</li>
             </ul>
           </div>
           <div class="col">
             <h3 class="col-title next">Planned</h3>
             <ul class="todo">
               <li>Blur behind panels on hardware graphics</li>
-              <li>Installable ISO image (live session and Calamares installer: built and tested, first release to come)</li>
+              <li>Testing on real computers (help welcome: see the <a href="/blog/gooseberry-os-0.5.3-alpha.html#feedback">alpha announcement</a>)</li>
+              <li>Secure Boot support</li>
+              <li>Updates of the Gooseberry packages on installed systems</li>
               <li>Translations</li>
             </ul>
           </div>
@@ -280,7 +285,13 @@
 
     <section id="install" class="section alt">
       <div class="wrap narrow">
-        <h2>Try it on Debian 13</h2>
+        <h2 id="download">Download</h2>
+        <p><strong>Gooseberry OS 0.5.3 Alpha</strong> is the first ISO image: a live session and a graphical installer for 64-bit PCs (BIOS or UEFI with Secure Boot off, 2 GB of memory, 10 GB of disk). Read the <a href="/blog/gooseberry-os-0.5.3-alpha.html">announcement</a> for what is in it, how to try it and the known issues.</p>
+        <p><a class="btn primary" href="https://github.com/gooseberryos/gooseberry-live/releases/download/v0.5.3/gooseberry-os-0.5.3-amd64.iso">Download the ISO (1.2 GB)</a>
+        <a class="btn ghost" href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.5.3">Release page</a></p>
+        <p class="fine">SHA-256: <code class="fpr">aa2cea8f08a7ce7ca1eef6cf4b341e5bd2002aa13795a7a57d4ed4f821f938ae</code></p>
+
+        <h3>Or add the desktop to Debian 13</h3>
         <p>The desktop packages are in a signed apt repository for Debian 13 “trixie” on 64-bit PCs (amd64). They are a preview: try them in a virtual machine or on a spare computer first.</p>
         <p>Add the repository and its signing key, then install the desktop:</p>
 <pre class="code"><code>sudo apt install curl
@@ -315,7 +326,7 @@ sudo apt install gooseberry-desktop</code></pre>
         <h2>Questions</h2>
         <details>
           <summary>Can I use it today?</summary>
-          <p>As a preview. Gooseberry OS is an early hobby project. You can <a href="#install">install the desktop on Debian 13</a> from our apt repository; the ISO image with an installer is built and tested and comes with the first release. Follow the project on GitHub to see progress.</p>
+          <p>As an alpha. Gooseberry OS is an early hobby project: <a href="#download">download the 0.5.3 Alpha ISO</a> and try it in a virtual machine or on a spare computer. It is tested automatically in virtual machines, not yet on real hardware. Follow the project on GitHub to see progress.</p>
         </details>
         <details>
           <summary>Is this Debian?</summary>
