@@ -143,8 +143,19 @@
           <li>Secure Boot is not supported yet (see above).</li>
           <li>No blur behind the panels yet; it is planned for computers with hardware graphics.</li>
           <li>Only English is available. Translations are planned.</li>
-          <li>An installed system gets Debian’s updates, but not yet updates of the Gooseberry packages themselves. Until it does, a newer Gooseberry release means a new install.</li>
+          <li>An installed 0.5.3 system gets Debian’s updates, but not the updates of the Gooseberry packages until you turn them on once: see <a href="#updates">Gooseberry updates</a> below. The next ISO turns them on by itself.</li>
         </ul>
+
+        <h2 id="updates">Gooseberry updates</h2>
+        <p>The Gooseberry packages (desktop, theme, settings and the Welcome tour) are published in our signed apt repository. On a system installed from the 0.5.3 ISO, add the repository once in a terminal:</p>
+<pre class="code"><code>sudo curl -fsSLo /usr/share/keyrings/gooseberry-archive-keyring.asc \
+  https://gooseberryos.github.io/apt/gooseberry-archive-keyring.asc
+printf '%s\n' 'Types: deb' 'URIs: https://gooseberryos.github.io/apt' \
+  'Suites: trixie' 'Components: main' \
+  'Signed-By: /usr/share/keyrings/gooseberry-archive-keyring.asc' \
+  | sudo tee /etc/apt/sources.list.d/gooseberry.sources
+sudo apt update</code></pre>
+        <p>From then on, the update notification also offers new Gooseberry packages, together with Debian’s. Signing key fingerprint: <code class="fpr">1199 C23A D5B7 8F80 5390 7EA0 91F5 0419 C0C5 8D3F</code></p>
 
         <h2 id="feedback">Feedback</h2>
         <p>If you try it, especially on real hardware, please tell us what worked and what did not. Open an issue at <a href="https://github.com/gooseberryos/gooseberry-live/issues">github.com/gooseberryos/gooseberry-live/issues</a>, and include your computer model, BIOS or UEFI, and what you saw.</p>
