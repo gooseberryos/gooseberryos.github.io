@@ -118,6 +118,8 @@ def main():
                 continue
             path, frag = u.path, u.fragment
             target = name if not path else path.lstrip("/")
+            if path and (not target or target.endswith("/")):
+                target += "index.html"   # "/" and "dir/" serve their index.html
             if path and not os.path.exists(os.path.join(ROOT, target)):
                 err(name, f"<{tag}> points to missing file {href!r}")
                 continue

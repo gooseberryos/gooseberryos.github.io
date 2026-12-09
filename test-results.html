@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test results — Gooseberry OS</title>
+  <meta name="description" content="Automated test results of Gooseberry OS 0.4.1: 182 of 201 checks passed on the live system, the installer and the installed system.">
+  <link rel="canonical" href="https://gooseberryos.github.io/test-results.html">
+  <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gooseberry OS">
+  <meta property="og:title" content="Test results — Gooseberry OS">
+  <meta property="og:description" content="Automated test results of Gooseberry OS 0.4.1: 182 of 201 checks passed on the live system, the installer and the installed system.">
+  <meta property="og:url" content="https://gooseberryos.github.io/test-results.html">
+  <meta property="og:image" content="https://gooseberryos.github.io/assets/img/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/Cantarell-VF.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Gooseberry OS home">
+        <img src="/assets/img/logo.svg" width="36" height="36" alt="">
+        <span class="wordmark">Gooseberry <span>OS</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="/#screenshots">Screenshots</a>
+        <a href="/#why">Why</a>
+        <a href="/#light">Lightweight</a>
+        <a href="/#status">Status</a>
+        <a href="/#install">Install</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/#credits">Credits</a>
+        <a href="/test-results.html" aria-current="page">Test results</a>
+        <a class="gh" href="https://github.com/gooseberryos">GitHub</a>
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme">
+          <svg class="sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+          <svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section results-page">
+      <div class="wrap">
+        <h1>Test results</h1>
+        <p class="section-lead">Every Gooseberry OS image is tested automatically in a
+        virtual machine (KVM): the boot menu, the live session, a full install with the
+        installer, then the installed system from its first boot to logout. This page
+        shows the latest run, so you can follow the progress.</p>
+
+        <div class="verdict fail">
+          <p class="verdict-main">19 of 201 checks failed</p>
+          <p class="fine">9 December 2026, 13:01 IST · gooseberry-os-0.4.1-amd64.iso (1.2G)</p>
+        </div>
+
+        <div class="cards stages">
+          <div class="card stage pass">
+            <h3>Live system and installer</h3>
+            <p class="big"><strong>28</strong> passed · <strong>0</strong> failed</p>
+            <p class="fine">VM: 3072 MiB, 2 CPUs, BIOS</p>
+          </div>
+          <div class="card stage fail">
+            <h3>Installed system</h3>
+            <p class="big"><strong>154</strong> passed · <strong>19</strong> failed</p>
+            <p class="fine">VM: 2048 MiB, 2 CPUs</p>
+          </div>
+        </div>
+
+        <h2 id="failures">Open failures</h2>
+        <p class="section-lead">These checks failed in the latest run. They are being worked on; the next build is tested again.</p>
+        <ul class="results">
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: GRUB uses the gooseberry theme</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: boot: themed GRUB menu, no text up to the splash, no console or black frame before the greeter <span class="detail">no GRUB menu frame before the splash</span></span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: PipeWire is the sound server (pactl)</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: a sound card in the VM (intel-hda)</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: scrolling on the panel status raises the volume <span class="detail">% -&gt; %</span></span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: floppy, parallel port and PC speaker drivers are not loaded and do not load <span class="detail">Connection timed out during banner exchange</span></span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: a kernel package installs without the obsolete drivers (dpkg path-exclude)</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: Welcome draws the look previews without errors</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: Firefox installs through the features helper</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: Firefox becomes the default browser once added</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: Firefox is removed through the features helper</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: GNOME Web is the default browser again</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: the features helper refuses an unknown feature</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: a feature installs as the user, after the password (pkexec, polkit) <span class="detail">Connection timed out during banner exchange</span></span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: pkexec asks and authorizes through lxpolkit <span class="detail">rc=</span></span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: cocon-su runs a command as root (sudo)</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: cocon-lock locks the screen</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: cocon-lock unlocks with the password</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: greeter back after logout</span></li>
+        </ul>
+
+        <h2 id="history">Recent runs</h2>
+        <div class="table-wrap">
+          <table class="history">
+            <thead><tr><th scope="col">Date</th><th scope="col">Version</th>
+            <th scope="col">Live and installer (passed / failed)</th>
+            <th scope="col">Installed system (passed / failed)</th><th scope="col">Result</th></tr></thead>
+            <tbody>
+            <tr class="fail"><td>2026-12-09 13:01</td><td>0.4.1</td><td>28 / 0</td><td>154 / 19</td><td><span class="badge">Fail</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="screenshots">Screenshots from this run</h2>
+        <p class="section-lead">Taken by the tests, unedited.</p>
+        <h3 class="shots-title">Live system and installer</h3>
+        <div class="shots">
+          <figure><a href="/assets/test-results/latest/live-00-iso-boot-menu.webp"><img src="/assets/test-results/latest/live-00-iso-boot-menu.webp" width="640" height="480" loading="lazy" decoding="async" alt="Test screenshot: ISO boot menu"></a><figcaption>ISO boot menu</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/live-01-live-desktop.webp"><img src="/assets/test-results/latest/live-01-live-desktop.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Live desktop"></a><figcaption>Live desktop</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/live-02-live-console.webp"><img src="/assets/test-results/latest/live-02-live-console.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Live console"></a><figcaption>Live console</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/live-03-live-desktop-clean.webp"><img src="/assets/test-results/latest/live-03-live-desktop-clean.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Live desktop clean"></a><figcaption>Live desktop clean</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/live-10-cal-welcome.webp"><img src="/assets/test-results/latest/live-10-cal-welcome.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Installer welcome"></a><figcaption>Installer welcome</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/live-11-cal-location.webp"><img src="/assets/test-results/latest/live-11-cal-location.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Installer location"></a><figcaption>Installer location</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/live-12-cal-keyboard.webp"><img src="/assets/test-results/latest/live-12-cal-keyboard.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Installer keyboard"></a><figcaption>Installer keyboard</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/live-13-cal-partition.webp"><img src="/assets/test-results/latest/live-13-cal-partition.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Installer partition"></a><figcaption>Installer partition</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/live-14-cal-users.webp"><img src="/assets/test-results/latest/live-14-cal-users.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Installer users"></a><figcaption>Installer users</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/live-15-cal-users-filled.webp"><img src="/assets/test-results/latest/live-15-cal-users-filled.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Installer users filled"></a><figcaption>Installer users filled</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/live-16-cal-summary.webp"><img src="/assets/test-results/latest/live-16-cal-summary.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Installer summary"></a><figcaption>Installer summary</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/live-17-cal-confirm.webp"><img src="/assets/test-results/latest/live-17-cal-confirm.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Installer confirm"></a><figcaption>Installer confirm</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/live-18-cal-installing.webp"><img src="/assets/test-results/latest/live-18-cal-installing.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Installer installing"></a><figcaption>Installer installing</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/live-19-cal-finished.webp"><img src="/assets/test-results/latest/live-19-cal-finished.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Installer finished"></a><figcaption>Installer finished</figcaption></figure>
+        </div>
+        <h3 class="shots-title">Installed system</h3>
+        <div class="shots">
+          <figure><a href="/assets/test-results/latest/installed-01-greeter.webp"><img src="/assets/test-results/latest/installed-01-greeter.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Greeter"></a><figcaption>Greeter</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-01b-greeter-resized.webp"><img src="/assets/test-results/latest/installed-01b-greeter-resized.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Greeter resized"></a><figcaption>Greeter resized</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-02-greeter-wrong-password.webp"><img src="/assets/test-results/latest/installed-02-greeter-wrong-password.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Greeter wrong password"></a><figcaption>Greeter wrong password</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-03-desktop.webp"><img src="/assets/test-results/latest/installed-03-desktop.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Desktop"></a><figcaption>Desktop</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-03b-dock-shown.webp"><img src="/assets/test-results/latest/installed-03b-dock-shown.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Dock shown"></a><figcaption>Dock shown</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-03b-dock.webp"><img src="/assets/test-results/latest/installed-03b-dock.webp" width="960" height="108" loading="lazy" decoding="async" alt="Test screenshot: Dock"></a><figcaption>Dock</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-03c-dock-left-maximized.webp"><img src="/assets/test-results/latest/installed-03c-dock-left-maximized.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Dock left maximized"></a><figcaption>Dock left maximized</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-03d-dock-show-applications.webp"><img src="/assets/test-results/latest/installed-03d-dock-show-applications.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Dock show applications"></a><figcaption>Dock show applications</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-03w1-welcome.webp"><img src="/assets/test-results/latest/installed-03w1-welcome.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Welcome"></a><figcaption>Welcome</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-03w2-look.webp"><img src="/assets/test-results/latest/installed-03w2-look.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Look"></a><figcaption>Look</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-03w3-features.webp"><img src="/assets/test-results/latest/installed-03w3-features.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Features"></a><figcaption>Features</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-03w4-tips.webp"><img src="/assets/test-results/latest/installed-03w4-tips.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Tips"></a><figcaption>Tips</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-04-terminal.webp"><img src="/assets/test-results/latest/installed-04-terminal.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Terminal"></a><figcaption>Terminal</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-05-open-terminal-here.webp"><img src="/assets/test-results/latest/installed-05-open-terminal-here.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Open terminal here"></a><figcaption>Open terminal here</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-06-trash.webp"><img src="/assets/test-results/latest/installed-06-trash.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Trash"></a><figcaption>Trash</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-07-polkit-dialog.webp"><img src="/assets/test-results/latest/installed-07-polkit-dialog.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Polkit dialog"></a><figcaption>Polkit dialog</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-08-cocon-su.webp"><img src="/assets/test-results/latest/installed-08-cocon-su.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Cocon su"></a><figcaption>Cocon su</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-09-locked.webp"><img src="/assets/test-results/latest/installed-09-locked.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Locked"></a><figcaption>Locked</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-10-greeter-after-logout.webp"><img src="/assets/test-results/latest/installed-10-greeter-after-logout.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Greeter after logout"></a><figcaption>Greeter after logout</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-11-gooseberry-desktop.webp"><img src="/assets/test-results/latest/installed-11-gooseberry-desktop.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Gooseberry desktop"></a><figcaption>Gooseberry desktop</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-12-mixed-mode.webp"><img src="/assets/test-results/latest/installed-12-mixed-mode.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Mixed mode"></a><figcaption>Mixed mode</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-12b-light-mode.webp"><img src="/assets/test-results/latest/installed-12b-light-mode.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Light mode"></a><figcaption>Light mode</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-12c-mixed-from-light.webp"><img src="/assets/test-results/latest/installed-12c-mixed-from-light.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Mixed from light"></a><figcaption>Mixed from light</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-12d-mixed-again.webp"><img src="/assets/test-results/latest/installed-12d-mixed-again.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Mixed again"></a><figcaption>Mixed again</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-13-dark-mode.webp"><img src="/assets/test-results/latest/installed-13-dark-mode.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Dark mode"></a><figcaption>Dark mode</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-14-dark-blue-accent.webp"><img src="/assets/test-results/latest/installed-14-dark-blue-accent.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Dark blue accent"></a><figcaption>Dark blue accent</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-15-update-notification.webp"><img src="/assets/test-results/latest/installed-15-update-notification.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Update notification"></a><figcaption>Update notification</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-16-swipe-next-desktop.webp"><img src="/assets/test-results/latest/installed-16-swipe-next-desktop.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Swipe next desktop"></a><figcaption>Swipe next desktop</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17-swipe-up.webp"><img src="/assets/test-results/latest/installed-17-swipe-up.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Swipe up"></a><figcaption>Swipe up</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-18-wifi-networks.webp"><img src="/assets/test-results/latest/installed-18-wifi-networks.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Wi-Fi networks"></a><figcaption>Wi-Fi networks</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-19-wifi-connected.webp"><img src="/assets/test-results/latest/installed-19-wifi-connected.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Wi-Fi connected"></a><figcaption>Wi-Fi connected</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-19b-networks-footer.webp"><img src="/assets/test-results/latest/installed-19b-networks-footer.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Networks footer"></a><figcaption>Networks footer</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-19c-hidden-network-row.webp"><img src="/assets/test-results/latest/installed-19c-hidden-network-row.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Hidden network row"></a><figcaption>Hidden network row</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-19d-hidden-connected.webp"><img src="/assets/test-results/latest/installed-19d-hidden-connected.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Hidden connected"></a><figcaption>Hidden connected</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-20a-panel-online.webp"><img src="/assets/test-results/latest/installed-20a-panel-online.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Panel online"></a><figcaption>Panel online</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-20b-panel-airplane.webp"><img src="/assets/test-results/latest/installed-20b-panel-airplane.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Panel airplane"></a><figcaption>Panel airplane</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-21-panel-volume.webp"><img src="/assets/test-results/latest/installed-21-panel-volume.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Panel volume"></a><figcaption>Panel volume</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-22b-welcome-look.webp"><img src="/assets/test-results/latest/installed-22b-welcome-look.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Welcome look"></a><figcaption>Welcome look</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-23a-optional-features.webp"><img src="/assets/test-results/latest/installed-23a-optional-features.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Optional features"></a><figcaption>Optional features</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-activities.webp"><img src="/assets/test-results/latest/installed-activities.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Activities"></a><figcaption>Activities</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-dock-running.webp"><img src="/assets/test-results/latest/installed-dock-running.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Dock running"></a><figcaption>Dock running</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-overview.webp"><img src="/assets/test-results/latest/installed-overview.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Overview"></a><figcaption>Overview</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-super-a.webp"><img src="/assets/test-results/latest/installed-super-a.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Super a"></a><figcaption>Super a</figcaption></figure>
+        </div>
+
+        <h2 id="checks">Every check</h2>
+        <details class="all-checks">
+          <summary>Live system and installer: all 28 checks</summary>
+          <ul class="results">
+          <li class="pass"><span class="badge">Pass</span><span>ISO size under 2.2 GB <span class="detail">1129 MiB</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>ISO checksum file matches</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>boot menu shows the Gooseberry splash, not Debian&#x27;s</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>live boot reaches the screen</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>live system reachable (test ssh)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>live session: gooseberry logged in automatically by cocon-dm</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-session running in the live session</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-panel running in the live session</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-dock running in the live session</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>picom running in the live session</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Gooseberry packages installed</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the installer is on the live dock</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the installer launcher is named Install Gooseberry OS</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>no build-time apt proxy left in the image</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>no floppy driver in the image</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Plymouth theme is gooseberry</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>PipeWire sound in the live session</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>NetworkManager is online</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Calamares opens</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Calamares starts installing</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Calamares installs Gooseberry OS on the empty disk</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the installed disk holds a root file system</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>installed: no automatic login left from the live system</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>installed: user gooseberry in sudo and netdev</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>installed: live-boot and Calamares removed</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>installed: cocon-dm is the display manager</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>installed: no apt proxy setting</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>test access added to the installed system</span></li>
+          </ul>
+        </details>
+        <details class="all-checks">
+          <summary>Installed system: all 173 checks</summary>
+          <ul class="results">
+          <li class="pass"><span class="badge">Pass</span><span>package installed</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-lock is setuid root</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>PAM services present</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>x-terminal-emulator is xfce4-terminal</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-dm enabled as display-manager.service</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>GRUB uses the gooseberry theme</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>GRUB hides the Loading lines</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>greeter running at boot</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>boot splash: logo and progress bar</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>boot: themed GRUB menu, no text up to the splash, no console or black frame before the greeter <span class="detail">no GRUB menu frame before the splash</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>kernel command line has quiet splash</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Plymouth theme is gooseberry</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>initramfs holds the gooseberry theme</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>X started with -background none (splash kept)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Plymouth has quit</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>login screen on the Gooseberry background (greeter.conf)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>login screen covers the screen again after a size change <span class="detail">Virtual-1 1024x768 -&gt; 1280x800</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>wrong password refused</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>login creates a seat0 logind session <span class="detail">session 26</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>session Type=x11</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>session Class=user</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>session State=active</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>session Service=cocon-dm</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>session Seat=seat0</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>session VTNr=1</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>runtime dir /run/user/UID</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-session running</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-panel running</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-dock running</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-files running</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>lxpolkit running</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Welcome opens at the first login</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Welcome closes with Start Using Gooseberry</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Welcome is not shown again (welcome-done)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dock shows on an empty desktop</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>memory after login within budget <span class="detail">394 MiB used of 2048 MiB, budget 700</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>left dock: x=0, full height under the panel <span class="detail">27262979 0 30 50 770</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>left dock reserves its width (_NET_WM_STRUT_PARTIAL)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>maximized window starts right of the dock <span class="detail">x=50, dock width 50</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>left dock stays shown beside a maximized window</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Show Applications opens the dash</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>auto-hide: a covering window hides the left dock</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>auto-hide: the left dock returns on an empty desktop</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dock on the left without a user setting (gooseberry-settings) <span class="detail">27262979 0 30 50 770</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a web browser is installed</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Terminal launcher installed</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Terminal launcher opens a terminal</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Open Terminal Here opens a shell in the folder</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>trash backend works (gio list trash:///)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Trash launcher opens the trash</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-prefs --apply runs</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>XDG_CONFIG_DIRS starts with /etc/xdg/gooseberry in the session</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Openbox reads the Gooseberry rc.xml <span class="detail">_OB_CONFIG_FILE:  not found.</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Openbox theme is Gooseberry</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>lxpolkit runs with GDK_GL=disable and maps no libGL</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>XDG_DATA_DIRS starts with /usr/share/gooseberry in the session</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>app grid hides tools and duplicate entries <span class="detail">17 entries</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>app grid names: Files, Settings, Image Viewer, Text Editor</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>icon theme Gooseberry has the green Cocon icons</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>app grid shows Xfce Terminal and GNOME Web</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>no Firefox in the base system</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>GNOME Web is the default browser</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>default dock: browser, Files, Settings, Optional Features, Terminal, Trash</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a compositor holds _NET_WM_CM_S0</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>picom started by cocon-session</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>one picom only (the package&#x27;s autostart entry is hidden)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>compositor backend recorded <span class="detail">xrender</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>software OpenGL: the xrender backend is used</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the dock has an alpha visual (started after the compositor)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>without glx the compositor falls back to xrender</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the xrender fallback runs without blur</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>app grid opens without a content shift (open 1)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>app grid opens without a content shift (open 2)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>_GTK_FRAME_EXTENTS listed for GTK (gtk-frame-extents=true)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a headerbar window draws full GTK decorations (frame extents set)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the overview window is shown</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the overview hides the windows behind it (dark below the thumbnails)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the panel&#x27;s start button opens the overview (dark, not the app grid)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a second click closes it</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>app grid: arrow keys and Enter launch the chosen app</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Super+A opens the app grid (light, not the dark overview)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dock: an open app that is no favorite gets an icon <span class="detail">at 26 327</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>top bar: no window buttons (the dock lists the apps)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dock: a click on the focused app minimizes it</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dock: a second click brings it back</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the SVG icon loader is installed (librsvg2-common)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>picom keeps compositing under the dash</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>XSETTINGS gtk-theme-name = Gooseberry</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>XSETTINGS gtk-icon-theme-name = Gooseberry</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>XSETTINGS gtk-font-name = Cantarell 11</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>XSETTINGS gtk-cursor-theme-name = Adwaita</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Cantarell font installed</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>GTK theme files installed</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>mixed mode (default): dark wallpaper, dark top bar and dock: wallpaper <span class="detail">brightness 29</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>mixed mode (default): dark wallpaper, dark top bar and dock: top bar <span class="detail">brightness 18</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>mixed mode (default): dark wallpaper, dark top bar and dock: dock <span class="detail">brightness 58</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the panel and the dock use the dark variant by default</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>light mode: panel and dock follow the theme</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>light mode: the light Gooseberry wallpaper is set</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>light mode: light wallpaper, light top bar and dock: wallpaper <span class="detail">brightness 236</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>light mode: light wallpaper, light top bar and dock: top bar <span class="detail">brightness 206</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>light mode: light wallpaper, light top bar and dock: dock <span class="detail">brightness 210</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>mixed mode from light mode: wallpaper <span class="detail">brightness 29</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>mixed mode from light mode: top bar <span class="detail">brightness 18</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>mixed mode from light mode: dock <span class="detail">brightness 58</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>slim dock: 44 to 56 pixels wide <span class="detail">50 px</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dark mode: GTK theme Gooseberry-Dark</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dark mode: Openbox theme Gooseberry-Dark</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dark mode: prefer-dark-theme set</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dark mode: the dark Gooseberry wallpaper is set</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dark mode: dark wallpaper, dark top bar and dock: wallpaper <span class="detail">brightness 29</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dark mode: dark wallpaper, dark top bar and dock: top bar <span class="detail">brightness 18</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dark mode: dark wallpaper, dark top bar and dock: dock <span class="detail">brightness 58</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>accent: theme copy Gooseberry-Dark-3584e4 in use</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>accent: the copy uses the new colour, not the berry</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>accent: the Openbox theme is recoloured too</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>accent: back to the Gooseberry accent</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>accent: default removes the accent key</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>mixed mode again: GTK theme Gooseberry</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>mixed mode again: dark panel and dock, dark wallpaper</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the light wallpaper is kept for light mode</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>mixed mode again: wallpaper <span class="detail">brightness 29</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>mixed mode again: top bar <span class="detail">brightness 18</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>mixed mode again: dock <span class="detail">brightness 58</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>virtual touchpad seen by X (libinput) <span class="detail">id 11</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>touchpad: tap to click on by default</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>touchpad: natural scrolling on by default</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>touchpad: a tap clicks (button 1)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>touchpad: two fingers up scroll down (natural scrolling)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-gestures running</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>three fingers left: next desktop <span class="detail">1 of 4</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>three fingers right: previous desktop</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>three fingers right on the first desktop: no wrap-around</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>four fingers left: next desktop</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>three fingers up: the dash opens</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>three fingers down: the dash closes</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>zram swap active (zram-tools)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-check timer enabled for the user</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-check timer active</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-check: notification for 3 updates</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-check: the same count is not told twice</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-check service runs with the real apt count</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>NetworkManager manages the Wi-Fi radio</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the access point is in range</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Wi-Fi: WPA2 network joined from the quick settings</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Wi-Fi: the password is in no command line (nmcli seen at work)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Wi-Fi: the connection is saved, readable by root only</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Wi-Fi: NetworkManager reports the network in use and its signal (what the row shows)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Wi-Fi: the switch turns the radio off</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Wi-Fi: on again, the saved network is joined without a password</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the hidden network is not listed by name</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Wi-Fi: hidden network joined from the quick settings</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Wi-Fi: the hidden connection is saved as hidden</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>panel icon changes when networking is off (airplane mode) <span class="detail">518 pixels</span></span></li>
+          <li class="fail"><span class="badge">Fail</span><span>PipeWire is the sound server (pactl)</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>a sound card in the VM (intel-hda)</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>scrolling on the panel status raises the volume <span class="detail">% -&gt; %</span></span></li>
+          <li class="fail"><span class="badge">Fail</span><span>floppy, parallel port and PC speaker drivers are not loaded and do not load <span class="detail">Connection timed out during banner exchange</span></span></li>
+          <li class="fail"><span class="badge">Fail</span><span>a kernel package installs without the obsolete drivers (dpkg path-exclude)</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Welcome draws the look previews without errors</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Firefox installs through the features helper</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Firefox becomes the default browser once added</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Firefox is removed through the features helper</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>GNOME Web is the default browser again</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>the features helper refuses an unknown feature</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>a feature installs as the user, after the password (pkexec, polkit) <span class="detail">Connection timed out during banner exchange</span></span></li>
+          <li class="fail"><span class="badge">Fail</span><span>pkexec asks and authorizes through lxpolkit <span class="detail">rc=</span></span></li>
+          <li class="fail"><span class="badge">Fail</span><span>cocon-su runs a command as root (sudo)</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>cocon-lock locks the screen</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>lock screen on the Gooseberry background (lock.conf)</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>cocon-lock unlocks with the password</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>logout ends the session</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>greeter back after logout</span></li>
+          </ul>
+        </details>
+
+        <p class="gallery-note">The test scripts are in
+        <a href="https://github.com/gooseberryos/gooseberry-tests">gooseberry-tests</a>. Gooseberry OS is an early hobby
+        project: a failing check here is work in progress, not a release.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand small" href="/">
+          <img src="/assets/img/logo.svg" width="28" height="28" alt="">
+          <span class="wordmark">Gooseberry <span>OS</span></span>
+        </a>
+        <p>An independent hobby project. Not affiliated with or endorsed by Debian or SliTaz.</p>
+      </div>
+      <div class="legal">
+        <p>Debian is a registered trademark owned by Software in the Public Interest, Inc.</p>
+        <p>Cantarell font: SIL Open Font License 1.1 (<a href="/assets/fonts/OFL.txt">license</a>).</p>
+        <p>© 2026 Gooseberry OS contributors.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

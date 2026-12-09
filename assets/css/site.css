@@ -307,3 +307,31 @@ pre.code code, code.fpr { font-family: ui-monospace, "DejaVu Sans Mono", Menlo, 
 code.fpr { overflow-wrap: anywhere; }
 #install details ul { margin: .5rem 0 1rem; padding-left: 1.2rem; }
 #install details li { margin: .35rem 0; }
+
+/* ---------- test results page ---------- */
+.results-page h1 { margin-bottom: 1rem; }
+.results-page h2 { margin-top: 3.5rem; }
+.verdict { padding: 1.25rem 1.5rem; border: 1px solid var(--border); border-left: 6px solid var(--accent); background: var(--surface); margin-bottom: 1.5rem; }
+.verdict.fail { border-left-color: #d9534f; }
+.verdict-main { margin: 0 0 .25rem; font-size: 1.5rem; font-weight: 700; color: var(--text-strong); }
+.verdict .fine { margin: 0; }
+.stage h3 { margin-top: 0; }
+.stage .big { font-size: 1.15rem; margin: .25rem 0; }
+.stage .big strong { color: var(--text-strong); }
+.badge { display: inline-block; min-width: 3.2em; padding: .1em .5em; margin-right: .6em; font-size: .78rem; font-weight: 700; text-align: center; text-transform: uppercase; letter-spacing: .04em; color: var(--accent-text); background: var(--accent); }
+.fail .badge { background: #d9534f; color: #fff; }
+.results { list-style: none; padding: 0; margin: 0; }
+.results li { display: flex; align-items: baseline; padding: .45rem 0; border-bottom: 1px solid var(--border); }
+.results .detail { display: block; font-size: .88rem; color: var(--text-muted); overflow-wrap: anywhere; }
+.table-wrap { overflow-x: auto; }
+.history { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.history th, .history td { text-align: left; padding: .55rem .75rem; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.history th { color: var(--text-muted); font-weight: 600; }
+.shots-title { margin-top: 2rem; }
+.shots { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+.shots figure { margin: 0; }
+.shots img { display: block; width: 100%; height: auto; border: 1px solid var(--border); }
+.shots figcaption { margin-top: .4rem; font-size: .88rem; color: var(--text-muted); }
+.all-checks { margin: 1rem 0; border: 1px solid var(--border); padding: .75rem 1rem; background: var(--surface); }
+.all-checks summary { cursor: pointer; font-weight: 600; color: var(--text-strong); }
+.all-checks .results { margin-top: .75rem; }
