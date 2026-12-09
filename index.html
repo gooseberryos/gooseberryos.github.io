@@ -114,17 +114,52 @@
         <div class="gallery">
           <figure class="wide">
             <picture>
-              <source srcset="/assets/img/shot-dark-1280.webp" type="image/webp">
-              <img src="/assets/img/shot-dark-1280.png" width="1280" height="720" loading="lazy" alt="Gooseberry OS in dark mode: the Image Viewer showing a night sky, and a dark terminal listing the system: Cocon desktop, Gooseberry-Dark theme, Gooseberry icons, Cantarell font, and 451 MiB of memory in use.">
+              <source srcset="/assets/img/shot-browser-1280.webp 1280w, /assets/img/shot-browser-1920.webp 1920w" sizes="(min-width: 1000px) 1100px, 100vw" type="image/webp">
+              <img src="/assets/img/shot-browser-1280.png" width="1280" height="720" loading="lazy" alt="Gooseberry OS in the default mixed mode: GNOME Web showing the Gooseberry OS home page, and the Files window showing a Pictures folder, with the slim dock on the left: web browser, Files, Settings, Optional Features, Terminal and Trash.">
+            </picture>
+            <figcaption><strong>Light by default.</strong> GNOME Web is the browser of the base system. Firefox is one click away in the welcome tour.</figcaption>
+          </figure>
+          <figure class="wide">
+            <picture>
+              <source srcset="/assets/img/shot-dark-1280.webp 1280w, /assets/img/shot-dark-1920.webp 1920w" sizes="(min-width: 1000px) 1100px, 100vw" type="image/webp">
+              <img src="/assets/img/shot-dark-1280.png" width="1280" height="720" loading="lazy" alt="Gooseberry OS in dark mode: the Image Viewer showing a night sky, and a dark terminal listing the system: Cocon desktop, Gooseberry-Dark theme, Gooseberry icons and Cantarell font.">
             </picture>
             <figcaption><strong>Dark mode.</strong> One switch turns the windows, the wallpaper and the window borders dark.</figcaption>
           </figure>
           <figure class="wide">
             <picture>
-              <source srcset="/assets/img/shot-light-1280.webp" type="image/webp">
-              <img src="/assets/img/shot-light-1280.png" width="1280" height="720" loading="lazy" alt="Gooseberry OS in light mode: the Files window showing a Documents folder, and the Text Editor showing a weekend trip plan with its outline in a side bar, on a light green wallpaper with a light top bar and dock.">
+              <source srcset="/assets/img/shot-light-1280.webp 1280w, /assets/img/shot-light-1920.webp 1920w" sizes="(min-width: 1000px) 1100px, 100vw" type="image/webp">
+              <img src="/assets/img/shot-light-1280.png" width="1280" height="720" loading="lazy" alt="Gooseberry OS in light mode: the Files window showing a Documents folder, and the Text Editor showing a weekend trip plan, on a light green wallpaper with a light top bar and dock.">
             </picture>
             <figcaption><strong>Light mode.</strong> Light windows, top bar and dock. Mixed mode, the default, keeps the top bar, dock and wallpaper dark.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-welcome-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-welcome-1280.png" width="1280" height="720" loading="lazy" alt="The Welcome window on its look page: previews of the light, mixed and dark modes and eight accent colours.">
+            </picture>
+            <figcaption><strong>Welcome tour.</strong> Pick light, mixed or dark and an accent colour at the first login.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-features-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-features-1280.png" width="1280" height="720" loading="lazy" alt="The Welcome window on its Add what you need page: switches for Firefox, Bluetooth, printing, scanner, office, multimedia codecs and Flatpak apps.">
+            </picture>
+            <figcaption><strong>Add what you need.</strong> Firefox, printing, office, codecs and more, installed with one switch.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-quick-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-quick-1280.png" width="1280" height="720" loading="lazy" alt="The quick settings in dark mode, open from the top bar: dark mode switch, sound slider, network address, memory in use, and log out, restart and shut down buttons.">
+            </picture>
+            <figcaption><strong>Quick settings.</strong> Dark mode, sound and the power buttons from the top bar.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-apps-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-apps-1280.png" width="1280" height="800" loading="lazy" alt="The app grid: a search field above the installed applications, with categories on the left.">
+            </picture>
+            <figcaption><strong>App grid.</strong> Super+A shows every app; type to search.</figcaption>
           </figure>
           <figure>
             <picture>
@@ -213,7 +248,7 @@
               <li>Tap to click and natural scrolling on by default</li>
               <li>Three-finger swipes to switch desktops and open the app list</li>
               <li>File manager with “Open terminal here” and Trash</li>
-              <li>Dock shows your default web browser</li>
+              <li>GNOME Web as the light default browser; Firefox one click away in the welcome tour</li>
               <li>Uses your system terminal</li>
               <li>Password prompts for admin tasks</li>
               <li>Screen lock and logout</li>
