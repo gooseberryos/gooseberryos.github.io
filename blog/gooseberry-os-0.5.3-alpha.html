@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gooseberry OS 0.5.3 Alpha: the first ISO — Gooseberry OS</title>
-  <meta name="description" content="Gooseberry OS 0.5.3 Alpha is out: the first installable ISO, with a live session and the Calamares installer. Debian 13 base, Cocon desktop.">
+  <meta name="description" content="Gooseberry OS 0.5.3 Alpha: the first installable ISO. A GNOME-like desktop flow with a small memory footprint, on Debian 13 with the Cocon desktop.">
   <link rel="canonical" href="https://gooseberryos.github.io/blog/gooseberry-os-0.5.3-alpha.html">
   <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
@@ -81,7 +81,7 @@
       <div class="wrap narrow">
         <p class="post-meta"><a href="/blog/">Blog</a> · <time datetime="2026-12-09">9 December 2026</time> · <span class="tag">Alpha release</span></p>
         <h1>Gooseberry OS 0.5.3 Alpha: the first ISO</h1>
-        <p class="section-lead">Gooseberry OS now comes as an installable image. Boot it from a USB stick or in a virtual machine, try the live desktop, and install it with a graphical installer. This is an alpha release: it is for trying out and testing, not yet for the computer you depend on.</p>
+        <p class="section-lead">Gooseberry OS offers the standard, GNOME-like way of working (a top bar, an overview of your windows, an app grid with search, quick settings) with a much smaller memory footprint. It now comes as an installable image. Boot it from a USB stick or in a virtual machine, try the live desktop, and install it with a graphical installer. This is an alpha release: it is for trying out and testing, not yet for the computer you depend on.</p>
 
         <div class="download-box">
           <p><a class="btn primary" href="https://github.com/gooseberryos/gooseberry-live/releases/download/v0.5.3/gooseberry-os-0.5.3-amd64.iso">Download the ISO (1.2 GB)</a>
@@ -101,7 +101,7 @@
         <h2>What is in it</h2>
         <ul>
           <li><strong>A Debian 13 “trixie” base</strong> with Linux 6.12 and Debian’s security updates.</li>
-          <li><strong>The Cocon desktop</strong> (GTK 3 and Openbox) with a dark top bar, a dock on the left, and a GNOME-style overview and app grid (Super and Super+A). App search shows name matches first and offers a web search when nothing matches.</li>
+          <li><strong>The <a href="https://lab.slitaz.org/cocon/">Cocon desktop</a></strong> from the <a href="https://www.slitaz.org/">SliTaz GNU/Linux</a> project (GTK 3 and Openbox), with a dark top bar, a dock on the left, and a GNOME-style overview and app grid (Super and Super+A). App search shows name matches first and offers a web search when nothing matches.</li>
           <li><strong>Quick settings</strong> in the top bar: dark mode, sound, network, log out, restart and shut down, plus battery and Bluetooth on computers that have them.</li>
           <li><strong>Light, mixed and dark modes</strong> with eight accent colours, chosen in the Welcome tour or in Settings.</li>
           <li><strong>Touchpad gestures:</strong> three-finger swipes switch desktops and open the overview. Tap to click and natural scrolling are on by default.</li>
@@ -112,6 +112,10 @@
           <li><strong>The Calamares installer</strong>, with the Gooseberry look and a short slideshow while it installs.</li>
         </ul>
         <p>After login, the installed system used about 360 MiB of memory in our 2 GB test machine, the whole system included. The <a href="/#light">lightweight section</a> on the home page compares the desktop session with GNOME.</p>
+
+        <h2>Built on Cocon, from SliTaz</h2>
+        <p>The desktop you see is <a href="https://lab.slitaz.org/cocon/">Cocon</a>, a lightweight GTK desktop written by Christophe Lincoln and the other contributors of <a href="https://www.slitaz.org/">SliTaz GNU/Linux</a>, a small and fast independent distribution. Its panel, dock, overview and app grid, file manager, login screen and settings come from Cocon, released under a BSD license. Gooseberry OS packages Cocon for Debian, adds patches so it fits a Debian system and the GNOME-like flow, and brings its own theme and settings. Our thanks go to the SliTaz developers: without their work this release would not exist.</p>
+        <p>Gooseberry OS is an independent project, not affiliated with or endorsed by SliTaz. Problems found in Gooseberry OS should be reported to us, not to SliTaz.</p>
 
         <h2>What “alpha” means here</h2>
         <p>Every build is tested automatically in a virtual machine: the boot menu, the live session, a full install with the installer, then the installed system from first boot to logout. This release passed all 222 checks with BIOS firmware and was also tested with UEFI firmware; the <a href="/test-results.html">test results page</a> shows each check with screenshots.</p>
@@ -151,11 +155,11 @@
         <ul>
           <li><a href="https://github.com/gooseberryos/gooseberry-live">gooseberry-live</a>: the ISO build (live-build) and the installer settings.</li>
           <li><a href="https://github.com/gooseberryos/gooseberry-desktop">gooseberry-desktop</a>: theme, settings, boot look and the Welcome tour.</li>
-          <li><a href="https://github.com/gooseberryos/cocon">cocon</a>: the Debian packaging of the Cocon desktop, with our patches.</li>
+          <li><a href="https://github.com/gooseberryos/cocon">cocon</a>: the Debian packaging of the Cocon desktop, with our patches. Cocon’s own sources are at <a href="https://hg.slitaz.org/cocon/">hg.slitaz.org/cocon</a>.</li>
           <li><a href="https://github.com/gooseberryos/gooseberry-tests">gooseberry-tests</a>: the automated tests behind the results page.</li>
         </ul>
         <p>The sources of the Debian packages in the image are in the Debian archive; the list of packages and versions is attached to the <a href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.5.3">release page</a>.</p>
-        <p>Thanks to the Cocon developers at SliTaz, the Debian project, and the GNOME and Calamares projects, whose work this release is built on. The <a href="/#credits">credits</a> list them all.</p>
+        <p>Thanks to Christophe Lincoln and the <a href="https://www.slitaz.org/">SliTaz</a> contributors for <a href="https://lab.slitaz.org/cocon/">Cocon</a>, and to the Debian, GNOME and Calamares projects, whose work this release is built on. The <a href="/#credits">credits</a> list them all.</p>
       </div>
     </article>
   </main>
