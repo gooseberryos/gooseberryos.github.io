@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Test results — Gooseberry OS</title>
-  <meta name="description" content="Automated test results of Gooseberry OS 0.4.1: 182 of 201 checks passed on the live system, the installer and the installed system.">
+  <meta name="description" content="Automated test results of Gooseberry OS 0.4.2: 205 of 206 checks passed on the live system, the installer and the installed system.">
   <link rel="canonical" href="https://gooseberryos.github.io/test-results.html">
   <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gooseberry OS">
   <meta property="og:title" content="Test results — Gooseberry OS">
-  <meta property="og:description" content="Automated test results of Gooseberry OS 0.4.1: 182 of 201 checks passed on the live system, the installer and the installed system.">
+  <meta property="og:description" content="Automated test results of Gooseberry OS 0.4.2: 205 of 206 checks passed on the live system, the installer and the installed system.">
   <meta property="og:url" content="https://gooseberryos.github.io/test-results.html">
   <meta property="og:image" content="https://gooseberryos.github.io/assets/img/social.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -72,19 +72,19 @@
         shows the latest run, so you can follow the progress.</p>
 
         <div class="verdict fail">
-          <p class="verdict-main">19 of 201 checks failed</p>
-          <p class="fine">9 December 2026, 13:01 IST · gooseberry-os-0.4.1-amd64.iso (1.2G)</p>
+          <p class="verdict-main">1 of 206 checks failed</p>
+          <p class="fine">9 December 2026, 13:54 IST · gooseberry-os-0.4.2-amd64.iso (1.2G)</p>
         </div>
 
         <div class="cards stages">
           <div class="card stage pass">
             <h3>Live system and installer</h3>
-            <p class="big"><strong>28</strong> passed · <strong>0</strong> failed</p>
+            <p class="big"><strong>29</strong> passed · <strong>0</strong> failed</p>
             <p class="fine">VM: 3072 MiB, 2 CPUs, BIOS</p>
           </div>
           <div class="card stage fail">
             <h3>Installed system</h3>
-            <p class="big"><strong>154</strong> passed · <strong>19</strong> failed</p>
+            <p class="big"><strong>176</strong> passed · <strong>1</strong> failed</p>
             <p class="fine">VM: 2048 MiB, 2 CPUs</p>
           </div>
         </div>
@@ -92,25 +92,7 @@
         <h2 id="failures">Open failures</h2>
         <p class="section-lead">These checks failed in the latest run. They are being worked on; the next build is tested again.</p>
         <ul class="results">
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: GRUB uses the gooseberry theme</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: boot: themed GRUB menu, no text up to the splash, no console or black frame before the greeter <span class="detail">no GRUB menu frame before the splash</span></span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: PipeWire is the sound server (pactl)</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: a sound card in the VM (intel-hda)</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: scrolling on the panel status raises the volume <span class="detail">% -&gt; %</span></span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: floppy, parallel port and PC speaker drivers are not loaded and do not load <span class="detail">Connection timed out during banner exchange</span></span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: a kernel package installs without the obsolete drivers (dpkg path-exclude)</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: Welcome draws the look previews without errors</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: Firefox installs through the features helper</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: Firefox becomes the default browser once added</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: Firefox is removed through the features helper</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: GNOME Web is the default browser again</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: the features helper refuses an unknown feature</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: a feature installs as the user, after the password (pkexec, polkit) <span class="detail">Connection timed out during banner exchange</span></span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: pkexec asks and authorizes through lxpolkit <span class="detail">rc=</span></span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: cocon-su runs a command as root (sudo)</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: cocon-lock locks the screen</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: cocon-lock unlocks with the password</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Installed system: greeter back after logout</span></li>
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: boot: themed GRUB menu, no text up to the splash, no console or black frame before the greeter <span class="detail">not black between GRUB and the splash: frame-0011.png (console), frame-0012.png (console), frame-0013.png (console), frame-0014.png (console)</span></span></li>
         </ul>
 
         <h2 id="history">Recent runs</h2>
@@ -120,6 +102,7 @@
             <th scope="col">Live and installer (passed / failed)</th>
             <th scope="col">Installed system (passed / failed)</th><th scope="col">Result</th></tr></thead>
             <tbody>
+            <tr class="fail"><td>2026-12-09 13:54</td><td>0.4.2</td><td>29 / 0</td><td>176 / 1</td><td><span class="badge">Fail</span></td></tr>
             <tr class="fail"><td>2026-12-09 13:01</td><td>0.4.1</td><td>28 / 0</td><td>154 / 19</td><td><span class="badge">Fail</span></td></tr>
             </tbody>
           </table>
@@ -146,6 +129,7 @@
         </div>
         <h3 class="shots-title">Installed system</h3>
         <div class="shots">
+          <figure><a href="/assets/test-results/latest/installed-00-grub.webp"><img src="/assets/test-results/latest/installed-00-grub.webp" width="800" height="600" loading="lazy" decoding="async" alt="Test screenshot: Grub"></a><figcaption>Grub</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-01-greeter.webp"><img src="/assets/test-results/latest/installed-01-greeter.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Greeter"></a><figcaption>Greeter</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-01b-greeter-resized.webp"><img src="/assets/test-results/latest/installed-01b-greeter-resized.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Greeter resized"></a><figcaption>Greeter resized</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-02-greeter-wrong-password.webp"><img src="/assets/test-results/latest/installed-02-greeter-wrong-password.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Greeter wrong password"></a><figcaption>Greeter wrong password</figcaption></figure>
@@ -185,7 +169,10 @@
           <figure><a href="/assets/test-results/latest/installed-21-panel-volume.webp"><img src="/assets/test-results/latest/installed-21-panel-volume.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Panel volume"></a><figcaption>Panel volume</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-22b-welcome-look.webp"><img src="/assets/test-results/latest/installed-22b-welcome-look.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Welcome look"></a><figcaption>Welcome look</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-23a-optional-features.webp"><img src="/assets/test-results/latest/installed-23a-optional-features.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Optional features"></a><figcaption>Optional features</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-23b-polkit-dialog.webp"><img src="/assets/test-results/latest/installed-23b-polkit-dialog.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Polkit dialog"></a><figcaption>Polkit dialog</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-activities.webp"><img src="/assets/test-results/latest/installed-activities.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Activities"></a><figcaption>Activities</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-dash-web-search.webp"><img src="/assets/test-results/latest/installed-dash-web-search.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Dash web search"></a><figcaption>Dash web search</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-dash-workarea.webp"><img src="/assets/test-results/latest/installed-dash-workarea.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Dash workarea"></a><figcaption>Dash workarea</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-dock-running.webp"><img src="/assets/test-results/latest/installed-dock-running.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Dock running"></a><figcaption>Dock running</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-overview.webp"><img src="/assets/test-results/latest/installed-overview.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Overview"></a><figcaption>Overview</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-super-a.webp"><img src="/assets/test-results/latest/installed-super-a.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Super a"></a><figcaption>Super a</figcaption></figure>
@@ -193,9 +180,9 @@
 
         <h2 id="checks">Every check</h2>
         <details class="all-checks">
-          <summary>Live system and installer: all 28 checks</summary>
+          <summary>Live system and installer: all 29 checks</summary>
           <ul class="results">
-          <li class="pass"><span class="badge">Pass</span><span>ISO size under 2.2 GB <span class="detail">1129 MiB</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>ISO size under 2.2 GB <span class="detail">1130 MiB</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>ISO checksum file matches</span></li>
           <li class="pass"><span class="badge">Pass</span><span>boot menu shows the Gooseberry splash, not Debian&#x27;s</span></li>
           <li class="pass"><span class="badge">Pass</span><span>live boot reaches the screen</span></li>
@@ -214,6 +201,7 @@
           <li class="pass"><span class="badge">Pass</span><span>PipeWire sound in the live session</span></li>
           <li class="pass"><span class="badge">Pass</span><span>NetworkManager is online</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Calamares opens</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>installer slideshow shows the slides</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Calamares starts installing</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Calamares installs Gooseberry OS on the empty disk</span></li>
           <li class="pass"><span class="badge">Pass</span><span>the installed disk holds a root file system</span></li>
@@ -226,18 +214,18 @@
           </ul>
         </details>
         <details class="all-checks">
-          <summary>Installed system: all 173 checks</summary>
+          <summary>Installed system: all 177 checks</summary>
           <ul class="results">
           <li class="pass"><span class="badge">Pass</span><span>package installed</span></li>
           <li class="pass"><span class="badge">Pass</span><span>cocon-lock is setuid root</span></li>
           <li class="pass"><span class="badge">Pass</span><span>PAM services present</span></li>
           <li class="pass"><span class="badge">Pass</span><span>x-terminal-emulator is xfce4-terminal</span></li>
           <li class="pass"><span class="badge">Pass</span><span>cocon-dm enabled as display-manager.service</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>GRUB uses the gooseberry theme</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>GRUB uses the gooseberry theme</span></li>
           <li class="pass"><span class="badge">Pass</span><span>GRUB hides the Loading lines</span></li>
           <li class="pass"><span class="badge">Pass</span><span>greeter running at boot</span></li>
           <li class="pass"><span class="badge">Pass</span><span>boot splash: logo and progress bar</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>boot: themed GRUB menu, no text up to the splash, no console or black frame before the greeter <span class="detail">no GRUB menu frame before the splash</span></span></li>
+          <li class="fail"><span class="badge">Fail</span><span>boot: themed GRUB menu, no text up to the splash, no console or black frame before the greeter <span class="detail">not black between GRUB and the splash: frame-0011.png (console), frame-0012.png (console), frame-0013.png (console), frame-0014.png (console)</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>kernel command line has quiet splash</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Plymouth theme is gooseberry</span></li>
           <li class="pass"><span class="badge">Pass</span><span>initramfs holds the gooseberry theme</span></li>
@@ -263,15 +251,15 @@
           <li class="pass"><span class="badge">Pass</span><span>Welcome closes with Start Using Gooseberry</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Welcome is not shown again (welcome-done)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>dock shows on an empty desktop</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>memory after login within budget <span class="detail">394 MiB used of 2048 MiB, budget 700</span></span></li>
-          <li class="pass"><span class="badge">Pass</span><span>left dock: x=0, full height under the panel <span class="detail">27262979 0 30 50 770</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>memory after login within budget <span class="detail">383 MiB used of 2048 MiB, budget 700</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>left dock: x=0, full height under the panel <span class="detail">29360131 0 30 50 770</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>left dock reserves its width (_NET_WM_STRUT_PARTIAL)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>maximized window starts right of the dock <span class="detail">x=50, dock width 50</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>left dock stays shown beside a maximized window</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Show Applications opens the dash</span></li>
           <li class="pass"><span class="badge">Pass</span><span>auto-hide: a covering window hides the left dock</span></li>
           <li class="pass"><span class="badge">Pass</span><span>auto-hide: the left dock returns on an empty desktop</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>dock on the left without a user setting (gooseberry-settings) <span class="detail">27262979 0 30 50 770</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dock on the left without a user setting (gooseberry-settings) <span class="detail">29360131 0 30 50 770</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>a web browser is installed</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Terminal launcher installed</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Terminal launcher opens a terminal</span></li>
@@ -309,6 +297,10 @@
           <li class="pass"><span class="badge">Pass</span><span>a second click closes it</span></li>
           <li class="pass"><span class="badge">Pass</span><span>app grid: arrow keys and Enter launch the chosen app</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Super+A opens the app grid (light, not the dark overview)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the work area leaves the top panel and the dock out (50,30,1230,770)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the dash covers the work area: panel and dock stay visible <span class="detail">50,30,1230,770</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>no app found: Enter searches the web (DuckDuckGo in the default browser)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the dash closes after the web search</span></li>
           <li class="pass"><span class="badge">Pass</span><span>dock: an open app that is no favorite gets an icon <span class="detail">at 26 327</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>top bar: no window buttons (the dock lists the apps)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>dock: a click on the focused app minimizes it</span></li>
@@ -381,26 +373,26 @@
           <li class="pass"><span class="badge">Pass</span><span>the hidden network is not listed by name</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Wi-Fi: hidden network joined from the quick settings</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Wi-Fi: the hidden connection is saved as hidden</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>panel icon changes when networking is off (airplane mode) <span class="detail">518 pixels</span></span></li>
-          <li class="fail"><span class="badge">Fail</span><span>PipeWire is the sound server (pactl)</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>a sound card in the VM (intel-hda)</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>scrolling on the panel status raises the volume <span class="detail">% -&gt; %</span></span></li>
-          <li class="fail"><span class="badge">Fail</span><span>floppy, parallel port and PC speaker drivers are not loaded and do not load <span class="detail">Connection timed out during banner exchange</span></span></li>
-          <li class="fail"><span class="badge">Fail</span><span>a kernel package installs without the obsolete drivers (dpkg path-exclude)</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Welcome draws the look previews without errors</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Firefox installs through the features helper</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Firefox becomes the default browser once added</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>Firefox is removed through the features helper</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>GNOME Web is the default browser again</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>the features helper refuses an unknown feature</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>a feature installs as the user, after the password (pkexec, polkit) <span class="detail">Connection timed out during banner exchange</span></span></li>
-          <li class="fail"><span class="badge">Fail</span><span>pkexec asks and authorizes through lxpolkit <span class="detail">rc=</span></span></li>
-          <li class="fail"><span class="badge">Fail</span><span>cocon-su runs a command as root (sudo)</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>cocon-lock locks the screen</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>panel icon changes when networking is off (airplane mode) <span class="detail">130 pixels</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>PipeWire is the sound server (pactl)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a sound card in the VM (intel-hda)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>scrolling on the panel status raises the volume <span class="detail">40% -&gt; 55%</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>floppy, parallel port and PC speaker drivers are not loaded and do not load</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a kernel package installs without the obsolete drivers (dpkg path-exclude)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Welcome draws the look previews without errors</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Firefox installs through the features helper</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Firefox becomes the default browser once added</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Firefox is removed through the features helper</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>GNOME Web is the default browser again</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the features helper refuses an unknown feature</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a feature installs as the user, after the password (pkexec, polkit)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>pkexec asks and authorizes through lxpolkit</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-su runs a command as root (sudo)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-lock locks the screen</span></li>
           <li class="pass"><span class="badge">Pass</span><span>lock screen on the Gooseberry background (lock.conf)</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>cocon-lock unlocks with the password</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>cocon-lock unlocks with the password</span></li>
           <li class="pass"><span class="badge">Pass</span><span>logout ends the session</span></li>
-          <li class="fail"><span class="badge">Fail</span><span>greeter back after logout</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>greeter back after logout</span></li>
           </ul>
         </details>
 
