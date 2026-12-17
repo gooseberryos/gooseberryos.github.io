@@ -1,5 +1,7 @@
 # gooseberryos.github.io
 
+Served at <https://gooseberryos.org> (custom domain; gooseberryos.github.io redirects there).
+
 The home page of Gooseberry OS: plain HTML and CSS, a little JavaScript for the theme toggle
 and the mobile menu, and self-hosted fonts. No framework, no trackers, no cookies.
 

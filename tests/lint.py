@@ -15,7 +15,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://gooseberryos.github.io"
+SITE = "https://gooseberryos.org"
 
 
 class Page(HTMLParser):

@@ -2,15 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Gooseberry OS blog</title>
   <subtitle>Release announcements and news from Gooseberry OS.</subtitle>
-  <link href="https://gooseberryos.github.io/feed.xml" rel="self"/>
-  <link href="https://gooseberryos.github.io/blog/"/>
+  <link href="https://gooseberryos.org/feed.xml" rel="self"/>
+  <link href="https://gooseberryos.org/blog/"/>
   <id>https://gooseberryos.github.io/blog/</id>
   <updated>2026-12-17T12:00:00Z</updated>
   <author><name>Gooseberry OS</name></author>
-  <icon>https://gooseberryos.github.io/assets/img/icon-192.png</icon>
+  <icon>https://gooseberryos.org/assets/img/icon-192.png</icon>
   <entry>
     <title>Gooseberry OS 0.6 Beta: Secure Boot, encryption, profiles</title>
-    <link href="https://gooseberryos.github.io/blog/gooseberry-os-0.6-beta.html"/>
+    <link href="https://gooseberryos.org/blog/gooseberry-os-0.6-beta.html"/>
     <id>https://gooseberryos.github.io/blog/gooseberry-os-0.6-beta.html</id>
     <published>2026-12-17T12:00:00Z</published>
     <updated>2026-12-17T12:00:00Z</updated>
@@ -18,7 +18,7 @@
   </entry>
   <entry>
     <title>Gooseberry OS 0.5.3 Alpha: the first ISO</title>
-    <link href="https://gooseberryos.github.io/blog/gooseberry-os-0.5.3-alpha.html"/>
+    <link href="https://gooseberryos.org/blog/gooseberry-os-0.5.3-alpha.html"/>
     <id>https://gooseberryos.github.io/blog/gooseberry-os-0.5.3-alpha.html</id>
     <published>2026-12-09T12:00:00Z</published>
     <updated>2026-12-09T12:00:00Z</updated>
