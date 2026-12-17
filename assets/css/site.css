@@ -318,7 +318,7 @@ p { margin: 0 0 1em; }
 .tabs button:hover { color: var(--text-strong); }
 .tabs button[aria-selected="true"] { background: var(--accent); color: var(--accent-text); font-weight: 700; }
 .panels { max-width: 1100px; margin: 0 auto; }
-.panel { margin: 0; }
+.panel, .panel figure { margin: 0; }
 .panel figcaption { margin-top: 1rem; text-align: center; color: var(--text-muted); }
 .panel figcaption strong { color: var(--text-strong); }
 .js .panel[hidden] { display: none; }
