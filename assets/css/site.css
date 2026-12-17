@@ -488,8 +488,11 @@ code.fpr { overflow-wrap: anywhere; }
 .stage .big strong { color: var(--text-strong); }
 .badge { display: inline-block; min-width: 3.2em; padding: .1em .5em; margin-right: .6em; font-size: .78rem; font-weight: 700; text-align: center; text-transform: uppercase; letter-spacing: .04em; color: var(--accent-text); background: var(--accent); border-radius: 6px; }
 .fail .badge { background: #d9534f; color: #fff; }
+.warn .badge { background: #e0a526; color: #1a1300; }
+.info .badge { background: var(--surface-2); color: var(--text-strong); box-shadow: inset 0 0 0 1px var(--border-strong); }
 .results { list-style: none; padding: 0; margin: 0; }
 .results li { display: flex; align-items: baseline; padding: .45rem 0; border-bottom: 1px solid var(--border); }
+.results .badge { flex: none; min-width: 4.6em; }
 .results .detail { display: block; font-size: .88rem; color: var(--text-muted); overflow-wrap: anywhere; }
 .table-wrap { overflow-x: auto; }
 .history { width: 100%; border-collapse: collapse; font-size: .95rem; }

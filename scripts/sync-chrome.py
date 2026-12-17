@@ -4,7 +4,7 @@
   scripts/sync-chrome.py
 
 index.html holds the site's header (navigation) and footer. Each other
-page (blog/*.html, 404.html) gets the same two blocks, with in-page links
+page (blog/*.html, 404.html, hardware.html) gets the same two blocks, with in-page links
 ("#download") made absolute ("/#download") and aria-current on the menu
 entry of the page. test-results.html is written by gooseberry-tests'
 publish-results.py, which does the same itself.
@@ -23,7 +23,7 @@ def main():
         idx = f.read()
     header = HEADER.search(idx).group(0).replace('href="#', 'href="/#')
     footer = FOOTER.search(idx).group(0).replace('href="#', 'href="/#')
-    pages = sorted(glob.glob(os.path.join(ROOT, "blog", "*.html"))) + [os.path.join(ROOT, "404.html")]
+    pages = sorted(glob.glob(os.path.join(ROOT, "blog", "*.html"))) + [os.path.join(ROOT, p) for p in ("404.html", "hardware.html")]
     for page in pages:
         with open(page, encoding="utf-8") as f:
             text = f.read()
