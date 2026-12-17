@@ -52,5 +52,23 @@
   "live_failed": 0,
   "installed_passed": 206,
   "installed_failed": 0
+ },
+ {
+  "id": "20261216-234623",
+  "date": "2026-12-16 23:46",
+  "version": "0.6.0",
+  "live_passed": 27,
+  "live_failed": 7,
+  "installed_passed": 0,
+  "installed_failed": 0
+ },
+ {
+  "id": "20261217-075919",
+  "date": "2026-12-17 07:59",
+  "version": "0.6.0",
+  "live_passed": 33,
+  "live_failed": 0,
+  "installed_passed": 238,
+  "installed_failed": 0
  }
 ]
