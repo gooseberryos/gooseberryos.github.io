@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gooseberry OS 0.6 Beta: Secure Boot, encryption, profiles</title>
+  <meta name="description" content="Gooseberry OS 0.6 Beta boots with Secure Boot, encrypts the disk, updates itself from a signed repository and sets itself up for developers, office work, creators and gamers.">
+  <link rel="canonical" href="https://gooseberryos.github.io/blog/gooseberry-os-0.6-beta.html">
+  <meta name="theme-color" content="#0c1013" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Gooseberry OS">
+  <meta property="og:title" content="Gooseberry OS 0.6 Beta: Secure Boot, encryption, profiles">
+  <meta property="og:description" content="The first beta of Gooseberry OS: Secure Boot, full-disk encryption, signed updates on by default, and a Welcome tour that sets the system up for what you do.">
+  <meta property="og:url" content="https://gooseberryos.github.io/blog/gooseberry-os-0.6-beta.html">
+  <meta property="og:image" content="https://gooseberryos.github.io/assets/img/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Gooseberry OS logo, a green gooseberry, with the tagline: a light, modern desktop on a Debian base.">
+  <meta property="article:published_time" content="2026-12-17">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="application/atom+xml" title="Gooseberry OS blog" href="/feed.xml">
+  <link rel="preload" href="/assets/fonts/Cantarell-VF.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Gooseberry OS 0.6 Beta: Secure Boot, encryption, profiles",
+    "datePublished": "2026-12-17",
+    "image": "https://gooseberryos.github.io/assets/img/social.png",
+    "url": "https://gooseberryos.github.io/blog/gooseberry-os-0.6-beta.html",
+    "author": { "@type": "Organization", "name": "Gooseberry OS", "url": "https://gooseberryos.github.io/" },
+    "publisher": { "@type": "Organization", "name": "Gooseberry OS", "url": "https://gooseberryos.github.io/" }
+  }
+  </script>
+  <script>
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') r.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Gooseberry OS home">
+        <img src="/assets/img/logo.svg" width="34" height="34" alt="">
+        <span class="wordmark">Gooseberry <span>OS</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="/#features">Features</a>
+        <a href="/#tour">Tour</a>
+        <a href="/#light">Lightweight</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/test-results.html">Test results</a>
+        <a class="gh" href="https://github.com/gooseberryos"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+        <a class="nav-cta" href="/#download">Download</a>
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme">
+          <svg class="sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+          <svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="section post">
+      <div class="wrap narrow">
+        <p class="post-meta"><a href="/blog/">Blog</a> · <time datetime="2026-12-17">17 December 2026</time> · <span class="tag">Beta release</span></p>
+        <h1>Gooseberry OS 0.6 Beta: Secure Boot, encryption, profiles</h1>
+        <p class="section-lead">Gooseberry OS gives you the familiar, GNOME-like way of working on a Debian 13 base, using about a third of GNOME’s memory. Eight days after the first alpha, it reaches beta: it now boots with Secure Boot on, encrypts the whole disk if you ask, keeps itself up to date from a signed repository, and asks what you use the computer for so it can set itself up.</p>
+
+        <div class="download-box">
+          <p><a class="btn primary" href="https://github.com/gooseberryos/gooseberry-live/releases/download/v0.6.0/gooseberry-os-0.6.0-amd64.iso">Download the ISO (1.2 GB)</a>
+          <a class="btn ghost" href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.6.0">Release page</a></p>
+          <p class="fine">gooseberry-os-0.6.0-amd64.iso · 64-bit PCs (amd64) · BIOS and UEFI, Secure Boot supported</p>
+          <p class="fine">SHA-256: <code class="fpr">41c70f0bf9e4bb7dc5a1c1270e1f09b411a3e1eb71c2d2cc870e6326bc185d4a</code></p>
+        </div>
+
+        <figure class="post-figure">
+          <picture>
+            <source srcset="/assets/img/desktop-1280.webp" type="image/webp">
+            <img src="/assets/img/desktop-1280.png" width="1280" height="720" alt="The Gooseberry OS 0.6 desktop in the default mixed mode: the Files window showing a Pictures folder and the Image Viewer showing a green meadow, with the dark top bar and the dock on the left.">
+          </picture>
+          <figcaption>The 0.6 desktop, as captured by our automated tests.</figcaption>
+        </figure>
+
+        <h2>Secure Boot and an encrypted disk</h2>
+        <p>Most new PCs ship with Secure Boot on. The alpha asked you to turn it off; the beta does not. The image and the installed system start through Debian’s signed shim and GRUB, so the firmware checks every step up to the Linux kernel.</p>
+        <p>The installer can now encrypt the whole disk (LUKS). Tick <strong>Encrypt system</strong> on the partitions page and choose a passphrase; at power on you type it once, and the system starts. Both paths are part of the automated install test of every build: Secure Boot firmware, an encrypted install, a reboot into the installed system, and the full desktop checks on it.</p>
+
+        <h2>Updates on by default</h2>
+        <p>An installed system now gets the Gooseberry packages from our signed apt repository together with Debian’s, with nothing to set up. The repository and its key come in a package of their own, so they can be updated like everything else. The package lists are refreshed once a day (Debian leaves this off by default), and the update notification offers what is new, with an <strong>Install Updates</strong> button.</p>
+
+        <h2>Tell it what you do</h2>
+        <p>The Welcome tour has a new page: <strong>What will you use it for?</strong> Pick any of four profiles and the matching apps are marked on the next page, ready to install after one password:</p>
+        <ul>
+          <li><strong>Developer:</strong> Git, build tools (compilers, make, Python virtual environments), Visual Studio Code from Microsoft’s repository, and Podman for containers without a background daemon.</li>
+          <li><strong>Office and study:</strong> LibreOffice, printing, scanning, spell checking and extra fonts.</li>
+          <li><strong>Creator:</strong> GIMP, Inkscape, Kdenlive, Audacity, darktable and multimedia codecs.</li>
+          <li><strong>Gamer:</strong> Steam, Vulkan drivers (64- and 32-bit), GameMode and Flatpak.</li>
+        </ul>
+        <p>Each app can still be switched on or off on its own, then or later in <strong>Optional Features</strong>.</p>
+
+        <h2>Closer to GNOME’s look</h2>
+        <ul>
+          <li><strong>GNOME’s greys:</strong> GTK 3 and GTK 4 apps now share libadwaita’s look, through <a href="https://github.com/lassekongo83/adw-gtk3">adw-gtk3</a>, with the Gooseberry green. Window title bars use the same header bar colours, in light and dark.</li>
+          <li><strong>One password prompt:</strong> a new prompt, in the same dark card on the dimmed desktop, now appears for every administrator task: installing features, installing updates, or any app that uses polkit.</li>
+          <li><strong>A breathing boot logo:</strong> the logo on the boot screen gently fades and returns while the system starts.</li>
+          <li><strong>Laptop keys:</strong> brightness, volume and microphone mute keys work out of the box.</li>
+          <li><strong>Leave dialog:</strong> a power button in the top bar’s corner opens Lock, Log Out, Suspend, Restart and Shut Down. The Activities button shows your desktops as dots, as in GNOME.</li>
+          <li>The system calls itself Gooseberry OS (os-release, the login prompt, fastfetch with its own logo), while staying compatible with everything made for Debian.</li>
+        </ul>
+
+        <h2 id="screenshots">A look around</h2>
+        <p>All pictures come from the automated tests of this release, in a virtual machine: nothing is edited.</p>
+        <div class="gallery post-gallery">
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-profiles-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-profiles-1280.png" width="1280" height="720" loading="lazy" alt="The Welcome tour asking what the computer will be used for, with four cards: Developer, Office and study, Creator and Gamer.">
+            </picture>
+            <figcaption><strong>Profiles</strong> in the Welcome tour.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/blog/beta-features.webp" type="image/webp">
+              <img src="/assets/img/blog/beta-features.png" width="1280" height="800" loading="lazy" alt="The features page of the Welcome tour, with Git, Build tools, Visual Studio Code and Containers marked Picked for you and an Install 4 button.">
+            </picture>
+            <figcaption><strong>Picked for you:</strong> the Developer profile marks four features, installed together.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/blog/beta-password.webp" type="image/webp">
+              <img src="/assets/img/blog/beta-password.png" width="1280" height="800" loading="lazy" alt="The new password prompt: a dark rounded card on the dimmed desktop with a key icon, the title Administrator rights, the task, a password field and Cancel and OK buttons.">
+            </picture>
+            <figcaption><strong>The new password prompt</strong>, the same for every administrator task.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/blog/beta-encrypt.webp" type="image/webp">
+              <img src="/assets/img/blog/beta-encrypt.png" width="1280" height="800" loading="lazy" alt="The installer's partitions page with Erase disk selected and the Encrypt system box ticked, with the passphrase fields filled.">
+            </picture>
+            <figcaption><strong>Encrypt system</strong> in the installer.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/blog/beta-updates.webp" type="image/webp">
+              <img src="/assets/img/blog/beta-updates.png" width="1280" height="800" loading="lazy" alt="A notification in the top right corner: Updates available, with an Install Updates button.">
+            </picture>
+            <figcaption><strong>Updates</strong> from Debian and Gooseberry, in one notification.</figcaption>
+          </figure>
+          <figure>
+            <picture>
+              <source srcset="/assets/img/shot-dark-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-dark-1280.png" width="1280" height="720" loading="lazy" alt="Dark mode: the Image Viewer showing a night sky and a terminal with fastfetch listing Gooseberry OS.">
+            </picture>
+            <figcaption><strong>Dark mode</strong> with fastfetch.</figcaption>
+          </figure>
+        </div>
+
+        <h2>Built on Cocon, from SliTaz</h2>
+        <p>The desktop you see is <a href="https://lab.slitaz.org/cocon/">Cocon</a>, a lightweight GTK desktop written by Christophe Lincoln and the other contributors of <a href="https://www.slitaz.org/">SliTaz GNU/Linux</a>, a small and fast independent distribution. Its panel, dock, overview and app grid, file manager, login screen and settings come from Cocon, released under a BSD license. This beta follows Cocon up to its 15 December development snapshot, which brings the user’s picture on the login screen, USB drive icons in Files, correct file names on NTFS drives and a fix for a crash in the media player, among others.</p>
+        <p>Gooseberry OS packages Cocon for Debian, adds patches so it fits a Debian system and the GNOME-like flow, and brings its own theme and settings. Our thanks go to the SliTaz developers: without their work this release would not exist. Gooseberry OS is an independent project, not affiliated with or endorsed by SliTaz; please report problems in Gooseberry OS to us, not to SliTaz.</p>
+
+        <h2>What “beta” means here</h2>
+        <p>Every build is tested automatically in virtual machines: the boot menu, the live session, a full install with Secure Boot firmware and an encrypted disk, then the installed system from first boot to shutdown. This release passed all 278 checks of that test, and the desktop checks also ran on a fresh Debian 13 system with the packages from our repository. The <a href="/test-results.html">test results page</a> shows each check with screenshots.</p>
+        <p>The features for 1.0 are in place. What the beta needs now is testing on real computers, which differ in graphics, Wi-Fi, sleep and touchpads in ways a virtual machine does not show. Keep a backup, and please tell us how it went.</p>
+
+        <h2>System requirements</h2>
+        <ul>
+          <li>A 64-bit PC (amd64) with BIOS or UEFI firmware. Secure Boot can stay on.</li>
+          <li>2 GB of memory (the installer needs at least 1 GB).</li>
+          <li>10 GB of disk space.</li>
+        </ul>
+
+        <h2>How to try it</h2>
+        <p><strong>In a virtual machine:</strong> create a new machine in GNOME Boxes, virt-manager or VirtualBox with 2 GB of memory and a 10 GB disk, and start it from the ISO.</p>
+        <p><strong>On a computer:</strong> write the ISO to a USB stick of 2 GB or more with GNOME Disks (“Restore Disk Image”), balenaEtcher or <code>dd</code>, then start the computer from the stick. Writing the image erases everything on the stick.</p>
+        <p>First check that the download is complete. On Linux:</p>
+<pre class="code"><code>sha256sum gooseberry-os-0.6.0-amd64.iso</code></pre>
+        <p>The result must match the SHA-256 above. The live session starts without a password. To install, click <strong>Install Gooseberry OS</strong> at the top of the dock. <strong>Back up your files first.</strong></p>
+
+        <h2 id="upgrade">Upgrading from the alpha</h2>
+        <p>Systems with the Gooseberry repository turned on (see the <a href="/blog/gooseberry-os-0.5.3-alpha.html#updates">alpha announcement</a>) move to 0.6 with the usual update, or in a terminal:</p>
+<pre class="code"><code>sudo apt update
+sudo apt full-upgrade</code></pre>
+        <p>From then on, the repository is managed by the new gooseberry-archive-keyring package. A 0.5.3 install without the repository stays on 0.5.3 until you add it once with the command from the alpha announcement. Secure Boot and disk encryption need a new install from the 0.6 image.</p>
+
+        <h2>Known issues</h2>
+        <ul>
+          <li>On UEFI computers, the firmware’s boot menu names the installed system “debian”: Debian’s signed boot loader, needed for Secure Boot, only looks in that folder.</li>
+          <li>On an encrypted install, the passphrase is asked on a plain text screen before the boot logo appears.</li>
+          <li>Only English is available. Translations are next.</li>
+          <li>No blur behind the panels yet.</li>
+        </ul>
+
+        <h2 id="feedback">Feedback</h2>
+        <p>If you try it, especially on real hardware, please tell us what worked and what did not. Open an issue at <a href="https://github.com/gooseberryos/gooseberry-live/issues">github.com/gooseberryos/gooseberry-live/issues</a> with your computer model, BIOS or UEFI, Secure Boot on or off, and what you saw. Stars on <a href="https://github.com/gooseberryos">GitHub</a> and a share help others find the project.</p>
+
+        <h2>Source code</h2>
+        <p>Gooseberry OS is free software. The image is built from Debian packages, the Cocon desktop and our own packages:</p>
+        <ul>
+          <li><a href="https://github.com/gooseberryos/gooseberry-live">gooseberry-live</a>: the ISO build (live-build) and the installer settings.</li>
+          <li><a href="https://github.com/gooseberryos/gooseberry-desktop">gooseberry-desktop</a>: theme, settings, boot look, the Welcome tour and the system identity.</li>
+          <li><a href="https://github.com/gooseberryos/cocon">cocon</a>: the Debian packaging of the Cocon desktop, with our patches. Cocon’s own sources are at <a href="https://hg.slitaz.org/cocon/">hg.slitaz.org/cocon</a>.</li>
+          <li><a href="https://github.com/gooseberryos/gooseberry-tests">gooseberry-tests</a>: the automated tests behind the results page.</li>
+        </ul>
+        <p>The sources of the Debian packages in the image are in the Debian archive; the list of packages and versions is attached to the <a href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.6.0">release page</a>.</p>
+        <p>Thanks to Christophe Lincoln and the <a href="https://www.slitaz.org/">SliTaz</a> contributors for <a href="https://lab.slitaz.org/cocon/">Cocon</a>, to Lasse Kongo for adw-gtk3, and to the Debian, GNOME and Calamares projects, whose work this release is built on. The <a href="/#credits">credits</a> list them all.</p>
+
+        <div class="post-share" aria-label="Share this post">
+          <span>Share:</span>
+          <a href="https://mastodonshare.com/?text=Gooseberry%20OS%200.6%20Beta%3A%20Secure%20Boot%2C%20encryption%2C%20profiles&amp;url=https%3A%2F%2Fgooseberryos.github.io%2Fblog%2Fgooseberry-os-0.6-beta.html">Mastodon</a>
+          <a href="https://bsky.app/intent/compose?text=Gooseberry%20OS%200.6%20Beta%3A%20Secure%20Boot%2C%20encryption%2C%20profiles%20https%3A%2F%2Fgooseberryos.github.io%2Fblog%2Fgooseberry-os-0.6-beta.html">Bluesky</a>
+          <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fgooseberryos.github.io%2Fblog%2Fgooseberry-os-0.6-beta.html&amp;title=Gooseberry%20OS%200.6%20Beta%3A%20Secure%20Boot%2C%20encryption%2C%20profiles">Reddit</a>
+          <a href="https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgooseberryos.github.io%2Fblog%2Fgooseberry-os-0.6-beta.html&amp;t=Gooseberry%20OS%200.6%20Beta%3A%20Secure%20Boot%2C%20encryption%2C%20profiles">Hacker News</a>
+          <a href="https://x.com/intent/post?text=Gooseberry%20OS%200.6%20Beta%3A%20Secure%20Boot%2C%20encryption%2C%20profiles&amp;url=https%3A%2F%2Fgooseberryos.github.io%2Fblog%2Fgooseberry-os-0.6-beta.html">X</a>
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgooseberryos.github.io%2Fblog%2Fgooseberry-os-0.6-beta.html">LinkedIn</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="about">
+        <a class="brand small" href="/">
+          <img src="/assets/img/logo.svg" width="28" height="28" alt="">
+          <span class="wordmark">Gooseberry <span>OS</span></span>
+        </a>
+        <p>A light, modern desktop on Debian. An independent project, not affiliated with or endorsed by Debian or SliTaz.</p>
+      </div>
+      <div>
+        <h3>Project</h3>
+        <ul>
+          <li><a href="/#download">Download</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/test-results.html">Test results</a></li>
+          <li><a href="/feed.xml">RSS feed</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Source</h3>
+        <ul>
+          <li><a href="https://github.com/gooseberryos">GitHub</a></li>
+          <li><a href="https://github.com/gooseberryos/gooseberry-live/issues">Report an issue</a></li>
+          <li><a href="https://lab.slitaz.org/cocon/">Cocon</a></li>
+        </ul>
+      </div>
+      <div class="legal">
+        <p>© 2026 Gooseberry OS contributors.</p>
+        <p>Debian is a registered trademark owned by Software in the Public Interest, Inc.</p>
+        <p>Cantarell font: SIL Open Font License 1.1 (<a href="/assets/fonts/OFL.txt">license</a>).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>
