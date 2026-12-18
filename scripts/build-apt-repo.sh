@@ -1,5 +1,5 @@
 #!/bin/sh
-# Build the signed apt repository served at https://gooseberryos.github.io/apt
+# Build the signed apt repository served at https://gooseberryos.org/apt
 # from the newest packages of the sibling repositories.
 #
 #   scripts/build-apt-repo.sh

@@ -44,9 +44,9 @@
     "url": "https://gooseberryos.org/",
     "image": "https://gooseberryos.org/assets/img/social.png",
     "screenshot": "https://gooseberryos.org/assets/img/desktop-1280.png",
-    "softwareVersion": "0.6.0 Beta",
+    "softwareVersion": "0.6.1 Beta",
     "releaseNotes": "https://gooseberryos.org/blog/gooseberry-os-0.6-beta.html",
-    "downloadUrl": "https://github.com/gooseberryos/gooseberry-live/releases/download/v0.6.0/gooseberry-os-0.6.0-amd64.iso",
+    "downloadUrl": "https://github.com/gooseberryos/gooseberry-live/releases/download/v0.6.1/gooseberry-os-0.6.1-amd64.iso",
     "fileSize": "1.2 GB",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     "isAccessibleForFree": true,
@@ -129,7 +129,7 @@
             <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
             <picture>
               <source srcset="/assets/img/desktop-1280.webp 1280w, /assets/img/desktop-1920.webp 1920w" sizes="(min-width: 1140px) 1100px, 100vw" type="image/webp">
-              <img src="/assets/img/desktop-1280.png" width="1280" height="720" fetchpriority="high" alt="The Gooseberry OS 0.6 desktop in the default mixed mode: the Files window showing a Pictures folder and the Image Viewer showing a green meadow, with the dark top bar and the slim dock on the left.">
+              <img src="/assets/img/desktop-1280.png" width="1280" height="720" fetchpriority="high" alt="The Gooseberry OS 0.6.1 desktop in the default mixed mode: the Files window showing a Pictures folder, a terminal showing system information next to the Gooseberry logo, and the Image Viewer showing a green meadow, with the dark top bar and the slim dock on the left.">
             </picture>
           </div>
           <div class="chip c1" aria-hidden="true"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 18V9m5 9V5m5 13v-6m5 6V8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span><span><strong>~⅓ of GNOME</strong>session memory</span></div>
@@ -347,11 +347,13 @@
               <li><strong>Full-disk encryption</strong> in the installer, one passphrase at boot</li>
               <li><strong>Gooseberry updates on by default</strong>, signed, refreshed daily</li>
               <li><strong>Profiles</strong> in the Welcome tour: Developer, Office, Creator, Gamer</li>
-              <li>Visual Studio Code, Podman, Steam, GIMP, Kdenlive and more as optional features</li>
+              <li>Pick any number of optional features and install them in one go: Visual Studio Code, Google Chrome, Podman, Steam, GIMP, Kdenlive and more</li>
+              <li><strong>Window snapping</strong> as in GNOME: drag to the top or a side, or Super+arrows</li>
               <li><strong>GNOME’s greys</strong> for GTK 3 and GTK 4 apps, in light and dark</li>
               <li>A breathing logo on the boot splash</li>
               <li>A new password prompt in the same card style everywhere</li>
               <li>Brightness, volume and microphone keys on laptops</li>
+              <li>Super+T for a terminal, in colour from the first login</li>
               <li>The system calls itself Gooseberry OS (os-release, fastfetch)</li>
             </ul>
           </div>
@@ -378,18 +380,18 @@
         </div>
         <div class="dl-grid">
           <div class="dl-card main reveal">
-            <h3>Gooseberry OS 0.6 Beta</h3>
+            <h3>Gooseberry OS 0.6.1 Beta</h3>
             <p class="fine">Live session and installer · released 17 December 2026 · <a href="/blog/gooseberry-os-0.6-beta.html">release notes</a></p>
-            <a class="btn primary" href="https://github.com/gooseberryos/gooseberry-live/releases/download/v0.6.0/gooseberry-os-0.6.0-amd64.iso"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download the ISO (1.2 GB)</a>
-            <a class="btn ghost" href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.6.0">Release page</a>
+            <a class="btn primary" href="https://github.com/gooseberryos/gooseberry-live/releases/download/v0.6.1/gooseberry-os-0.6.1-amd64.iso"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download the ISO (1.2 GB)</a>
+            <a class="btn ghost" href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.6.1">Release page</a>
             <ul class="spec">
               <li><span>Computer</span><span>64-bit PC (amd64), BIOS or UEFI</span></li>
               <li><span>Secure Boot</span><span>Supported</span></li>
               <li><span>Memory</span><span>2 GB or more</span></li>
               <li><span>Disk</span><span>10 GB or more</span></li>
             </ul>
-            <p class="fine">SHA-256 of gooseberry-os-0.6.0-amd64.iso</p>
-            <div class="hash"><code class="fpr">41c70f0bf9e4bb7dc5a1c1270e1f09b411a3e1eb71c2d2cc870e6326bc185d4a</code></div>
+            <p class="fine">SHA-256 of gooseberry-os-0.6.1-amd64.iso</p>
+            <div class="hash"><code class="fpr">e6fccc94fb48d28a220ca3a8faf1a629a41c445df5649d3323e1a4993647a436</code></div>
             <ol class="steps">
               <li>Write the ISO to a USB stick with GNOME Disks (“Restore Disk Image”), balenaEtcher or <code>dd</code>, or start a virtual machine from it.</li>
               <li>Start the computer from the stick. The live session opens by itself.</li>
@@ -401,8 +403,8 @@
             <p>Add the Gooseberry desktop next to your current one from our signed apt repository, then pick the <strong>Gooseberry</strong> session at login.</p>
 <pre class="code"><code>sudo apt install curl
 sudo curl -fsSLo /usr/share/keyrings/gooseberry-archive-keyring.asc \
-  https://gooseberryos.github.io/apt/gooseberry-archive-keyring.asc
-printf '%s\n' 'Types: deb' 'URIs: https://gooseberryos.github.io/apt' \
+  https://gooseberryos.org/apt/gooseberry-archive-keyring.asc
+printf '%s\n' 'Types: deb' 'URIs: https://gooseberryos.org/apt' \
   'Suites: trixie' 'Components: main' \
   'Signed-By: /usr/share/keyrings/gooseberry-archive-keyring.asc' \
   | sudo tee /etc/apt/sources.list.d/gooseberry.sources

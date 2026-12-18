@@ -14,7 +14,7 @@
     <id>https://gooseberryos.github.io/blog/gooseberry-os-0.6-beta.html</id>
     <published>2026-12-17T12:00:00Z</published>
     <updated>2026-12-17T12:00:00Z</updated>
-    <summary>The first beta boots with Secure Boot on, encrypts the disk, keeps itself up to date from a signed repository, and sets itself up for developers, office work, creators and gamers.</summary>
+    <summary>The first beta, version 0.6.1, boots with Secure Boot on, encrypts the disk, keeps itself up to date from a signed repository, sets itself up for developers, office work, creators and gamers, and snaps windows as GNOME does.</summary>
   </entry>
   <entry>
     <title>Gooseberry OS 0.5.3 Alpha: the first ISO</title>

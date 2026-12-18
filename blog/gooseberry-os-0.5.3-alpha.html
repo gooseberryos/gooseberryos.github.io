@@ -218,8 +218,8 @@
         <h2 id="updates">Gooseberry updates</h2>
         <p>The Gooseberry packages (desktop, theme, settings and the Welcome tour) are published in our signed apt repository. On a system installed from the 0.5.3 ISO, add the repository once in a terminal:</p>
 <pre class="code"><code>sudo curl -fsSLo /usr/share/keyrings/gooseberry-archive-keyring.asc \
-  https://gooseberryos.github.io/apt/gooseberry-archive-keyring.asc
-printf '%s\n' 'Types: deb' 'URIs: https://gooseberryos.github.io/apt' \
+  https://gooseberryos.org/apt/gooseberry-archive-keyring.asc
+printf '%s\n' 'Types: deb' 'URIs: https://gooseberryos.org/apt' \
   'Suites: trixie' 'Components: main' \
   'Signed-By: /usr/share/keyrings/gooseberry-archive-keyring.asc' \
   | sudo tee /etc/apt/sources.list.d/gooseberry.sources

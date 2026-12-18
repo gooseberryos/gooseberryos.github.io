@@ -37,7 +37,7 @@ Every number and every "works today" item must come from the automated VM tests 
 ## apt repository
 
 `apt/` is the signed apt repository for Debian 13 (suite `trixie`, component `main`, amd64),
-served at <https://gooseberryos.github.io/apt>. Rebuild it from the newest tested packages of
+served at <https://gooseberryos.org/apt>. Rebuild it from the newest tested packages of
 `../cocon/dist` and `../gooseberry-desktop/dist`:
 
 ```sh
