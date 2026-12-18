@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JZ30LJP7L7"></script>
+  <script src="/assets/js/analytics.js"></script>
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gooseberry OS — the light, modern desktop on Debian</title>
@@ -61,7 +65,7 @@
       { "@type": "Question", "name": "Can I use Gooseberry OS today?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, as a beta. Every build passes hundreds of automated checks in virtual machines, including Secure Boot and encrypted installs. Real-hardware reports are what the beta needs most, so keep backups and tell us how it goes." } },
       { "@type": "Question", "name": "Is Gooseberry OS Debian?", "acceptedAnswer": { "@type": "Answer", "text": "It is based on Debian 13 and uses Debian's packages, kernel and security updates, but it is an independent project, not made, endorsed or supported by the Debian project." } },
       { "@type": "Question", "name": "What is Cocon?", "acceptedAnswer": { "@type": "Answer", "text": "Cocon is a lightweight GTK desktop written by Christophe Lincoln and other SliTaz contributors for SliTaz GNU/Linux, under a BSD license. Gooseberry packages it for Debian and adds patches, a theme and settings." } },
-      { "@type": "Question", "name": "Does Gooseberry OS collect data?", "acceptedAnswer": { "@type": "Answer", "text": "No. There is no telemetry and no account. This website has no analytics, no cookies and no third-party requests." } }
+      { "@type": "Question", "name": "Does Gooseberry OS collect data?", "acceptedAnswer": { "@type": "Answer", "text": "The operating system itself has no telemetry and no account. This website uses Google Analytics to understand traffic; no data is collected from Gooseberry OS installs." } }
     ]
   }
   </script>
@@ -134,7 +138,7 @@
           </div>
           <div class="chip c1" aria-hidden="true"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 18V9m5 9V5m5 13v-6m5 6V8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span><span><strong>~⅓ of GNOME</strong>session memory</span></div>
           <div class="chip c2" aria-hidden="true"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>Secure Boot</strong>signed boot chain</span></div>
-          <div class="chip c3" aria-hidden="true"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>278 checks</strong>passed on every build</span></div>
+          <div class="chip c3" aria-hidden="true"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>319 checks</strong>passed on every build</span></div>
         </div>
       </div>
     </section>
@@ -145,7 +149,7 @@
           <div class="proof-item"><span class="num">223 MiB</span><span class="cap">idle desktop session</span></div>
           <div class="proof-item"><span class="num">Debian 13</span><span class="cap">packages, kernel, security updates</span></div>
           <div class="proof-item"><span class="num">319</span><span class="cap">automated checks per build</span></div>
-          <div class="proof-item"><span class="num">0</span><span class="cap">trackers, accounts or ads</span></div>
+          <div class="proof-item"><span class="num">0</span><span class="cap">accounts or ads</span></div>
         </div>
       </div>
     </section>
@@ -202,7 +206,7 @@
           <article class="tile span3 reveal">
             <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
             <h3>Private by default</h3>
-            <p>No telemetry, no accounts, no ads. The only automatic connections are Debian’s update check and the network connectivity test. This site has no trackers either.</p>
+            <p>No telemetry, no accounts, no ads. The only automatic connections are Debian’s update check and the network connectivity test. This website uses Google Analytics to understand visitor traffic.</p>
           </article>
         </div>
       </div>
@@ -481,7 +485,7 @@ sudo apt install gooseberry-desktop</code></pre>
         </details>
         <details>
           <summary>Does it collect data?</summary>
-          <p>No. Gooseberry OS has no telemetry. The only automatic connections are Debian’s: the daily package list update and NetworkManager’s connectivity check (to open captive portal sign-in pages). This website has no analytics, no cookies and no third-party requests.</p>
+          <p>Gooseberry OS itself has no telemetry. The only automatic connections are Debian’s: the daily package list update and NetworkManager’s connectivity check (to open captive portal sign-in pages). This website uses Google Analytics to understand visitor traffic.</p>
         </details>
         <details>
           <summary>How can I help?</summary>
