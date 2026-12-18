@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- include:analytics -->
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gooseberry OS — the light, modern desktop on Debian</title>
+  <meta name="description" content="Gooseberry OS 0.6 Beta: a GNOME-like desktop flow on Debian 13 that uses a third of GNOME's memory. Secure Boot, disk encryption, signed updates, free.">
+  <link rel="canonical" href="https://gooseberryos.org/">
+  <meta name="theme-color" content="#0c1013" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gooseberry OS">
+  <meta property="og:title" content="Gooseberry OS 0.6 Beta — the light, modern desktop on Debian">
+  <meta property="og:description" content="A GNOME-like desktop flow on Debian 13 with a third of GNOME's memory use. Secure Boot, disk encryption and signed updates. Free and open source.">
+  <meta property="og:url" content="https://gooseberryos.org/">
+  <meta property="og:image" content="https://gooseberryos.org/assets/img/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Gooseberry OS logo, a green gooseberry, with the tagline: a light, modern desktop on a Debian base.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gooseberry OS 0.6 Beta — the light, modern desktop on Debian">
+  <meta name="twitter:description" content="A GNOME-like desktop flow on Debian 13 with a third of GNOME's memory use. Secure Boot, disk encryption, signed updates.">
+  <meta name="twitter:image" content="https://gooseberryos.org/assets/img/social.png">
+
+<!-- include:head-icons -->
+  <link rel="alternate" type="application/atom+xml" title="Gooseberry OS blog" href="/feed.xml">
+<!-- include:head-font -->
+  <link rel="preload" as="image" href="/assets/img/desktop-1280.webp" imagesrcset="/assets/img/desktop-1280.webp 1280w, /assets/img/desktop-1920.webp 1920w" imagesizes="(min-width: 1140px) 1100px, 100vw" type="image/webp">
+<!-- include:head-css -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Gooseberry OS",
+    "applicationCategory": "OperatingSystem",
+    "operatingSystem": "Linux (based on Debian 13)",
+    "description": "A light, modern desktop operating system on Debian 13 with a GNOME-like workflow, Secure Boot, disk encryption and signed updates.",
+    "url": "https://gooseberryos.org/",
+    "image": "https://gooseberryos.org/assets/img/social.png",
+    "screenshot": "https://gooseberryos.org/assets/img/desktop-1280.png",
+    "softwareVersion": "0.6.1 Beta",
+    "releaseNotes": "https://gooseberryos.org/blog/gooseberry-os-0.6-beta.html",
+    "downloadUrl": "https://github.com/gooseberryos/gooseberry-live/releases/download/v0.6.1/gooseberry-os-0.6.1-amd64.iso",
+    "fileSize": "1.2 GB",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "isAccessibleForFree": true,
+    "codeRepository": "https://github.com/gooseberryos"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Can I use Gooseberry OS today?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, as a beta. Every build passes hundreds of automated checks in virtual machines, including Secure Boot and encrypted installs. Real-hardware reports are what the beta needs most, so keep backups and tell us how it goes." } },
+      { "@type": "Question", "name": "Is Gooseberry OS Debian?", "acceptedAnswer": { "@type": "Answer", "text": "It is based on Debian 13 and uses Debian's packages, kernel and security updates, but it is an independent project, not made, endorsed or supported by the Debian project." } },
+      { "@type": "Question", "name": "What is Cocon?", "acceptedAnswer": { "@type": "Answer", "text": "Cocon is a lightweight GTK desktop written by Christophe Lincoln and other SliTaz contributors for SliTaz GNU/Linux, under a BSD license. Gooseberry packages it for Debian and adds patches, a theme and settings." } },
+      { "@type": "Question", "name": "Does Gooseberry OS collect data?", "acceptedAnswer": { "@type": "Answer", "text": "The operating system itself has no telemetry and no account. This website uses Google Analytics to understand traffic; no data is collected from Gooseberry OS installs." } }
+    ]
+  }
+  </script>
+  <script>
+    /* Apply the saved theme before first paint to avoid a flash. */
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') r.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+<!-- include:header home="" -->
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap">
+        <p class="pill"><span class="dot" aria-hidden="true"></span><a href="/blog/gooseberry-os-0.6-beta.html">0.6 Beta is out: Secure Boot, encryption, signed updates <span class="arrow" aria-hidden="true">→</span></a></p>
+        <h1>The calm desktop that <span class="grad">stays light.</span></h1>
+        <p class="lead">Gooseberry OS gives you the familiar, GNOME-like way of working — top bar, overview, app grid, quick settings — on a rock-solid Debian 13 base, using about a third of the memory.</p>
+        <div class="cta">
+          <a class="btn primary" href="#download"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download 0.6 Beta</a>
+          <a class="btn ghost" href="#tour">Take the tour</a>
+        </div>
+        <ul class="meta-row">
+          <li>Free and open source</li>
+          <li>No telemetry</li>
+          <li>64-bit PCs, BIOS and UEFI</li>
+        </ul>
+
+        <div class="hero-stage">
+          <div class="frame">
+            <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <picture>
+              <source srcset="/assets/img/desktop-1280.webp 1280w, /assets/img/desktop-1920.webp 1920w" sizes="(min-width: 1140px) 1100px, 100vw" type="image/webp">
+              <img src="/assets/img/desktop-1280.png" width="1280" height="720" fetchpriority="high" alt="The Gooseberry OS 0.6.1 desktop in the default mixed mode: the Files window showing a Pictures folder with the Gooseberry wallpapers, a terminal showing system information next to the Gooseberry logo, and the Image Viewer showing the dark Gooseberry wallpaper, with the dark top bar and the slim dock on the left.">
+            </picture>
+          </div>
+          <div class="chip c1" aria-hidden="true"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 18V9m5 9V5m5 13v-6m5 6V8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span><span><strong>~⅓ of GNOME</strong>session memory</span></div>
+          <div class="chip c2" aria-hidden="true"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>Secure Boot</strong>signed boot chain</span></div>
+          <div class="chip c3" aria-hidden="true"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>319 checks</strong>passed on every build</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof" aria-label="Gooseberry OS in numbers">
+      <div class="wrap">
+        <div class="proof-grid reveal">
+          <div class="proof-item"><span class="num">223 MiB</span><span class="cap">idle desktop session</span></div>
+          <div class="proof-item"><span class="num">Debian 13</span><span class="cap">packages, kernel, security updates</span></div>
+          <div class="proof-item"><span class="num">319</span><span class="cap">automated checks per build</span></div>
+          <div class="proof-item"><span class="num">0</span><span class="cap">accounts or ads</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Why Gooseberry</span>
+          <h2>Everything you expect. <span class="grad">Nothing you don’t.</span></h2>
+          <p class="section-lead">Small like the fruit, with everything inside that matters: a polished desktop, sensible defaults, and the stability of Debian.</p>
+        </div>
+        <div class="bento">
+          <article class="tile span4 feature reveal">
+            <div>
+              <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="14" y="3" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="3" y="14" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="14" y="14" width="7" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+              <h3>The flow you already know</h3>
+              <p>Press <span class="kbd">Super</span> for the overview of your windows and desktops, <span class="kbd">Super</span>+<span class="kbd">A</span> for every app, and just type to search. Three-finger swipes switch desktops on a touchpad.</p>
+            </div>
+            <picture>
+              <source srcset="/assets/img/shot-apps-1280.webp" type="image/webp">
+              <img class="shot" src="/assets/img/shot-apps-1280.png" width="1280" height="720" loading="lazy" alt="The app grid on the dimmed wallpaper: a search field above the installed applications, with categories on the left.">
+            </picture>
+          </article>
+          <article class="tile span2 reveal">
+            <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+            <h3>Light by design</h3>
+            <p>Fast native apps and nothing idle in the background. Extras like printing, Bluetooth tools or Flatpak are a switch away, not preinstalled.</p>
+          </article>
+          <article class="tile span2 reveal">
+            <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+            <h3>Secure from the first boot</h3>
+            <p>Boots with Secure Boot on, through Debian’s signed boot loader. Encrypt the whole disk in the installer with one passphrase.</p>
+          </article>
+          <article class="tile span2 reveal">
+            <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>Updates that just arrive</h3>
+            <p>Debian’s security fixes and Gooseberry’s own packages come from signed repositories. A quiet notification offers them, one click installs them.</p>
+          </article>
+          <article class="tile span2 reveal">
+            <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></span>
+            <h3>Light, mixed or dark</h3>
+            <p>GNOME’s greys and eight accent colours, from the boot splash to the window buttons. Your apps match, GTK 3 and GTK 4 alike.</p>
+          </article>
+          <article class="tile span2 reveal">
+            <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2 19h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <h3>Laptop-ready</h3>
+            <p>Wi-Fi and Bluetooth in the top bar, brightness and volume keys, tap to click, natural scrolling and firmware for common chips.</p>
+          </article>
+          <article class="tile span3 reveal">
+            <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <h3>Debian underneath</h3>
+            <p>Debian 13 “trixie” with its own packages, kernel and security updates. Gooseberry only adds a small set of packages on top, so every Debian guide and package still works.</p>
+          </article>
+          <article class="tile span3 reveal">
+            <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+            <h3>Private by default</h3>
+            <p>No telemetry, no accounts, no ads. The only automatic connections are Debian’s update check and the network connectivity test. This website uses Google Analytics to understand visitor traffic.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="profiles" class="section alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Make it yours</span>
+          <h2>Tell it what you do. <span class="grad">It sets itself up.</span></h2>
+          <p class="section-lead">At the first login, the Welcome tour asks what you will use the computer for, then installs the right apps after one password. Pick any mix; change it later in Optional Features.</p>
+        </div>
+        <div class="profiles">
+          <article class="profile reveal">
+            <span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>Developer</h3>
+            <ul><li>Git</li><li>Build tools</li><li>Visual Studio Code</li><li>Podman containers</li></ul>
+          </article>
+          <article class="profile reveal">
+            <span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12h7M9 16h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <h3>Office and study</h3>
+            <ul><li>LibreOffice</li><li>Printing</li><li>Scanning</li><li>Spell checking</li><li>Fonts</li></ul>
+          </article>
+          <article class="profile reveal">
+            <span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="9" r="1.5" fill="currentColor"/><circle cx="15" cy="9" r="1.5" fill="currentColor"/><circle cx="8" cy="14" r="1.5" fill="currentColor"/></svg></span>
+            <h3>Creator</h3>
+            <ul><li>GIMP</li><li>Inkscape</li><li>Kdenlive</li><li>Audacity</li><li>darktable</li><li>Codecs</li></ul>
+          </article>
+          <article class="profile reveal">
+            <span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 11v3M5.5 12.5h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="11.5" r="1.2" fill="currentColor"/><circle cx="18" cy="14" r="1.2" fill="currentColor"/></svg></span>
+            <h3>Gamer</h3>
+            <ul><li>Steam</li><li>Vulkan drivers</li><li>GameMode</li><li>Flatpak</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tour" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Take the tour</span>
+          <h2>Real sessions, <span class="grad">not mock-ups.</span></h2>
+          <p class="section-lead">Every picture is a real Gooseberry OS 0.6 session, captured by our automated tests in a virtual machine. Nothing is edited.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Screenshots">
+          <button type="button" role="tab" id="t-light" aria-controls="p-light" aria-selected="true">Light</button>
+          <button type="button" role="tab" id="t-dark" aria-controls="p-dark" aria-selected="false">Dark</button>
+          <button type="button" role="tab" id="t-web" aria-controls="p-web" aria-selected="false">Web</button>
+          <button type="button" role="tab" id="t-quick" aria-controls="p-quick" aria-selected="false">Quick settings</button>
+          <button type="button" role="tab" id="t-lock" aria-controls="p-lock" aria-selected="false">Lock screen</button>
+        </div>
+        <div class="panels">
+          <div class="panel" role="tabpanel" id="p-light" aria-labelledby="t-light">
+            <figure>
+              <div class="frame"><picture><source srcset="/assets/img/shot-light-1280.webp 1280w, /assets/img/shot-light-1920.webp 1920w" sizes="(min-width: 1140px) 1100px, 100vw" type="image/webp"><img src="/assets/img/shot-light-1280.png" width="1280" height="720" loading="lazy" data-zoom="/assets/img/shot-light-1920.webp" alt="Light mode: the Files window showing a Documents folder and the Text Editor showing a weekend trip plan, on a light green wallpaper."></picture></div>
+              <figcaption><strong>Light mode</strong> with Files and Text Editor.</figcaption>
+            </figure>
+          </div>
+          <div class="panel" role="tabpanel" id="p-dark" aria-labelledby="t-dark">
+            <figure>
+              <div class="frame"><picture><source srcset="/assets/img/shot-dark-1280.webp 1280w, /assets/img/shot-dark-1920.webp 1920w" sizes="(min-width: 1140px) 1100px, 100vw" type="image/webp"><img src="/assets/img/shot-dark-1280.png" width="1280" height="720" loading="lazy" data-zoom="/assets/img/shot-dark-1920.webp" alt="Dark mode: the Image Viewer showing a night sky and a terminal with fastfetch listing Gooseberry OS, the Cocon desktop and the theme."></picture></div>
+              <figcaption><strong>Dark mode</strong>: one switch turns windows, wallpaper and borders dark.</figcaption>
+            </figure>
+          </div>
+          <div class="panel" role="tabpanel" id="p-web" aria-labelledby="t-web">
+            <figure>
+              <div class="frame"><picture><source srcset="/assets/img/shot-browser-1280.webp 1280w, /assets/img/shot-browser-1920.webp 1920w" sizes="(min-width: 1140px) 1100px, 100vw" type="image/webp"><img src="/assets/img/shot-browser-1280.png" width="1280" height="720" loading="lazy" data-zoom="/assets/img/shot-browser-1920.webp" alt="GNOME Web showing the Gooseberry OS home page, next to the Files window."></picture></div>
+              <figcaption><strong>GNOME Web</strong> is the light default browser. Firefox is one switch away.</figcaption>
+            </figure>
+          </div>
+          <div class="panel" role="tabpanel" id="p-quick" aria-labelledby="t-quick">
+            <figure>
+              <div class="frame"><picture><source srcset="/assets/img/shot-quick-1280.webp" type="image/webp"><img src="/assets/img/shot-quick-1280.png" width="1280" height="720" loading="lazy" data-zoom="/assets/img/shot-quick-1280.webp" alt="The quick settings open from the top bar: dark mode switch, sound slider, network and memory, and the Leave button."></picture></div>
+              <figcaption><strong>Quick settings</strong>: Wi-Fi, dark mode, sound and power from the top bar.</figcaption>
+            </figure>
+          </div>
+          <div class="panel" role="tabpanel" id="p-lock" aria-labelledby="t-lock">
+            <figure>
+              <div class="frame"><picture><source srcset="/assets/img/shot-locked-1280.webp 1280w, /assets/img/shot-locked-1920.webp 1920w" sizes="(min-width: 1140px) 1100px, 100vw" type="image/webp"><img src="/assets/img/shot-locked-1280.png" width="1280" height="720" loading="lazy" data-zoom="/assets/img/shot-locked-1920.webp" alt="The lock screen: a large clock and the date over the green wallpaper, the user's initial in a green circle, the name and a password field."></picture></div>
+              <figcaption><strong>Lock screen</strong>: a clock, your name and a password field on the wallpaper.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="thumbs">
+          <figure class="reveal"><picture><source srcset="/assets/img/shot-welcome-1280.webp" type="image/webp"><img src="/assets/img/shot-welcome-1280.png" width="1280" height="720" loading="lazy" data-zoom="/assets/img/shot-welcome-1280.webp" alt="The Welcome tour on its look page: previews of light, mixed and dark mode and eight accent colours."></picture><figcaption><strong>Welcome tour.</strong> Pick a look and an accent.</figcaption></figure>
+          <figure class="reveal"><picture><source srcset="/assets/img/shot-profiles-1280.webp" type="image/webp"><img src="/assets/img/shot-profiles-1280.png" width="1280" height="720" loading="lazy" data-zoom="/assets/img/shot-profiles-1280.webp" alt="The Welcome tour asking what the computer will be used for: Developer, Office and study, Creator and Gamer."></picture><figcaption><strong>Profiles.</strong> Developer, office, creator, gamer.</figcaption></figure>
+          <figure class="reveal"><picture><source srcset="/assets/img/shot-features-1280.webp" type="image/webp"><img src="/assets/img/shot-features-1280.png" width="1280" height="720" loading="lazy" data-zoom="/assets/img/shot-features-1280.webp" alt="Optional Features: switches for apps and tools grouped by profile."></picture><figcaption><strong>Optional Features.</strong> One switch per app.</figcaption></figure>
+          <figure class="reveal"><picture><source srcset="/assets/img/shot-login-1280.webp" type="image/webp"><img src="/assets/img/shot-login-1280.png" width="1280" height="800" loading="lazy" data-zoom="/assets/img/shot-login-1280.webp" alt="The login screen on the blurred wallpaper: a large clock and date above the user's initial, name and password field."></picture><figcaption><strong>Login</strong> on the blurred wallpaper.</figcaption></figure>
+        </div>
+        <p class="gallery-note">The desktop is <a href="https://lab.slitaz.org/cocon/">Cocon</a>, by Christophe Lincoln and the SliTaz contributors, with Gooseberry’s theme and settings.</p>
+      </div>
+    </section>
+
+    <section id="light" class="section alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Measured, not guessed</span>
+          <h2>A third of the memory. <span class="grad">Same flow.</span></h2>
+          <p class="section-lead">Idle memory of the whole desktop session, display server included, in identical virtual machines.</p>
+        </div>
+        <div class="measure">
+          <div>
+            <div class="bars" role="table" aria-label="Idle desktop session memory">
+              <div class="bar-row" role="row">
+                <span class="bar-label" role="rowheader">Gooseberry (Cocon desktop) <span class="v">223 MiB</span></span>
+                <span class="bar" role="cell" style="--v:223"><span class="bar-fill"></span><span class="sr-only">223 MiB</span></span>
+              </div>
+              <div class="bar-row" role="row">
+                <span class="bar-label" role="rowheader">GNOME 48 on Wayland <span class="v">633 MiB</span></span>
+                <span class="bar muted" role="cell" style="--v:633"><span class="bar-fill"></span><span class="sr-only">633 MiB</span></span>
+              </div>
+            </div>
+            <div class="stats">
+              <div class="stat"><span class="num">505 MiB</span><span class="cap">whole system in RAM with Gooseberry, against 984 MiB with GNOME</span></div>
+              <div class="stat"><span class="num">1.0 GiB</span><span class="cap">disk space the desktop adds, browser included, against 2.4 GiB for GNOME</span></div>
+            </div>
+          </div>
+          <div class="big-ratio reveal">
+            <span class="num grad">2.8×</span>
+            <p>less session memory than GNOME, so an older laptop or a 4 GB machine stays quick.</p>
+          </div>
+        </div>
+        <details class="method">
+          <summary>How we measured</summary>
+          <p>Debian 13 virtual machine (KVM, 4 GiB RAM, 2 CPUs). Both were measured on 18 December 2026. Each desktop got its own fresh VM with the same base packages and the same login manager (LightDM with automatic login), and was left idle for two minutes after login (for Gooseberry, with the Welcome tour already seen, as on every login after the first); the median of five samples, ten seconds apart, is shown. Gooseberry is the Cocon desktop with the Gooseberry packages of the 0.6.1 Beta release and their recommended packages, which include the GNOME Web browser, NetworkManager, PipeWire sound and the boot splash; GNOME is Debian’s <code>gnome-core</code> with its recommended packages, on Wayland. Session memory is the sum of PSS (proportional set size, which counts shared memory only once) of all processes of the user plus the X server (for GNOME, Xwayland runs as the user and is included). RAM used is the memory the kernel cannot give back (MemTotal minus MemAvailable). The benchmark script is <a href="https://github.com/gooseberryos/gooseberry-tests">bench.sh in gooseberry-tests</a>.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="status" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">0.6 Beta</span>
+          <h2>What’s new, <span class="grad">what’s next.</span></h2>
+          <p class="section-lead">Everything under “New in 0.6” is checked by automated tests in a virtual machine on every build. See the <a href="/test-results.html">latest test results</a> and the <a href="/hardware.html">hardware status</a> of real computers.</p>
+        </div>
+        <div class="columns">
+          <div class="col reveal">
+            <h3 class="col-title ok">New in 0.6</h3>
+            <ul class="checks">
+              <li><strong>Secure Boot</strong> through Debian’s signed shim and GRUB</li>
+              <li><strong>Full-disk encryption</strong> in the installer, one passphrase at boot</li>
+              <li><strong>Gooseberry updates on by default</strong>, signed, refreshed daily</li>
+              <li><strong>Profiles</strong> in the Welcome tour: Developer, Office, Creator, Gamer</li>
+              <li>Pick any number of optional features and install them in one go: Visual Studio Code, Google Chrome, Podman, Steam, GIMP, Kdenlive and more</li>
+              <li><strong>Window snapping</strong> as in GNOME: drag to the top or a side, or Super+arrows</li>
+              <li><strong>GNOME’s greys</strong> for GTK 3 and GTK 4 apps, in light and dark</li>
+              <li>A breathing logo on the boot splash</li>
+              <li>A new password prompt in the same card style everywhere</li>
+              <li>Brightness, volume and microphone keys on laptops</li>
+              <li>Super+T for a terminal, in colour from the first login</li>
+              <li>The system calls itself Gooseberry OS (os-release, fastfetch)</li>
+            </ul>
+          </div>
+          <div class="col reveal">
+            <h3 class="col-title next">Next</h3>
+            <ul class="todo">
+              <li>More reports from real computers: <a href="/hardware.html">one so far</a>, <a href="#community">help welcome</a></li>
+              <li>Translations</li>
+              <li>Blur behind panels on hardware graphics</li>
+              <li>A graphical passphrase prompt for encrypted disks</li>
+              <li>1.0: a stable release for everyday use</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="section alt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow" id="download">Download</span>
+          <h2>Try it in <span class="grad">five minutes.</span></h2>
+          <p class="section-lead">Boot the live session from a USB stick or a virtual machine, look around, then install with the graphical installer.</p>
+        </div>
+        <div class="dl-grid">
+          <div class="dl-card main reveal">
+            <h3>Gooseberry OS 0.6.1 Beta</h3>
+            <p class="fine">Live session and installer · released 17 December 2026 · <a href="/blog/gooseberry-os-0.6-beta.html">release notes</a></p>
+            <a class="btn primary" href="https://github.com/gooseberryos/gooseberry-live/releases/download/v0.6.1/gooseberry-os-0.6.1-amd64.iso"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download the ISO (1.2 GB)</a>
+            <a class="btn ghost" href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.6.1">Release page</a>
+            <ul class="spec">
+              <li><span>Computer</span><span>64-bit PC (amd64), BIOS or UEFI</span></li>
+              <li><span>Secure Boot</span><span>Supported</span></li>
+              <li><span>Memory</span><span>2 GB or more</span></li>
+              <li><span>Disk</span><span>10 GB or more</span></li>
+            </ul>
+            <p class="fine">SHA-256 of gooseberry-os-0.6.1-amd64.iso</p>
+            <div class="hash"><code class="fpr">e6fccc94fb48d28a220ca3a8faf1a629a41c445df5649d3323e1a4993647a436</code></div>
+            <ol class="steps">
+              <li>Write the ISO to a USB stick with GNOME Disks (“Restore Disk Image”), balenaEtcher or <code>dd</code>, or start a virtual machine from it.</li>
+              <li>Start the computer from the stick. The live session opens by itself.</li>
+              <li>Click <strong>Install Gooseberry OS</strong> at the top of the dock. Back up your files first.</li>
+            </ol>
+          </div>
+          <div class="dl-card reveal">
+            <h3>Already on Debian 13?</h3>
+            <p>Add the Gooseberry desktop next to your current one from our signed apt repository, then pick the <strong>Gooseberry</strong> session at login.</p>
+<pre class="code"><code>sudo apt install curl
+sudo curl -fsSLo /usr/share/keyrings/gooseberry-archive-keyring.asc \
+  https://gooseberryos.org/apt/gooseberry-archive-keyring.asc
+printf '%s\n' 'Types: deb' 'URIs: https://gooseberryos.org/apt' \
+  'Suites: trixie' 'Components: main' \
+  'Signed-By: /usr/share/keyrings/gooseberry-archive-keyring.asc' \
+  | sudo tee /etc/apt/sources.list.d/gooseberry.sources
+sudo apt update
+sudo apt install gooseberry-desktop</code></pre>
+            <p class="fine">Signing key fingerprint: <code class="fpr">1199 C23A D5B7 8F80 5390 7EA0 91F5 0419 C0C5 8D3F</code></p>
+            <details>
+              <summary>What else changes on the system</summary>
+              <ul>
+                <li><strong>System name:</strong> the gooseberry-base package names the system Gooseberry OS in /usr/lib/os-release and /etc/issue (Debian’s files are kept aside and come back when it is removed). It is a dependency of gooseberry-desktop.</li>
+                <li><strong>Boot splash:</strong> the Gooseberry logo at start-up and shutdown (Plymouth), and “quiet splash” on the kernel command line. To keep your current boot screen, install with <code>sudo apt install gooseberry-desktop gooseberry-boot-</code></li>
+                <li><strong>Compressed swap in memory</strong> (zram) for the whole system.</li>
+                <li><strong>Touchpads</strong> in X11 sessions: tap to click and natural scrolling.</li>
+                <li><strong>Defaults in other X11 desktops:</strong> the Gooseberry GTK theme, the Cantarell font and the settings in /etc/xdg/gooseberry, unless a desktop or user sets its own.</li>
+                <li><strong>Daily package list refresh</strong> (APT::Periodic::Update-Package-Lists) and a notification when packages can be upgraded.</li>
+                <li><strong>Obsolete hardware drivers</strong> (floppy, parallel port, ISDN, ATM, ARCnet, FDDI, amateur radio, AppleTalk, X.25, gameport) are not loaded, and new kernel packages install without them. Delete <code>/etc/dpkg/dpkg.cfg.d/gooseberry-legacy-modules</code> and <code>/etc/modprobe.d/gooseberry-legacy.conf</code> to get them back.</li>
+                <li><strong>Captive portals:</strong> NetworkManager checks connectivity against Debian’s test page (network-test.debian.org), as on Debian’s own desktops, so hotel and café sign-in pages open by themselves. Remove <code>network-manager-config-connectivity-debian</code> to turn it off.</li>
+              </ul>
+              <p>To remove everything: <code>sudo apt purge gooseberry-desktop gooseberry-base gooseberry-settings gooseberry-theme gooseberry-boot gooseberry-welcome gooseberry-archive-keyring cocon</code></p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="community" class="section">
+      <div class="wrap">
+        <div class="community reveal">
+          <span class="eyebrow">Help shape the beta</span>
+          <h2>The beta needs your computer.</h2>
+          <p class="lead">Every build passes hundreds of checks in virtual machines. What it needs now is real laptops and desktops: tell us what worked and what did not, star the project, and pass it on.</p>
+          <div class="cta">
+            <a class="btn primary" href="https://github.com/gooseberryos/gooseberry-live/issues/new">Report how it ran</a>
+            <a class="btn ghost" href="https://github.com/gooseberryos">Star on GitHub</a>
+          </div>
+          <div class="share" role="group" aria-label="Share Gooseberry OS">
+            <a href="https://mastodonshare.com/?text=Gooseberry%20OS%200.6%20Beta%3A%20a%20light%2C%20GNOME-like%20desktop%20on%20Debian%2013&amp;url=https%3A%2F%2Fgooseberryos.org%2F">Mastodon</a>
+            <a href="https://bsky.app/intent/compose?text=Gooseberry%20OS%200.6%20Beta%3A%20a%20light%2C%20GNOME-like%20desktop%20on%20Debian%2013%20https%3A%2F%2Fgooseberryos.org%2F">Bluesky</a>
+            <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fgooseberryos.org%2F&amp;title=Gooseberry%20OS%200.6%20Beta%3A%20a%20light%2C%20GNOME-like%20desktop%20on%20Debian%2013">Reddit</a>
+            <a href="https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgooseberryos.org%2F&amp;t=Gooseberry%20OS%200.6%20Beta%3A%20a%20light%2C%20GNOME-like%20desktop%20on%20Debian%2013">Hacker News</a>
+            <a href="https://x.com/intent/post?text=Gooseberry%20OS%200.6%20Beta%3A%20a%20light%2C%20GNOME-like%20desktop%20on%20Debian%2013&amp;url=https%3A%2F%2Fgooseberryos.org%2F">X</a>
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgooseberryos.org%2F">LinkedIn</a>
+            <a href="/feed.xml">RSS feed</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section alt">
+      <div class="wrap narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions</h2>
+        </div>
+        <details>
+          <summary>Can I use it today?</summary>
+          <p>Yes, as a beta. Every build passes hundreds of automated checks in virtual machines, including Secure Boot and encrypted installs. Real-hardware reports are what the beta needs most, so keep backups and <a href="#community">tell us how it goes</a>.</p>
+        </details>
+        <details>
+          <summary>Is this Debian?</summary>
+          <p>Gooseberry OS is based on Debian 13 and uses Debian’s packages, kernel and security updates, but it is an independent project. It is not made, endorsed or supported by the Debian project.</p>
+        </details>
+        <details>
+          <summary>What is Cocon?</summary>
+          <p><a href="https://lab.slitaz.org/cocon/">Cocon</a> is a lightweight GTK desktop written by Christophe Lincoln and other SliTaz contributors for SliTaz GNU/Linux, released under a BSD license. Its panel, dock, file manager, login screen and settings are what you see in the screenshots. Gooseberry packages it for Debian and adds patches, a theme and settings. Gooseberry is not affiliated with SliTaz.</p>
+        </details>
+        <details>
+          <summary>How is it different from Xfce or LXQt?</summary>
+          <p>Those are full desktops with their own way of working. Gooseberry aims for GNOME’s flow — an overview, an app grid with search, quick settings, header bars and GNOME’s look — while staying close to their memory use.</p>
+        </details>
+        <details>
+          <summary>Will I be able to keep my current Debian?</summary>
+          <p>Yes. The <a href="#install">Gooseberry packages</a> add a Gooseberry session next to your current desktop. A few system-wide defaults change; the download section lists them.</p>
+        </details>
+        <details>
+          <summary>Does it collect data?</summary>
+          <p>Gooseberry OS itself has no telemetry. The only automatic connections are Debian’s: the daily package list update and NetworkManager’s connectivity check (to open captive portal sign-in pages). This website uses Google Analytics to understand visitor traffic.</p>
+        </details>
+        <details>
+          <summary>How can I help?</summary>
+          <p>Try the beta on your computer and <a href="https://github.com/gooseberryos/gooseberry-live/issues">open an issue</a> with your model and what you saw. Star the repositories, share the project, and watch for translations, which come next.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="credits" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Credits</span>
+          <h2>Built on the shoulders of free software</h2>
+        </div>
+        <ul class="credits">
+          <li class="featured">
+            <h3><a href="https://lab.slitaz.org/cocon/">Cocon</a>, from <a href="https://www.slitaz.org/">SliTaz GNU/Linux</a></h3>
+            <p>The desktop: panel, dock, overview and app grid, file manager, login screen, settings and more, by Christophe Lincoln and the SliTaz contributors. BSD license. Gooseberry adds Debian packaging, patches, a theme and settings. Without their work Gooseberry OS would not exist.</p>
+          </li>
+          <li>
+            <h3><a href="https://www.debian.org/">Debian</a></h3>
+            <p>The base system: packages, kernel and security updates.</p>
+          </li>
+          <li>
+            <h3><a href="https://github.com/lassekongo83/adw-gtk3">adw-gtk3</a></h3>
+            <p>GNOME’s libadwaita look for GTK 3 and GTK 4 apps. LGPL-2.1.</p>
+          </li>
+          <li>
+            <h3><a href="https://openbox.org/">Openbox</a> and <a href="https://github.com/yshui/picom">picom</a></h3>
+            <p>Window manager and compositor. GPL-2.0 or later; MIT and MPL-2.0.</p>
+          </li>
+          <li>
+            <h3><a href="https://calamares.io/">Calamares</a></h3>
+            <p>The graphical installer. GPL-3.0 or later.</p>
+          </li>
+          <li>
+            <h3><a href="https://gitlab.freedesktop.org/plymouth/plymouth">Plymouth</a></h3>
+            <p>The boot splash. GPL-2.0 or later.</p>
+          </li>
+          <li>
+            <h3><a href="https://gitlab.gnome.org/GNOME/adwaita-icon-theme">Adwaita icons</a> and <a href="https://gitlab.gnome.org/GNOME/cantarell-fonts">Cantarell</a></h3>
+            <p>Icons and typeface, from the GNOME project. CC BY-SA and LGPL-3; SIL Open Font License 1.1.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+<!-- include:footer -->

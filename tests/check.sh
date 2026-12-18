@@ -12,6 +12,9 @@ CHROME="${CHROME:-$(command -v google-chrome || command -v chromium || command -
 rm -rf "$OUT"; mkdir -p "$OUT/shots"
 fail=0
 
+echo "== build pages from src/"
+python3 scripts/build.py
+
 started=""
 if ! curl -fs "$URL/" >/dev/null 2>&1; then
 	python3 -m http.server "$PORT" --bind 127.0.0.1 >/dev/null 2>&1 &

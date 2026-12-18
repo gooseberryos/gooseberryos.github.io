@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- include:analytics -->
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hardware status — Gooseberry OS</title>
+  <meta name="description" content="Gooseberry OS on real computers: hardware test reports for the 0.6 Beta, from the live session and the installed system. First report: HP Laptop 15s-fq1xxx.">
+  <link rel="canonical" href="https://gooseberryos.org/hardware.html">
+  <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gooseberry OS">
+  <meta property="og:title" content="Hardware status — Gooseberry OS">
+  <meta property="og:description" content="Gooseberry OS on real computers: hardware test reports for the 0.6 Beta, from the live session and the installed system. First report: HP Laptop 15s-fq1xxx.">
+  <meta property="og:url" content="https://gooseberryos.org/hardware.html">
+  <meta property="og:image" content="https://gooseberryos.org/assets/img/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+<!-- include:head-icons -->
+<!-- include:head-font -->
+<!-- include:head-css -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+<!-- include:header home="/" -->
+
+  <main id="main">
+    <section class="section results-page">
+      <div class="wrap">
+        <h1>Hardware status</h1>
+        <p class="section-lead">The <a href="/test-results.html">automated tests</a> run in
+        virtual machines. This page lists what real computers reported. Each report comes from
+        the Gooseberry hardware test, which checks the graphics, Wi-Fi, sound, keys, battery
+        and suspend, and asks the tester what they can see and hear.</p>
+
+        <div class="verdict pass">
+          <p class="verdict-main">1 computer tested: works, with notes</p>
+          <p class="fine">Last report 17 December 2026 · Gooseberry OS 0.6.0</p>
+        </div>
+
+        <h2 id="computers">Tested computers</h2>
+        <div class="table-wrap">
+          <table class="history">
+            <thead><tr><th scope="col">Computer</th><th scope="col">Processor and graphics</th>
+            <th scope="col">Wi-Fi</th><th scope="col">Version</th>
+            <th scope="col">Tested</th><th scope="col">Result</th></tr></thead>
+            <tbody>
+            <tr class="warn"><td><a href="#hp-15s-fq1">HP Laptop 15s-fq1xxx</a></td><td>Intel Core i5-1035G1, Intel UHD (Ice Lake)</td>
+            <td>Realtek RTL8822CE</td><td>0.6.0</td><td>Live and installed</td><td><span class="badge">Works</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="hp-15s-fq1">HP Laptop 15s-fq1xxx</h2>
+        <p class="fine">Intel Core i5-1035G1, 7.5 GiB RAM, 1366×768 screen, AMI firmware F.30, UEFI with
+        Secure Boot on. Tested on 17 December 2026 from the live USB stick, then installed.</p>
+
+        <div class="cards stages">
+          <div class="card stage pass">
+            <h3>Live session (USB stick)</h3>
+            <p class="big"><strong>17</strong> passed · <strong>2</strong> failed</p>
+            <p class="fine">2 warnings, 1 skipped. Full test with questions and suspend.</p>
+          </div>
+          <div class="card stage pass">
+            <h3>Installed system</h3>
+            <p class="big"><strong>12</strong> passed · <strong>0</strong> failed</p>
+            <p class="fine">1 warning, 3 skipped. Automatic checks only, no questions or suspend.</p>
+          </div>
+        </div>
+
+        <ul class="results">
+          <li class="pass"><span class="badge">Pass</span><span>Starts with Secure Boot on <span class="detail">Start-up 21.5 s from the USB stick, 9.0 s installed (kernel and services)</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Every PCI device has a driver</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>3D acceleration, picture sharp and the right size <span class="detail">Mesa Intel UHD Graphics (ICL GT1), OpenGL 4.6</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Wi-Fi finds networks and connects to the internet <span class="detail">Realtek RTL8822CE (rtw_8822ce)</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Bluetooth adapter found</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Sound output and microphone <span class="detail">The tester did not answer the left and right speaker question</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Touchpad, camera and screen brightness control</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Battery and charger read correctly <span class="detail">Battery health 100 % of its design capacity</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Suspend and resume <span class="detail">Deep sleep (S3); Wi-Fi, sound and the desktop work after waking up</span></span></li>
+          <li class="warn"><span class="badge">Check</span><span>Brightness and volume keys <span class="detail">Failed in the live test: the brightness key sent F2 instead of a brightness key, as it does when the laptop’s function-key mode is on. On the installed system, simulated brightness, volume and mute key presses all work. The physical keys need a new test.</span></span></li>
+          <li class="warn"><span class="badge">Note</span><span>Wi-Fi regulatory database missing <span class="detail">regulatory.db is not installed, so Wi-Fi uses the cautious worldwide settings. A fix is planned.</span></span></li>
+          <li class="info"><span class="badge">Info</span><span>Memory in use after login: 831 MiB of 7.5 GiB <span class="detail">Live session, with the hardware test running</span></span></li>
+        </ul>
+
+        <h2 id="help">Test your computer</h2>
+        <p>Reports from more computers are what the beta needs most. The next release adds a
+        <strong>Test this computer</strong> entry to the boot menu of the USB stick. It runs the
+        same hardware test in the live session, changes nothing on your disks, and saves a report
+        without serial numbers, network names or addresses. Until then, please
+        <a href="https://github.com/gooseberryos/gooseberry-live/issues">open an issue</a> with your
+        computer model, BIOS or UEFI, Secure Boot on or off, and what worked.</p>
+      </div>
+    </section>
+  </main>
+
+<!-- include:footer -->

@@ -49,7 +49,7 @@ jobs:
       - name: Collect the public files
         run: |
           mkdir _site
-          rsync -a --exclude '.git*' --exclude tests --exclude scripts --exclude reports --exclude _site --exclude README.md ./ _site/
+          rsync -a --exclude '.git*' --exclude tests --exclude scripts --exclude src --exclude reports --exclude _site --exclude README.md ./ _site/
 
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -3,20 +3,28 @@
 Served at <https://gooseberryos.org> (custom domain; gooseberryos.github.io redirects there).
 
 The home page of Gooseberry OS: plain HTML and CSS, a little JavaScript for the theme toggle
-and the mobile menu, and self-hosted fonts. No framework, no trackers, no cookies.
+and the mobile menu, and self-hosted fonts. No framework. Google Analytics (GA4) is loaded
+on every page via `assets/js/analytics.js`.
 
 ## Work on it
+
+The 6 main pages (everything but `404.html`) are generated from `src/pages/*.html` by
+`scripts/build.py`, which stitches in the shared bits from `src/includes/` (the Google tag,
+icon/font/CSS links, the header and the footer) wherever a page has an
+`<!-- include:name --> ` marker. **Edit the files under `src/`, not the generated HTML at the
+repository root** — the next build overwrites the root files from `src/`.
 
 ```sh
 ../gooseberry-artwork/build.sh      # regenerate brand assets (logo, favicons, social card)
 scripts/sync-assets.sh              # copy them into assets/img and favicon.ico
+python3 scripts/build.py            # regenerate the pages from src/
 python3 -m http.server 8765 --bind 127.0.0.1   # preview at http://127.0.0.1:8765/
-tests/check.sh                      # run the checks
+tests/check.sh                      # build, then run the checks
 ```
 
 ## Checks
 
-`tests/check.sh` runs:
+`tests/check.sh` runs `scripts/build.py` first, then:
 
 - `tests/lint.py`: one `h1`, title and description lengths, canonical URL, Open Graph, JSON-LD,
   `alt`, `width` and `height` on images, local files and `#anchors` exist
