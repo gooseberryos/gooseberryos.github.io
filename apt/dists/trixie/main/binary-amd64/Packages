@@ -1,18 +1,18 @@
 Package: cocon
 Architecture: amd64
-Version: 0~hg20261215.r259-5
+Version: 0~hg20261215.r259-6
 Priority: optional
 Section: x11
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
 Installed-Size: 2748
 Depends: libasound2t64 (>= 1.0.16), libavcodec61 (>= 7:7.1.6), libavformat61 (>= 7:7.1.6), libavutil59 (>= 7:7.1.6), libc6 (>= 2.38), libcairo2 (>= 1.10.0), libcrypt1 (>= 1:4.1.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.20.0), libpangocairo-1.0-0 (>= 1.14.0), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libswresample5 (>= 7:7.1.6), libswscale8 (>= 7:7.1.6), libx11-6 (>= 2:1.2.99.901), libxcomposite1 (>= 1:0.4.6), libxext6, libxft2 (>> 2.1.1), libxi6 (>= 2:1.8), libxrandr2 (>= 2:1.5.0), libxrender1 (>= 1:0.9.12), libxss1, libxtst6 (>= 2:1.2.5), openbox, dbus-x11, xauth, gvfs, xserver-xorg | xorg
 Recommends: obconf, hicolor-icon-theme, xinput, xfce4-terminal | x-terminal-emulator, libpam-systemd, sudo | doas
-Filename: pool/main/c/cocon/cocon_0~hg20261215.r259-5_amd64.deb
-Size: 955380
-MD5sum: ee525291c2ad8971e07df8e42de31dd2
-SHA1: f048e6ca7a8e5b1301c4f27893651799ba5747a1
-SHA256: d43fcec71cfd91cee8b0dde0416ebfd2bb04579fdbd4b016d52309a27849e423
-SHA512: 9bac9c3c74c959c08bc096c4bb1bfd1835042797f295f99cff0f68ec7a4e7554dfcfbdf1169db663f280b53d820d87455e5ba3c2cbf7e786751cde12716b2109
+Filename: pool/main/c/cocon/cocon_0~hg20261215.r259-6_amd64.deb
+Size: 954772
+MD5sum: 28fada4ab5de184015767f1cc18a3f6f
+SHA1: 294f04008503b14bb973069e0f73dec8af2a0639
+SHA256: c233202e106234893a3c4d06fa1ffa1fa0309b67eafa578543deded35700e537
+SHA512: 88332d5db797ddf736a82a5ec1ec16aa1b7596e964715ec263e68435383cb9bec5ced2614397293f913ca9eb71cf560144ca0dfa118ec8372cf7b329be49c623
 Homepage: https://lab.slitaz.org/cocon/
 Description: light GTK3 desktop of SliTaz (unofficial build)
  Cocon is a small desktop built on Openbox: a top panel, a dock, a
@@ -29,18 +29,18 @@ Description: light GTK3 desktop of SliTaz (unofficial build)
 
 Package: gooseberry-archive-keyring
 Architecture: all
-Version: 0.6.1
+Version: 0.6.2
 Priority: optional
 Section: x11
 Source: gooseberry-desktop
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
 Installed-Size: 28
-Filename: pool/main/g/gooseberry-desktop/gooseberry-archive-keyring_0.6.1_all.deb
-Size: 11212
-MD5sum: 8cff3ae22f310447b7ece99b1b31cab2
-SHA1: 8a96c60b4c2a934b3a0ecda6068375a18c784b33
-SHA256: 21cf16610cf86617565933b6b8be9caefe786f0cc1cee9e71352960208090fc3
-SHA512: ce9e2ff878261558baa3d201d511131db2fa8de599000ff94911d2f8d2cfe3b49a1983503e4506cfbb56858b192566e75a7aeb7194728bcdf8484be7c0448879
+Filename: pool/main/g/gooseberry-desktop/gooseberry-archive-keyring_0.6.2_all.deb
+Size: 11408
+MD5sum: 511faff7845c4864f43f941e9d827aa6
+SHA1: bf79154e611019cc9b96711ff3cae114e4e0258b
+SHA256: 31fa2ed7c0558a80c498b957daf12f3f55753d2a2efc7fa4428feb4e3cb4c73f
+SHA512: e77713217d6eb6ac534e8d7fc9f35c55f14bbd5a7578037e85131840964fe84f278dd94eb30aab12dd7cbc26b5aeed454f0d4a72e3154b6340547bbfd2dbf91d
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS apt repository and signing key
  Adds the Gooseberry OS package repository
@@ -53,20 +53,20 @@ Description: Gooseberry OS apt repository and signing key
 
 Package: gooseberry-base
 Architecture: all
-Version: 0.6.1
+Version: 0.6.2
 Priority: optional
 Section: x11
 Source: gooseberry-desktop
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
 Installed-Size: 34
 Depends: base-files
-Recommends: gooseberry-theme (= 0.6.1)
-Filename: pool/main/g/gooseberry-desktop/gooseberry-base_0.6.1_all.deb
-Size: 11788
-MD5sum: 4320ec8b4980d0f20621b9fd2cd44a18
-SHA1: d9828ead829c51ae6e69e63e5ee49b48744b3d75
-SHA256: c1a8f272f71f4e4cffdcd7ae805d295d113d4d9f4b7c9d0c9b763e057b044c03
-SHA512: b150438a4a0cf53e612db4418ec641f35511a9116e3908d4a4f0eed8f03d0e1e02533aa352c4dc1fe602f4bb6a15087e3f0ea01d4955e872c1ea518b1b9c251e
+Recommends: gooseberry-theme (= 0.6.2)
+Filename: pool/main/g/gooseberry-desktop/gooseberry-base_0.6.2_all.deb
+Size: 11984
+MD5sum: aeb6d244241e628d2f23e9c3a3af6abd
+SHA1: b4c1e4869e493a50f8f9a7193d4e94755fb1d540
+SHA256: 0f30d669ede635c04dc8085b95645d08072913f754f80a13ac710e3ce43db991
+SHA512: fd07d899bcea3dbb72d4ca710ba6c5d303355535e069ee7e7758147de47d7e2bcdb7ad26b64936bab256459f96bde882833b3b21a5fe1229f4cccee0c2e5236a
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS system identity
  Names the system Gooseberry OS: /usr/lib/os-release (read through
@@ -81,19 +81,19 @@ Description: Gooseberry OS system identity
 
 Package: gooseberry-boot
 Architecture: all
-Version: 0.6.1
+Version: 0.6.2
 Priority: optional
 Section: x11
 Source: gooseberry-desktop
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
 Installed-Size: 169
 Depends: plymouth, plymouth-themes, initramfs-tools
-Filename: pool/main/g/gooseberry-desktop/gooseberry-boot_0.6.1_all.deb
-Size: 88788
-MD5sum: fe138a96a8d3fade753353d88d411942
-SHA1: e38c4625d8c04b9bcce0e3741a2aaf217744b3e3
-SHA256: 17674491f221abb4d8e35589907351f323e0e2b92a9ed2a6ebf6eb434e01f02c
-SHA512: 8a864e1871ef343ccf2edb618ae90154bc1561e93967891113f4f26befc4bfbbac3b857411504c5b43cd52ab4a5aeb725e180d30fe337ee1d6cafaaf20492d5f
+Filename: pool/main/g/gooseberry-desktop/gooseberry-boot_0.6.2_all.deb
+Size: 88908
+MD5sum: 7a248483c6e1b41598fd5d5fa15ba9e1
+SHA1: 0887c35a0cf51122a856b546fbb688c316d3204f
+SHA256: 078ce246a70dfcb6e391936f0afc06af91031e0a579b540c2d30e094396d3820
+SHA512: b662e2d774f861bf798c234353096b6dd49c747207269b5b90f38ea64a7f1a5ee659b3805ea7506ba25cc709ae9a1f68021f7dd78af51cf23427cf77e281b458
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS boot splash
  The Gooseberry OS logo with a thin progress bar on black while the
@@ -107,19 +107,19 @@ Description: Gooseberry OS boot splash
 
 Package: gooseberry-desktop
 Architecture: all
-Version: 0.6.1
+Version: 0.6.2
 Priority: optional
 Section: x11
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
 Installed-Size: 21
-Depends: cocon (>= 0~hg20261215.r259-2), gooseberry-base (= 0.6.1), gooseberry-archive-keyring, gooseberry-settings (= 0.6.1), gooseberry-theme (= 0.6.1), pipewire-pulse, wireplumber, pulseaudio-utils, epiphany-browser, wireless-regdb
-Recommends: gooseberry-boot (= 0.6.1), gooseberry-welcome (= 0.6.1), fastfetch, libgl1-mesa-dri
-Filename: pool/main/g/gooseberry-desktop/gooseberry-desktop_0.6.1_all.deb
-Size: 10072
-MD5sum: 49e9d2274c287f66a7e2226a6cde6c60
-SHA1: 51549addbe8ca54de91ba54f48323df0c7a0063c
-SHA256: 54aa27d4e4c63e7fdf94c471dd34a5ef745bf4857846faa9908e99164fca1a12
-SHA512: 226147b2bf444ceda7cfefd6a204dc5c222ffc99729f4131f42da153a727313f1c1ac728547458dad49ad8026e8aceb01568cf39888ec6104547c4280ab167a3
+Depends: cocon (>= 0~hg20261215.r259-2), gooseberry-base (= 0.6.2), gooseberry-archive-keyring, gooseberry-settings (= 0.6.2), gooseberry-theme (= 0.6.2), pipewire-pulse, wireplumber, pulseaudio-utils, epiphany-browser, wireless-regdb
+Recommends: gooseberry-boot (= 0.6.2), gooseberry-welcome (= 0.6.2), fastfetch, libgl1-mesa-dri
+Filename: pool/main/g/gooseberry-desktop/gooseberry-desktop_0.6.2_all.deb
+Size: 10268
+MD5sum: 2546a79ad60b277ea02da5fa80827228
+SHA1: 7e3e8c1f5fefcde88309158b03ec8db08021d478
+SHA256: 85dadc21bf529f17c0088c611a4e7dba31de047859bc1b12227ab9bde54a3b80
+SHA512: 5d7c87c56c89179c7f4c5746f718f803a4c2838f1f0eb6d3f016cdb9b16521062a43b62967ff9a7b135c32e89ecacb563773e5347b9344bede4c220f8dad72e2
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS desktop
  Gooseberry OS is a light, modern desktop on a Debian base. This
@@ -128,20 +128,20 @@ Description: Gooseberry OS desktop
 
 Package: gooseberry-settings
 Architecture: all
-Version: 0.6.1
+Version: 0.6.2
 Priority: optional
 Section: x11
 Source: gooseberry-desktop
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
-Installed-Size: 155
-Depends: cocon (>= 0~hg20261215.r259-2), gooseberry-theme (= 0.6.1), fonts-cantarell, adwaita-icon-theme, picom, xserver-xorg-input-libinput, zram-tools, libnotify-bin, xfce4-terminal, network-manager, rfkill, init-system-helpers (>= 1.52)
+Installed-Size: 158
+Depends: cocon (>= 0~hg20261215.r259-2), gooseberry-theme (= 0.6.2), fonts-cantarell, adwaita-icon-theme, picom, xserver-xorg-input-libinput, zram-tools, libnotify-bin, xfce4-terminal, network-manager, rfkill, dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52)
 Recommends: nm-connection-editor, network-manager-config-connectivity-debian
-Filename: pool/main/g/gooseberry-desktop/gooseberry-settings_0.6.1_all.deb
-Size: 36580
-MD5sum: 46fb18ebbc9e048d6209d6244472cfe1
-SHA1: 9769368834371b95b9929d5b052453c3d45d3ae2
-SHA256: 647e84f290d11643b3985a0ffdb4a3898aad480efea5bb2731cb120afc87233e
-SHA512: 0c62e07c96dcf768560f1c6eebf965419960d04359bc10005f33986412c6470c696c4034098390010b36f920db57954b4305240dff559818829bad672df4416f
+Filename: pool/main/g/gooseberry-desktop/gooseberry-settings_0.6.2_all.deb
+Size: 37076
+MD5sum: dbb16945ab48583d2b89373507e27380
+SHA1: 72aa432722cb64b45e1f65b79497d644a72e718a
+SHA256: 965f088ad74d76ee281860f4d3a56697d71cc7035a4b0da25525c36848bad085
+SHA512: f9d9c9d48e083925b33a758fe90ee7315f97a778a4817c33bf29f5d8e89483a22fde29c23f0644dd50c4fe2d8bf0f3eb28a399a23041fce1b48ce0c01d046e37
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS default settings
  The default settings of the Gooseberry OS desktop:
@@ -168,19 +168,19 @@ Description: Gooseberry OS default settings
 
 Package: gooseberry-theme
 Architecture: all
-Version: 0.6.1
+Version: 0.6.2
 Priority: optional
 Section: x11
 Source: gooseberry-desktop
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
 Installed-Size: 4656
 Depends: gtk2-engines-murrine, adwaita-icon-theme, librsvg2-common
-Filename: pool/main/g/gooseberry-desktop/gooseberry-theme_0.6.1_all.deb
-Size: 649812
-MD5sum: f85908b88682982bf365ac135d20f7fd
-SHA1: 35b428c1bfe1ffe0fbc3246cd62135249fcbceff
-SHA256: f09bb0a0cfac1cf7aea9c1147890feb7e6ff66b952863213c228c8641235160c
-SHA512: e189584e00859394efd39f72685f63a41b01ae60becfac2b73e9d988549b867b0b2ca5df230d13ce1fce773f4dfd04d4132cd3be57621a829724152a7ddd7210
+Filename: pool/main/g/gooseberry-desktop/gooseberry-theme_0.6.2_all.deb
+Size: 649900
+MD5sum: 736ffbfb5bbede18243866388d9360ff
+SHA1: 263dc20b4c90a7592b6989937b8eabe58b5f19c9
+SHA256: a1f5316772103e9e7c92979d770d963060eb868aac6f60145c73ec5e314615ee
+SHA512: b0d50446e24213ba0eb3b9154dc0803c70a302853bbf6bc35bc92ae52e1c7dd89cee1c26da15d4da84e0695965a52dcc46740173921d828ca6f60f3707097be1
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS theme and wallpapers
  Light and dark themes of Gooseberry OS: Greybird (GTK 2, 3 and 4, and
@@ -189,7 +189,7 @@ Description: Gooseberry OS theme and wallpapers
 
 Package: gooseberry-welcome
 Architecture: all
-Version: 0.6.1
+Version: 0.6.2
 Priority: optional
 Section: x11
 Source: gooseberry-desktop
@@ -197,12 +197,12 @@ Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
 Installed-Size: 114
 Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, pkexec, polkitd, apt
 Recommends: cocon (>= 0~hg20261205.r232-24)
-Filename: pool/main/g/gooseberry-desktop/gooseberry-welcome_0.6.1_all.deb
-Size: 42512
-MD5sum: 56d4b25f1b4a1554beaa061d783e25d7
-SHA1: 3844624d27ad86854c74fd66ebe8b559af110239
-SHA256: 71746ed0733e2fc889b7ceac72efc11db837624a7590cd0f4278681bea393571
-SHA512: f1d18326634cec9840cd8545cd130b73a539cbfac91ef8e55dac175d3e46e2e8c58d7a8342796ed88fa14faad4a2e6c324e76432128c3c0371a4ee84ea15275c
+Filename: pool/main/g/gooseberry-desktop/gooseberry-welcome_0.6.2_all.deb
+Size: 42708
+MD5sum: d75801e94f0c53fdbb689aa74daaa75b
+SHA1: 8d521fc946918c60d332f0b21c9b8e20eb4abe37
+SHA256: 760a3ff2744762ad089619f1faca09c5256e15c32c426e97113ef3fce8b5d36a
+SHA512: 5b92f74ad33381f9a3d035288a359d51b527054cb2aac2bfbadfd23cdd9986fe5aeeaab8201f3732586bcd387a1c1682d5f7ab1fc1a5c6349e7db6e48c48e9db
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS welcome tour and optional features
  A short tour shown once at the first login: light, mixed or dark mode,
