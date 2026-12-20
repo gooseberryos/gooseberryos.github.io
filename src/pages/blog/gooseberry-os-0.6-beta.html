@@ -62,10 +62,11 @@
         <p class="section-lead">Gooseberry OS gives you the familiar, GNOME-like way of working on a Debian 13 base, using about a third of GNOME’s memory. Eight days after the first alpha, it reaches beta with version 0.6.1: it now boots with Secure Boot on, encrypts the whole disk if you ask, keeps itself up to date from a signed repository, asks what you use the computer for so it can set itself up, and snaps windows to the screen edges as GNOME does. It already includes the fixes from its first test on a real laptop.</p>
 
         <div class="download-box">
-          <p><a class="btn primary" href="https://github.com/gooseberryos/gooseberry-live/releases/download/v0.6.1/gooseberry-os-0.6.1-amd64.iso">Download the ISO (1.2 GB)</a>
-          <a class="btn ghost" href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.6.1">Release page</a></p>
-          <p class="fine">gooseberry-os-0.6.1-amd64.iso · 64-bit PCs (amd64) · BIOS and UEFI, Secure Boot supported</p>
-          <p class="fine">SHA-256: <code class="fpr">e6fccc94fb48d28a220ca3a8faf1a629a41c445df5649d3323e1a4993647a436</code></p>
+          <p><a class="btn primary" href="https://github.com/gooseberryos/gooseberry-live/releases/download/v0.6.3/gooseberry-os-0.6.3-amd64.iso">Download the ISO (1.2 GB)</a>
+          <a class="btn ghost" href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.6.3">Release page</a></p>
+          <p class="fine">gooseberry-os-0.6.3-amd64.iso · 64-bit PCs (amd64) · BIOS and UEFI, Secure Boot supported</p>
+          <p class="fine">Updated 21 December 2026: the download is now 0.6.3, with “Show in folder” for Files, one look for the lock and login screens, and updates that no longer end your session (<a href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.6.3">what is new</a>).</p>
+          <p class="fine">SHA-256: <code class="fpr">855255086a070598665a04fb0223f44e1479055dbba676dc63e16167ac931388</code></p>
         </div>
 
         <figure class="post-figure">
@@ -174,7 +175,7 @@
         <p><strong>In a virtual machine:</strong> create a new machine in GNOME Boxes, virt-manager or VirtualBox with 2 GB of memory and a 10 GB disk, and start it from the ISO.</p>
         <p><strong>On a computer:</strong> write the ISO to a USB stick of 2 GB or more with GNOME Disks (“Restore Disk Image”), balenaEtcher or <code>dd</code>, then start the computer from the stick. Writing the image erases everything on the stick.</p>
         <p>First check that the download is complete. On Linux:</p>
-<pre class="code"><code>sha256sum gooseberry-os-0.6.1-amd64.iso</code></pre>
+<pre class="code"><code>sha256sum gooseberry-os-0.6.3-amd64.iso</code></pre>
         <p>The result must match the SHA-256 above. The live session starts without a password. To install, click <strong>Install Gooseberry OS</strong> at the top of the dock. <strong>Back up your files first.</strong></p>
 
         <h2 id="upgrade">Upgrading from the alpha</h2>
@@ -203,7 +204,7 @@ sudo apt full-upgrade</code></pre>
           <li><a href="https://github.com/gooseberryos/cocon">cocon</a>: the Debian packaging of the Cocon desktop, with our patches. Cocon’s own sources are at <a href="https://hg.slitaz.org/cocon/">hg.slitaz.org/cocon</a>.</li>
           <li><a href="https://github.com/gooseberryos/gooseberry-tests">gooseberry-tests</a>: the automated tests behind the results page.</li>
         </ul>
-        <p>The sources of the Debian packages in the image are in the Debian archive; the list of packages and versions is attached to the <a href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.6.1">release page</a>.</p>
+        <p>The sources of the Debian packages in the image are in the Debian archive; the list of packages and versions is attached to the <a href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.6.3">release page</a>.</p>
         <p>Thanks to Christophe Lincoln and the <a href="https://www.slitaz.org/">SliTaz</a> contributors for <a href="https://lab.slitaz.org/cocon/">Cocon</a>, to Lasse Kongo for adw-gtk3, and to the Debian, GNOME and Calamares projects, whose work this release is built on. The <a href="/#credits">credits</a> list them all.</p>
 
         <div class="post-share" role="group" aria-label="Share this post">
