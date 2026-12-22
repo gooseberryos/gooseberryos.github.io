@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- include:analytics -->
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Press kit — Gooseberry OS</title>
+  <meta name="description" content="Press kit for Gooseberry OS 0.6.4 Beta: facts, short and long descriptions, screenshots, logos and links for writers covering the light GNOME-style desktop on Debian 13.">
+  <link rel="canonical" href="https://gooseberryos.org/press.html">
+  <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gooseberry OS">
+  <meta property="og:title" content="Press kit — Gooseberry OS">
+  <meta property="og:description" content="Facts, descriptions, screenshots and logos of Gooseberry OS 0.6.4 Beta, the light GNOME-style desktop on Debian 13.">
+  <meta property="og:url" content="https://gooseberryos.org/press.html">
+  <meta property="og:image" content="https://gooseberryos.org/assets/img/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+<!-- include:head-icons -->
+<!-- include:head-font -->
+<!-- include:head-css -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+<!-- include:header home="/" -->
+
+  <main id="main">
+    <section class="section results-page">
+      <div class="wrap">
+        <h1>Press kit</h1>
+        <p class="section-lead">Everything you need to write about Gooseberry OS: the facts, two
+        descriptions you may copy, screenshots and logos. Every number on this page comes from
+        the project’s automated tests, which are public.</p>
+
+        <h2 id="facts">Facts</h2>
+        <ul class="spec">
+          <li><span>Name</span><span>Gooseberry OS</span></li>
+          <li><span>Current release</span><span>0.6.4 Beta, 22 December 2026</span></li>
+          <li><span>Base</span><span>Debian 13 “trixie”</span></li>
+          <li><span>Desktop</span><span>Cocon (C and GTK 3), from SliTaz GNU/Linux</span></li>
+          <li><span>Session memory, idle</span><span>193 MiB, against 635 MiB for GNOME 48 (<a href="/#light">how we measured</a>)</span></li>
+          <li><span>Computers</span><span>64-bit PCs (amd64), BIOS and UEFI</span></li>
+          <li><span>Secure Boot</span><span>Yes, through Debian’s signed shim and GRUB</span></li>
+          <li><span>Disk encryption</span><span>Optional, in the installer (LUKS)</span></li>
+          <li><span>Updates</span><span>Debian’s archive and a signed Gooseberry apt repository</span></li>
+          <li><span>Download</span><span>1.2 GB ISO, live session and installer</span></li>
+          <li><span>Price and license</span><span>Free; Gooseberry’s own code is GPL-2+, Cocon is BSD</span></li>
+          <li><span>Automated checks</span><span>335 on the release build (<a href="/test-results.html">results</a>)</span></li>
+        </ul>
+
+        <h2 id="short">Short description</h2>
+        <p>Gooseberry OS is a free Linux distribution built on Debian 13. It offers the way of
+        working people know from GNOME (a top bar, an activities overview, an app grid and quick
+        settings) on the lightweight Cocon desktop, using about a third of GNOME’s memory.</p>
+
+        <h2 id="long">Long description</h2>
+        <p>Gooseberry OS brings a modern, GNOME-like desktop to Debian 13 “trixie” for computers
+        with as little as 2 GB of memory. Its desktop is Cocon, a small GTK desktop written in C
+        by the SliTaz GNU/Linux project, which Gooseberry packages for Debian and shapes into a
+        familiar flow: a top bar, an activities overview, an app grid, quick settings, and windows
+        that snap to the screen edges.</p>
+        <p>The 0.6 Beta boots with Secure Boot on, can encrypt the whole disk from the installer,
+        and keeps itself up to date from a signed repository. On first login, a Welcome tour asks
+        what the computer is for (development, office and study, creative work or gaming) and
+        installs the matching apps after one password. Release 0.6.4 trims memory further: the
+        desktop now answers Bluetooth pairing requests itself, and services such as the print
+        queue applet and the mobile-modem manager only start when they are needed.</p>
+        <p>Every build is installed and checked in virtual machines by automated tests, and the
+        results are published. Gooseberry OS is an independent project, not affiliated with or
+        endorsed by Debian or SliTaz.</p>
+
+        <h2 id="new">New in 0.6.4</h2>
+        <ul>
+          <li><strong>Less memory with common features.</strong> Bluetooth pairing is answered by
+          the desktop itself instead of a 34 MiB Python applet; the print queue applet,
+          ModemManager on computers without a mobile modem, and the 3D attempt of the graphics
+          stack in virtual machines no longer run. In a 3 GB virtual machine with Bluetooth and
+          printing installed, the whole system uses 510 MiB after login instead of 573 MiB.</li>
+          <li><strong>A smoother start.</strong> The boot logo fades in, a progress line glides,
+          and the login screen fades in over the splash. The startup image carries only the
+          graphics drivers the computer needs (94 MB → 65 MB), so encrypted systems unlock
+          sooner.</li>
+          <li><strong>Its own name in the boot menu,</strong> with Secure Boot still working
+          through Debian’s signed boot loader.</li>
+          <li><strong>Safer optional features.</strong> Removing a feature takes away only what
+          it installed, never software that was there before.</li>
+        </ul>
+
+        <h2 id="screenshots">Screenshots</h2>
+        <p>Taken by the automated tests in a virtual machine, unedited. Click a picture for the
+        full-size PNG. You may use them to write about Gooseberry OS.</p>
+        <div class="shots">
+          <figure>
+            <a href="/assets/img/desktop-1280.png"><picture>
+              <source srcset="/assets/img/desktop-1280.webp" type="image/webp">
+              <img src="/assets/img/desktop-1280.png" width="1280" height="720" loading="lazy" alt="The desktop: Files, the Image Viewer and a terminal with fastfetch, under the top bar, with the dock on the left and the dark green wallpaper.">
+            </picture></a>
+            <figcaption>The desktop</figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/img/shot-apps-1280.png"><picture>
+              <source srcset="/assets/img/shot-apps-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-apps-1280.png" width="1280" height="720" loading="lazy" alt="The app grid on the dimmed wallpaper: a search field above the installed applications, with categories on the left.">
+            </picture></a>
+            <figcaption>The app grid</figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/img/shot-quick-1280.png"><picture>
+              <source srcset="/assets/img/shot-quick-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-quick-1280.png" width="1280" height="720" loading="lazy" alt="The quick settings open from the top bar: dark mode switch, sound slider, network and memory, and the Leave button.">
+            </picture></a>
+            <figcaption>Quick settings</figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/img/shot-dark-1280.png"><picture>
+              <source srcset="/assets/img/shot-dark-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-dark-1280.png" width="1280" height="720" loading="lazy" alt="Dark mode: the Image Viewer showing a night sky and a terminal with fastfetch listing Gooseberry OS, the Cocon desktop and the theme.">
+            </picture></a>
+            <figcaption>Dark style</figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/img/shot-light-1280.png"><picture>
+              <source srcset="/assets/img/shot-light-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-light-1280.png" width="1280" height="720" loading="lazy" alt="Light mode: the Files window showing a Documents folder and the Text Editor showing a weekend trip plan, on a light green wallpaper.">
+            </picture></a>
+            <figcaption>Light style</figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/img/shot-browser-1280.png"><picture>
+              <source srcset="/assets/img/shot-browser-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-browser-1280.png" width="1280" height="720" loading="lazy" alt="GNOME Web showing the Gooseberry OS home page, next to the Files window.">
+            </picture></a>
+            <figcaption>The web browser</figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/img/shot-profiles-1280.png"><picture>
+              <source srcset="/assets/img/shot-profiles-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-profiles-1280.png" width="1280" height="720" loading="lazy" alt="The Welcome tour asking what the computer will be used for: Developer, Office and study, Creator and Gamer.">
+            </picture></a>
+            <figcaption>Welcome tour: profiles</figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/img/shot-features-1280.png"><picture>
+              <source srcset="/assets/img/shot-features-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-features-1280.png" width="1280" height="720" loading="lazy" alt="Optional Features: switches for apps and tools grouped by profile.">
+            </picture></a>
+            <figcaption>Welcome tour: optional features</figcaption>
+          </figure>
+          <figure>
+            <a href="/assets/img/shot-login-1280.png"><picture>
+              <source srcset="/assets/img/shot-login-1280.webp" type="image/webp">
+              <img src="/assets/img/shot-login-1280.png" width="1280" height="800" loading="lazy" alt="The login screen on the blurred wallpaper: a large clock and date above the user's initial, name and password field.">
+            </picture></a>
+            <figcaption>The login screen</figcaption>
+          </figure>
+        </div>
+
+        <h2 id="logos">Logos</h2>
+        <ul>
+          <li><a href="/assets/img/logo.svg">Logo, SVG</a> (the green gooseberry)</li>
+          <li><a href="/assets/img/icon-512.png">Logo, PNG, 512 × 512</a></li>
+          <li><a href="/assets/img/social.png">Logo with name and tagline, PNG, 1200 × 630</a></li>
+        </ul>
+        <p>Please don’t change the logo’s colors or shape. Write the name as “Gooseberry OS”.</p>
+
+        <h2 id="links">Links</h2>
+        <ul>
+          <li><a href="/blog/gooseberry-os-0.6-beta.html">Release notes of the 0.6 Beta</a>, with what is new in 0.6.4</li>
+          <li><a href="/test-results.html">Test results</a> of the release build, with screenshots of every step</li>
+          <li><a href="/hardware.html">Hardware status</a>: what real computers reported</li>
+          <li><a href="https://github.com/gooseberryos">Source code on GitHub</a></li>
+          <li><a href="https://lab.slitaz.org/cocon/">Cocon</a>, the desktop, by Christophe Lincoln and the SliTaz contributors</li>
+        </ul>
+
+        <h2 id="contact">Contact</h2>
+        <p>For questions, interviews or review help, reply to the email that brought you here, or
+        <a href="https://github.com/gooseberryos/gooseberry-live/issues">open an issue on GitHub</a>.</p>
+      </div>
+    </section>
+  </main>
+
+<!-- include:footer -->

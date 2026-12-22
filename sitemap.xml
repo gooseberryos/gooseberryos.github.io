@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gooseberryos.org/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://gooseberryos.org/blog/</loc>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://gooseberryos.org/blog/gooseberry-os-0.6-beta.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://gooseberryos.org/blog/gooseberry-os-0.5.3-alpha.html</loc>
@@ -18,10 +18,14 @@
   </url>
   <url>
     <loc>https://gooseberryos.org/test-results.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://gooseberryos.org/hardware.html</loc>
     <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://gooseberryos.org/press.html</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>
