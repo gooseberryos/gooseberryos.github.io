@@ -546,6 +546,7 @@ code.fpr { overflow-wrap: anywhere; }
 .post-share a:hover { background: var(--accent-soft); }
 
 /* press page: one badge per theme (dark by default) */
+.badges { display: flex; flex-wrap: wrap; gap: 1rem; }
 .badges img { display: block; max-width: 100%; height: auto; }
 .badges .badge-light { display: none; }
 :root[data-theme="light"] .badges .badge-dark { display: none; }
