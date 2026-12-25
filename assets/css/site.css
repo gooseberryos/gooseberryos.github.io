@@ -544,3 +544,13 @@ code.fpr { overflow-wrap: anywhere; }
 .post-share span { color: var(--text-muted); margin-right: .25rem; }
 .post-share a { display: inline-flex; align-items: center; min-height: 40px; padding: .35rem .9rem; border-radius: 999px; border: 1px solid var(--border-strong); color: var(--text-strong); text-decoration: none; font-size: .9rem; }
 .post-share a:hover { background: var(--accent-soft); }
+
+/* press page: one badge per theme (dark by default) */
+.badges img { display: block; max-width: 100%; height: auto; }
+.badges .badge-light { display: none; }
+:root[data-theme="light"] .badges .badge-dark { display: none; }
+:root[data-theme="light"] .badges .badge-light { display: block; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) .badges .badge-dark { display: none; }
+  :root:not([data-theme="dark"]) .badges .badge-light { display: block; }
+}
