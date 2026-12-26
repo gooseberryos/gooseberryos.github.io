@@ -314,12 +314,24 @@
                 <span class="bar" role="cell" style="--v:193"><span class="bar-fill"></span><span class="sr-only">193 MiB</span></span>
               </div>
               <div class="bar-row" role="row">
-                <span class="bar-label" role="rowheader">GNOME 48 on Wayland <span class="v">635 MiB</span></span>
-                <span class="bar muted" role="cell" style="--v:635"><span class="bar-fill"></span><span class="sr-only">635 MiB</span></span>
+                <span class="bar-label" role="rowheader">Xfce 4.20 <span class="v">243 MiB</span></span>
+                <span class="bar muted" role="cell" style="--v:243"><span class="bar-fill"></span><span class="sr-only">243 MiB</span></span>
+              </div>
+              <div class="bar-row" role="row">
+                <span class="bar-label" role="rowheader">LXQt 2.1 <span class="v">299 MiB</span></span>
+                <span class="bar muted" role="cell" style="--v:299"><span class="bar-fill"></span><span class="sr-only">299 MiB</span></span>
+              </div>
+              <div class="bar-row" role="row">
+                <span class="bar-label" role="rowheader">GNOME 48 on Wayland <span class="v">631 MiB</span></span>
+                <span class="bar muted" role="cell" style="--v:631"><span class="bar-fill"></span><span class="sr-only">631 MiB</span></span>
+              </div>
+              <div class="bar-row" role="row">
+                <span class="bar-label" role="rowheader">KDE Plasma 6.3 on Wayland <span class="v">956 MiB</span></span>
+                <span class="bar muted" role="cell" style="--v:956"><span class="bar-fill"></span><span class="sr-only">956 MiB</span></span>
               </div>
             </div>
             <div class="stats">
-              <div class="stat"><span class="num">506 MiB</span><span class="cap">whole system in RAM with Gooseberry, against 982 MiB with GNOME</span></div>
+              <div class="stat"><span class="num">500 MiB</span><span class="cap">whole system in RAM with Gooseberry, against 984 MiB with GNOME</span></div>
               <div class="stat"><span class="num">1.0 GiB</span><span class="cap">disk space the desktop adds, browser included, against 2.4 GiB for GNOME</span></div>
             </div>
           </div>
@@ -328,9 +340,21 @@
             <p>less session memory than GNOME, so an older laptop or a 4 GB machine stays quick.</p>
           </div>
         </div>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Idle desktops compared">
+          <table class="history">
+            <thead><tr><th scope="col">Desktop</th><th scope="col">Desktop session</th><th scope="col">Whole system in RAM</th><th scope="col">Disk space added</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Gooseberry</th><td>193 MiB</td><td>500 MiB</td><td>1.0 GiB</td></tr>
+              <tr><th scope="row">Xfce 4.20</th><td>243 MiB</td><td>505 MiB</td><td>0.6 GiB, no browser</td></tr>
+              <tr><th scope="row">LXQt 2.1</th><td>299 MiB</td><td>537 MiB</td><td>2.1 GiB</td></tr>
+              <tr><th scope="row">GNOME 48</th><td>631 MiB</td><td>984 MiB</td><td>2.4 GiB</td></tr>
+              <tr><th scope="row">KDE Plasma 6.3</th><td>956 MiB</td><td>1130 MiB</td><td>3.3 GiB</td></tr>
+            </tbody>
+          </table>
+        </div>
         <details class="method">
           <summary>How we measured</summary>
-          <p>Debian 13 virtual machine (KVM, 4 GiB RAM, 2 CPUs). Both were measured on 22 December 2026. Each desktop got its own fresh VM with the same base packages and the same login manager (LightDM with automatic login), and was left idle for two minutes after login (for Gooseberry, with the Welcome tour already seen, as on every login after the first); the median of five samples, ten seconds apart, is shown. Gooseberry is the Cocon desktop with the Gooseberry packages of the 0.6.4 Beta release and their recommended packages, which include the GNOME Web browser, NetworkManager, PipeWire sound and the boot splash; GNOME is Debian’s <code>gnome-core</code> with its recommended packages, on Wayland. Session memory is the sum of PSS (proportional set size, which counts shared memory only once) of all processes of the user plus the X server (for GNOME, Xwayland runs as the user and is included). RAM used is the memory the kernel cannot give back (MemTotal minus MemAvailable). The benchmark script is <a href="https://github.com/gooseberryos/gooseberry-tests">bench.sh in gooseberry-tests</a>.</p>
+          <p>Debian 13 virtual machine (KVM, 4 GiB RAM, 2 CPUs). All were measured on 26 December 2026, one run each, so differences of a few MiB (Gooseberry and Xfce in whole-system RAM) mean nothing. Each desktop got its own fresh VM with the same base packages and the same login manager (LightDM with automatic login), and was left idle for two minutes after login (as on every login after the first: welcome tours already seen and, for LXQt, Openbox already chosen as window manager); the median of five samples, ten seconds apart, is shown. Gooseberry is the Cocon desktop with the Gooseberry 0.6.5 packages and their recommended packages, which include the GNOME Web browser, NetworkManager, PipeWire sound and the boot splash; the others are Debian’s <code>xfce4</code>, <code>lxqt</code>, <code>gnome-core</code> and <code>kde-plasma-desktop</code> with their recommended packages, GNOME and Plasma on Wayland, Xfce and LXQt on X11. Session memory is the sum of PSS (proportional set size, which counts shared memory only once) of all processes of the user plus the X server (for GNOME and Plasma, Xwayland runs as the user and is included). RAM used is the memory the kernel cannot give back (MemTotal minus MemAvailable). The benchmark script is <a href="https://github.com/gooseberryos/gooseberry-tests">bench.sh in gooseberry-tests</a>.</p>
         </details>
       </div>
     </section>

@@ -348,7 +348,7 @@ p { margin: 0 0 1em; }
 .bar-label .v { color: var(--text-muted); font-weight: 400; }
 .bar { position: relative; display: block; height: 18px; border-radius: 999px; background: var(--surface-2); overflow: hidden; border: 1px solid var(--border); }
 .bar-fill {
-  position: absolute; inset: 0 auto 0 0; width: calc(var(--v) / 700 * 100%);
+  position: absolute; inset: 0 auto 0 0; width: calc(var(--v) / 1000 * 100%);
   background: linear-gradient(90deg, var(--berry-600), var(--berry-300)); border-radius: 999px;
   transform-origin: left; transition: transform 1.2s var(--ease);
 }
@@ -360,6 +360,7 @@ p { margin: 0 0 1em; }
 .stat .cap { color: var(--text-muted); font-size: .95rem; }
 .big-ratio { text-align: center; padding: 2rem; border-radius: var(--radius-xl); border: 1px solid var(--border); background: radial-gradient(80% 80% at 50% 0%, var(--accent-soft), transparent), var(--surface); }
 .big-ratio .num { display: block; font-size: clamp(4rem, 3rem + 5vw, 7rem); font-weight: 800; line-height: 1; letter-spacing: -.04em; }
+.measure + .table-wrap { margin: 2rem 0; }
 .big-ratio p { margin: .75rem 0 0; color: var(--text-muted); }
 
 details {
