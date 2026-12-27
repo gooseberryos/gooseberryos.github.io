@@ -4,31 +4,31 @@ Hash: SHA512
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Sun, 27 Dec 2026 16:06:48 +0000
+Date: Sun, 27 Dec 2026 16:41:18 +0000
 Description: Gooseberry OS desktop packages for Debian 13
 Label: Gooseberry OS
 Origin: Gooseberry OS
 Suite: trixie
 MD5Sum:
- dce5076612dd5119c0025217c05fcbe5            12085 main/binary-amd64/Packages
- 681e9074f8128e83582aeec8dbbd7ba6             5264 main/binary-amd64/Packages.gz
- febd015e3b3be6b21894e8a725bd44b8             5096 main/binary-amd64/Packages.xz
+ 6c49aa61ff8b914cfe3d447be7546113            12085 main/binary-amd64/Packages
+ ec1ef527d6b7d9f288adb87dcd355715             5264 main/binary-amd64/Packages.gz
+ 7ac0ac8d667d10316442b8b1a26c8c8e             5096 main/binary-amd64/Packages.xz
 SHA1:
- 7fb5e51df167a2f6095d28e9c2e6538f8e050e77            12085 main/binary-amd64/Packages
- 387e91ade3499101b865782763d2dcd84aadc4bb             5264 main/binary-amd64/Packages.gz
- b32c0b122e6d899a763a4eef193aff6164231a9d             5096 main/binary-amd64/Packages.xz
+ ac6bd1c36cb750e145535278c4ed46cb87c04eaf            12085 main/binary-amd64/Packages
+ 66561ec839acd5c7710737f744a26bfc0ec52e70             5264 main/binary-amd64/Packages.gz
+ 1e9a1ae67371375bd8966c511780953fe0098a88             5096 main/binary-amd64/Packages.xz
 SHA256:
- 587be21fb490c578f32865fc12b165317f9cee189b5aec1a55c66f01c8368990            12085 main/binary-amd64/Packages
- 802dd3d47b4537064dcbde22e14617a7d18cd54345f221c78ff62e5a604d2446             5264 main/binary-amd64/Packages.gz
- 60535a1620f0c70e903d9f259047372a70356dcb67df34a5a2a6fced96dfb7fd             5096 main/binary-amd64/Packages.xz
+ 24579b569f64c840d759b15b895d225c094b337040b8865ad938ab303de8a3b8            12085 main/binary-amd64/Packages
+ 7014b62cfb76634930694cdaca4bc16c71edcc945316660c665c790003d6ed3a             5264 main/binary-amd64/Packages.gz
+ ced27164673785d1fc367da87eee5d2ae672bc5c8ee0a579108eb527429d2f2c             5096 main/binary-amd64/Packages.xz
 SHA512:
- 0302105f3619bf95afa4044109ba7093cf718984db0b1a541316fbcbf924b2efd9d18fe6213e848f9d8dacdf43d6a0d07cafa7e48712f1695741a61fa746a770            12085 main/binary-amd64/Packages
- 4df11908f8b4578ca6e84fb7a320383aec2176134b2236c9b8c06b044b52b1bfe26fa61a53088a60b0034f5bb031105778a3d7d492a13bbcc43573dac94148a1             5264 main/binary-amd64/Packages.gz
- d51967591ef838b55db8b5853d1c56f79edac511e443b54d55841968b8e84e9ce250a0d7ae152597acbf9a9cebfba7dcc4a925244b781e18a935bd71c7370a20             5096 main/binary-amd64/Packages.xz
+ 8e4c6ba78376cd8af641c8d6bc6b51576b574c66927b82fd8a3387279f2ac8987a80e0f0736a8eb23fbc6471621856c8741ae8d4dccee863890410fde10a4404            12085 main/binary-amd64/Packages
+ 7e6bb03636e48ffcae62a74c693483712ff747d8233f00c9b74bf099a15f082d6a809238717a61d610656c8fd5826f45d459ad740a9fe4d3a2a94d4883412e76             5264 main/binary-amd64/Packages.gz
+ 3cde3bd61587ad1826089c96c1746e3b2d7f028b46b32bee757269c478577c8f604d966b894f2e35a8bac2a914b96f236830e9e3dcf1270aea3255ae7839c688             5096 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQRmcI61bePgFOQfqCR9QQZwMWNPwUCazE3mAAKCRCR9QQZwMWN
-P6EPAP9vESYoMix8hlwKWvmFtqNR6OEktZ/sam+AgxsBEyl6wAEAyFe85MXSH318
-roRbB8GJDvWHKzzRnOYid003Ihd53go=
-=m1Y9
+iHUEARYKAB0WIQQRmcI61bePgFOQfqCR9QQZwMWNPwUCazE/rgAKCRCR9QQZwMWN
+PxqqAQDlEcu44p5xAQGDdCPPWA/SX/PvGrZcftxTKgL+g7t5bQD/QHSwHLvyDlxh
+eCcRMIu8fpBysyPRg7vvst4waBQlBAg=
+=Jmz9
 -----END PGP SIGNATURE-----
