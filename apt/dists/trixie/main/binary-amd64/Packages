@@ -1,18 +1,18 @@
 Package: cocon
 Architecture: amd64
-Version: 0~hg20261215.r259-20
+Version: 0~hg20261215.r259-21
 Priority: optional
 Section: x11
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
-Installed-Size: 2825
+Installed-Size: 2826
 Depends: libasound2t64 (>= 1.0.16), libavcodec61 (>= 7:7.1.6), libavformat61 (>= 7:7.1.6), libavutil59 (>= 7:7.1.6), libc6 (>= 2.38), libcairo2 (>= 1.10.0), libcrypt1 (>= 1:4.1.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libpam0g (>= 0.99.7.1), libpango-1.0-0 (>= 1.20.0), libpangocairo-1.0-0 (>= 1.14.0), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libswresample5 (>= 7:7.1.6), libswscale8 (>= 7:7.1.6), libx11-6 (>= 2:1.2.99.901), libxcomposite1 (>= 1:0.4.6), libxext6, libxft2 (>> 2.1.1), libxi6 (>= 2:1.8), libxrandr2 (>= 2:1.5.0), libxrender1 (>= 1:0.9.12), libxss1, libxtst6 (>= 2:1.2.5), openbox, dbus-x11, xauth, gvfs, xserver-xorg | xorg
 Recommends: obconf, hicolor-icon-theme, xinput, xfce4-terminal | x-terminal-emulator, libpam-systemd, sudo | doas
-Filename: pool/main/c/cocon/cocon_0~hg20261215.r259-20_amd64.deb
-Size: 981308
-MD5sum: 44401083ed330a7ff41092ce7f9dcf0d
-SHA1: 2441f6ecc361b3ccd441147bb6e514bb2a66230a
-SHA256: 96e4bd7950339c455607a549202f29fb584f93cb38fee25ab8abf869cd3b6d48
-SHA512: d63770a0e346f8b2a9b3066a70b793a493ce161ea6d93d804151b4c6c9c35c09e5e811ffa4f96dcbc524d37fc4f008843df3552e764a51588b5db5f54de8b00a
+Filename: pool/main/c/cocon/cocon_0~hg20261215.r259-21_amd64.deb
+Size: 980384
+MD5sum: 737ac4148347056a3821bdf071515a1d
+SHA1: 6e2dc0b85a0dc8ab8beec37270bd2b521e06a789
+SHA256: a951a3e40a232d0c6e71202d2050cb9b0706fc85e4a92bdc3d02499e8a35d8a7
+SHA512: e52b427cef67452e30d30401c7b3c2a8ed56f6946df21ce1551b672b923ca8d5cb9e3822cb4fc721868676a7250a570f0dd6637e358efe05f7d6197283b0bd72
 Homepage: https://lab.slitaz.org/cocon/
 Description: light GTK3 desktop of SliTaz (unofficial build)
  Cocon is a small desktop built on Openbox: a top panel, a dock, a
@@ -29,18 +29,18 @@ Description: light GTK3 desktop of SliTaz (unofficial build)
 
 Package: gooseberry-archive-keyring
 Architecture: all
-Version: 0.6.10
+Version: 0.6.11
 Priority: optional
 Section: x11
 Source: gooseberry-desktop
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
 Installed-Size: 30
-Filename: pool/main/g/gooseberry-desktop/gooseberry-archive-keyring_0.6.10_all.deb
-Size: 13632
-MD5sum: 4a56b3e0ec72f0920540f46f36d34e3c
-SHA1: 6846ac987c9d059e8ee64bdea1216d8f83ac76ff
-SHA256: b19ab3b626cbf9518af7d81f877e6e4a5adcd4e6914b206eb02d69d6e06e92de
-SHA512: ff237d906506af93493a605c6c85199ceed19c24d35ed3d888beec24ac86509b8bcb402afedb35e3d1d80e6b01887dbed8b5528d3c1ad8008856958ce6036b90
+Filename: pool/main/g/gooseberry-desktop/gooseberry-archive-keyring_0.6.11_all.deb
+Size: 13736
+MD5sum: 71a94305adbc30178bb1c441f34614db
+SHA1: a3516590d76a31e4523aedafb59e1bc2e4d82eb1
+SHA256: 59e0af5d35952336907771bce618c940ab4cbca1687260ccbfdd56942a994fe8
+SHA512: 0d71043020e70f6650454516d1f6eec77d4e65c3d679cbedda412f3ba9af65e535c37558cc954c53a8d8ee334f752ad0ac4d97afeba07aa92dc0642f498943ed
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS apt repository and signing key
  Adds the Gooseberry OS package repository
@@ -53,20 +53,20 @@ Description: Gooseberry OS apt repository and signing key
 
 Package: gooseberry-base
 Architecture: all
-Version: 0.6.10
+Version: 0.6.11
 Priority: optional
 Section: x11
 Source: gooseberry-desktop
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
 Installed-Size: 38
 Depends: base-files
-Recommends: gooseberry-theme (= 0.6.10)
-Filename: pool/main/g/gooseberry-desktop/gooseberry-base_0.6.10_all.deb
-Size: 14552
-MD5sum: eca9a45ac189d5da7069492a0a85fd79
-SHA1: 0981f26c93dab34de83ed0ff4d12095323365516
-SHA256: 24c079836b2a42acc58f8dc308205e44e2ef2e2d725e34928f79ba1226b25ccb
-SHA512: cfeff8a0ec01bee0d85a5333e54454e21e55b590135d08f8940bacb8c785112b5f91d0f09efffdcafd813cd523e2df10d2cfa5586bf51e76b03be11545f71b81
+Recommends: gooseberry-theme (= 0.6.11)
+Filename: pool/main/g/gooseberry-desktop/gooseberry-base_0.6.11_all.deb
+Size: 14644
+MD5sum: 149bbaa85972eec872c2bbfdb0f72ee9
+SHA1: e1cc91cc9cb7ea830462b45251ec0f3b63c1a7cc
+SHA256: ad01bf0e82990eb7ef7ec5959bbcf8df4c196796a270221ef9117953e44b7ecf
+SHA512: caaf2e8c06f4b44ff95f844b07eb0218fb7f1397f4842de579c5e44402cfc8b9aa8019b5065b61eed0b634cf1c1da722c9bef6ca834d268c7e51c006e649a3d8
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS system identity
  Names the system Gooseberry OS: /usr/lib/os-release (read through
@@ -82,19 +82,19 @@ Description: Gooseberry OS system identity
 
 Package: gooseberry-boot
 Architecture: all
-Version: 0.6.10
+Version: 0.6.11
 Priority: optional
 Section: x11
 Source: gooseberry-desktop
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
 Installed-Size: 176
 Depends: plymouth, plymouth-themes, initramfs-tools
-Filename: pool/main/g/gooseberry-desktop/gooseberry-boot_0.6.10_all.deb
-Size: 92964
-MD5sum: 003eb47e16f172cf452581fa7633d1f1
-SHA1: 0dc569c68709a97cf9ba4fe526fa1b7404c47e97
-SHA256: f74eed70b545fa87a565263eed5d43385637610db19b911c40312fc2a138b0e6
-SHA512: 80501ac7a04673c48526c88ed0daa32e963978787dbc76a321b2107072cae8ca794dfd19f288f61eb08980c281869b1e7424dd93d5c391582b10abf11723f856
+Filename: pool/main/g/gooseberry-desktop/gooseberry-boot_0.6.11_all.deb
+Size: 93180
+MD5sum: f6d0acaa0944379b38f0864874aaaecb
+SHA1: 30c378ea25446f8efafa692fdcbcfbf8854b8111
+SHA256: b62e88b9948aac60f8286cc1ee059c1b87b04d28a3ea5b5e4ef2ac22ff28a382
+SHA512: 61a317d6f237d4e2dbe2f27d49da397f02f15a48dec97028d9d411da4fb69489ce657a4e8362a453d6bddd0945e1542d1c54b49436c03dbce488436916130c5e
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS boot splash
  The Gooseberry OS logo on black while the system starts (Plymouth theme
@@ -112,19 +112,19 @@ Description: Gooseberry OS boot splash
 
 Package: gooseberry-desktop
 Architecture: all
-Version: 0.6.10
+Version: 0.6.11
 Priority: optional
 Section: x11
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
 Installed-Size: 23
-Depends: cocon (>= 0~hg20261215.r259-2), gooseberry-base (= 0.6.10), gooseberry-archive-keyring, gooseberry-settings (= 0.6.10), gooseberry-theme (= 0.6.10), pipewire-pulse, wireplumber, pulseaudio-utils, epiphany-browser, wireless-regdb
-Recommends: gooseberry-boot (= 0.6.10), gooseberry-welcome (= 0.6.10), fastfetch, libgl1-mesa-dri
-Filename: pool/main/g/gooseberry-desktop/gooseberry-desktop_0.6.10_all.deb
-Size: 12516
-MD5sum: 7066e14110ee2b7e137da0aa839450ab
-SHA1: 8e897f7233cc1a95fad862a26bd523b69e29ad9d
-SHA256: 436be036f74461d3d28567d87c18ba8d8b92396ff26e22c16aef11f86add9ab8
-SHA512: 1ed11c625f715c8f2e23654b50265474eb157620b2a2036f39516b81f3743fd0dfd84df8a1f52c9f4dcce6e64a97d58dc2a80407999bf9117317d045706d02e2
+Depends: cocon (>= 0~hg20261215.r259-2), gooseberry-base (= 0.6.11), gooseberry-archive-keyring, gooseberry-settings (= 0.6.11), gooseberry-theme (= 0.6.11), pipewire-pulse, wireplumber, pulseaudio-utils, epiphany-browser, wireless-regdb
+Recommends: gooseberry-boot (= 0.6.11), gooseberry-welcome (= 0.6.11), fastfetch, libgl1-mesa-dri
+Filename: pool/main/g/gooseberry-desktop/gooseberry-desktop_0.6.11_all.deb
+Size: 12620
+MD5sum: 6eaca530b943c8259407cb449db204ea
+SHA1: 9789e20bd1f9af0cbc89a29ee1058cec8b9b94d6
+SHA256: c921dd41f1025e41fe5ccba0e7486a5dab992afdd8feaadb38085e00461230b8
+SHA512: aa1ce398cedb39acc2089184a19bc7b59c8710d92cdbc2593255d76c807ed5852675b38e597be2e7c8d303b0e83d7193aa85ecb03219627a2be9fa3da3e759aa
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS desktop
  Gooseberry OS is a light, modern desktop on a Debian base. This
@@ -133,20 +133,20 @@ Description: Gooseberry OS desktop
 
 Package: gooseberry-settings
 Architecture: all
-Version: 0.6.10
+Version: 0.6.11
 Priority: optional
 Section: x11
 Source: gooseberry-desktop
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
 Installed-Size: 218
-Depends: cocon (>= 0~hg20261215.r259-17), gooseberry-theme (= 0.6.10), fonts-cantarell, adwaita-icon-theme, picom, xserver-xorg-input-libinput, zram-tools, libnotify-bin, xfce4-terminal, network-manager, rfkill, python3, python3-gi, gir1.2-gtk-3.0, pkexec, polkitd, unattended-upgrades, dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52)
+Depends: cocon (>= 0~hg20261215.r259-17), gooseberry-theme (= 0.6.11), fonts-cantarell, adwaita-icon-theme, picom, xserver-xorg-input-libinput, zram-tools, libnotify-bin, xfce4-terminal, network-manager, rfkill, python3, python3-gi, gir1.2-gtk-3.0, pkexec, polkitd, unattended-upgrades, dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52)
 Recommends: nm-connection-editor, network-manager-config-connectivity-debian
-Filename: pool/main/g/gooseberry-desktop/gooseberry-settings_0.6.10_all.deb
-Size: 53768
-MD5sum: 2c5d327079043029b6912324bb115880
-SHA1: 28bd0dc64600a2990c5ffed025c4640209ff49fe
-SHA256: 97ab8489413cd1955111c0deca9a161d7e7ca64de23f3dcd1d39d921a4e221d4
-SHA512: 6be98fb65cbcd439928b2a6ae6b254bc0834ff7f834a7bf89801b9157b63b9879c7ee481cee27437e3797ffaf8341d137dc42bd08e8352896dd7d6b403a91725
+Filename: pool/main/g/gooseberry-desktop/gooseberry-settings_0.6.11_all.deb
+Size: 54068
+MD5sum: d20f9d8557f00699c9714c2617cc6a1f
+SHA1: 052bd3f1ea565e73d0c0bfd72bc253abfea2ddd8
+SHA256: f1c79afb8f56909c83a111cdf8144e09b90d09d20ab94c22423d23bfb837cbd0
+SHA512: a724b4599d59917c50815ba38b3f3a203d7d792301919593789816827518ea246f94c0892749230b5ffc8c852637ceb3126457ab5e0bcbe2e645846ecc67b108
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS default settings
  The default settings of the Gooseberry OS desktop:
@@ -181,19 +181,19 @@ Description: Gooseberry OS default settings
 
 Package: gooseberry-theme
 Architecture: all
-Version: 0.6.10
+Version: 0.6.11
 Priority: optional
 Section: x11
 Source: gooseberry-desktop
 Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
-Installed-Size: 4471
+Installed-Size: 4727
 Depends: gtk2-engines-murrine, adwaita-icon-theme, librsvg2-common
-Filename: pool/main/g/gooseberry-desktop/gooseberry-theme_0.6.10_all.deb
-Size: 648208
-MD5sum: cbb26a58f6252a74a2bb17b5323a99e9
-SHA1: c7d5b3ec85561791ffda69e4cb0988e8f4e6d73e
-SHA256: f902685992f5e504e1fffdc3fdb38a50d4ddecdbc8f0d3308a9202d17b8dc4fa
-SHA512: 3397589f0a1db19d4f7906d1073184c474f05ec916c7a7ffb2a37d39592846c191d23c7fb737f56fe26f962e745acddfc924f7381d36135ff995ce497333c442
+Filename: pool/main/g/gooseberry-desktop/gooseberry-theme_0.6.11_all.deb
+Size: 650824
+MD5sum: d640dd9461b57735e351fbe2bc582829
+SHA1: 4c6a5ffb1d33f21fb7a1d991d96bd16593aa903b
+SHA256: 799059a7b98a2b39aa001f0378914d777c3ff93e7de0a6d3bfb94c6d651e3de0
+SHA512: b2f737026cf7e55c3d9d9905bb8a1281936f0586c5125d16e8bb60ee8035a8f90a77d336f41297f81d229c3afa3174b13dc3f07cc93a586ec865728fb36d24fd
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS theme and wallpapers
  Light and dark themes of Gooseberry OS: Greybird (GTK 2, 3 and 4, and
@@ -202,7 +202,7 @@ Description: Gooseberry OS theme and wallpapers
 
 Package: gooseberry-welcome
 Architecture: all
-Version: 0.6.10
+Version: 0.6.11
 Priority: optional
 Section: x11
 Source: gooseberry-desktop
@@ -210,12 +210,12 @@ Maintainer: Niyas C <contact.opensourcefeed@gmail.com>
 Installed-Size: 125
 Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, pkexec, polkitd, apt
 Recommends: cocon (>= 0~hg20261205.r232-24)
-Filename: pool/main/g/gooseberry-desktop/gooseberry-welcome_0.6.10_all.deb
-Size: 46840
-MD5sum: 0df864045b195714102aac2ebce8358d
-SHA1: 1741b21bc0e03c0f8b49c455f282e4a1ff9d9466
-SHA256: 31aa7a79ad18d472dfcf782fe0ec5a0615a5cc2d6abd8a00cd691f0b863ceeed
-SHA512: f91bc3530e06cf8c6119975f780d35481ca2aaedf6bb45d8e27dfed52d34cb2b0e8e9050e37f075745aaf951c6a775656d9da102131f0af854633532f0a5502f
+Filename: pool/main/g/gooseberry-desktop/gooseberry-welcome_0.6.11_all.deb
+Size: 46956
+MD5sum: 2d9028ce270a2a6a4841f59fab397842
+SHA1: c05caa729e03a1beaa97bab3d54863f3ad8ee533
+SHA256: ef26b2226cb2721fd1a59d2c979ac9e660824485a0e8b8a30c4746c5bfe5be81
+SHA512: 0d825725ddc938327b4954b2b69555cd34c08fa9990315e98269e57ca43428b1a9f13ea15753c45b04db4eda8c3ef225fe66cfafc99a1eba637cd1030e828612
 Homepage: https://gooseberryos.org/
 Description: Gooseberry OS welcome tour and optional features
  A short tour shown once at the first login: light, mixed or dark mode,
@@ -229,4 +229,121 @@ Description: Gooseberry OS welcome tour and optional features
  photo apps, Steam and gaming tools, installed and removed on demand
  (pkexec and a polkit action limited to the packages of
  /usr/share/gooseberry/features.conf).
+
+Package: libobrender32v5
+Architecture: amd64
+Version: 3.6.1-12+gooseberry1
+Priority: optional
+Section: libs
+Source: openbox
+Maintainer: Mateusz Łukasik <mati75@linuxmint.pl>
+Installed-Size: 153
+Depends: libc6 (>= 2.14), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.36.0), libimlib2t64 (>= 1.4.5), libobt2v5 (>= 3.6.0), libpango-1.0-0 (>= 1.18.0), libpangoxft-1.0-0 (>= 1.14.0), librsvg2-2 (>= 2.14.4), libx11-6, libxft2 (>> 2.1.1)
+Conflicts: libobrender32
+Replaces: libobrender32
+Filename: pool/main/o/openbox/libobrender32v5_3.6.1-12+gooseberry1_amd64.deb
+Size: 67156
+MD5sum: 33c4a76e59d37d8e94cbbb5ac630e2cb
+SHA1: 556184e1f9b59471366c6a1de908bb67fc8e2115
+SHA256: bfb76ce40fda062afac58d95ea18a65a1abc0d5afa5f82a65fd8a75639b4fc2c
+SHA512: c3b11e0a13f2749841b29796b77609db7ce2e613b5468cc6dfe4a4e6f44083b1de8b7805320ac8aa8e9b132962c9d6f8b3c87c47225c0eedd277f30ce6963bbc
+Homepage: http://www.openbox.org
+Description: rendering library for openbox themes
+ Openbox works with your applications, and makes your desktop easier to manage.
+ This is because the approach to its development was the opposite of what seems
+ to be the general case for window managers. Openbox was written first to
+ comply with standards and to work properly. Only when that was in place did
+ the team turn to the visual interface.
+ .
+ Openbox is fully functional as a stand-alone working environment, or can be
+ used as a drop-in replacement for the default window manager in the GNOME or
+ KDE desktop environments.
+ .
+ Openbox 3 is a completely new breed of window manager. It is not based upon
+ any existing code base, although the visual appearance has been based upon
+ that of Blackbox. Openbox 2 was based on the Blackbox 0.65.0 codebase.
+ .
+ This package contains the libobrender library files used by openbox
+ for theme rendering.
+
+Package: libobt2v5
+Architecture: amd64
+Version: 3.6.1-12+gooseberry1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: openbox
+Maintainer: Mateusz Łukasik <mati75@linuxmint.pl>
+Installed-Size: 122
+Depends: libc6 (>= 2.33), libglib2.0-0t64 (>= 2.36.0), libx11-6, libxext6, libxinerama1 (>= 2:1.1.4), libxml2 (>= 2.7.4), libxrandr2
+Conflicts: libobt2
+Replaces: libobt2
+Filename: pool/main/o/openbox/libobt2v5_3.6.1-12+gooseberry1_amd64.deb
+Size: 55328
+MD5sum: 7e05c04cc81c2b2b2e33caee9ca9d9c8
+SHA1: d631dd4064f31ab234b5e02ed68db5919eab4679
+SHA256: 7342ddbb26a5e0dd8f163638723f77e69f7599b34401b784c7920e9f881bfeb4
+SHA512: 120ce3ba5af19a3c854aab09faeff1e5426874548adba9464673a713eeb4064590bb1f5235e7b9c9c4e3659cfc2059edd39bc60ec64da9f08581b6500b69d56c
+Homepage: http://www.openbox.org
+Description: parsing library for openbox
+ Openbox works with your applications, and makes your desktop easier to manage.
+ This is because the approach to its development was the opposite of what seems
+ to be the general case for window managers. Openbox was written first to
+ comply with standards and to work properly. Only when that was in place did
+ the team turn to the visual interface.
+ .
+ Openbox is fully functional as a stand-alone working environment, or can be
+ used as a drop-in replacement for the default window manager in the GNOME or
+ KDE desktop environments.
+ .
+ Openbox 3 is a completely new breed of window manager. It is not based upon
+ any existing code base, although the visual appearance has been based upon
+ that of Blackbox. Openbox 2 was based on the Blackbox 0.65.0 codebase.
+ .
+ This package contains the libobt library files used by openbox
+ to load and parse configuration and theme files of openbox.
+
+Package: openbox
+Architecture: amd64
+Version: 3.6.1-12+gooseberry1
+Priority: optional
+Section: x11
+Maintainer: Mateusz Łukasik <mati75@linuxmint.pl>
+Installed-Size: 1253
+Provides: x-session-manager, x-window-manager
+Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.76.0), libice6 (>= 1:1.0.0), libobrender32v5 (>= 3.6.0), libobt2v5 (>= 3.6.0), libsm6 (>= 2:1.2.6), libstartup-notification0 (>= 0.7), libx11-6, libxau6 (>= 1:1.0.11), libxcursor1 (>> 1.1.2), libxext6, libxi6 (>= 2:1.2.99.4), libxinerama1 (>= 2:1.1.4), libxrandr2, python3
+Recommends: obconf | obconf-qt, scrot
+Suggests: fonts-dejavu, libxml2-dev, tint2, openbox-gnome-session (= 3.6.1-12+gooseberry1), openbox-kde-session (= 3.6.1-12+gooseberry1)
+Breaks: openbox-theme-breeze (<< 1.0)
+Filename: pool/main/o/openbox/openbox_3.6.1-12+gooseberry1_amd64.deb
+Size: 301104
+MD5sum: e31f41b1b31d5a90c39b62dcd23a64ec
+SHA1: cf0a2d9fe3217919883a51a3dfbe510afe1522c0
+SHA256: c894bc53b6bcbbd35d60542eb5c891681938d244753c6467320f384e5b15949c
+SHA512: c5f23588bc319ab882adf5be237306ce41f211b2e1afd20ec37ef331e4de0254527b89eae868d6c6bcfd3c08384a90e58d76a79a9e0c4de760235891e95f5b37
+Homepage: http://www.openbox.org
+Description: standards-compliant, fast, light-weight and extensible window manager
+ Openbox works with your applications, and makes your desktop easier to manage.
+ This is because the approach to its development was the opposite of what seems
+ to be the general case for window managers. Openbox was written first to
+ comply with standards and to work properly. Only when that was in place did
+ the team turn to the visual interface.
+ .
+ Openbox is fully functional as a stand-alone working environment, or can be
+ used as a drop-in replacement for the default window manager in the GNOME or
+ KDE desktop environments.
+ .
+ Openbox 3 is a completely new breed of window manager. It is not based upon
+ any existing code base, although the visual appearance has been based upon
+ that of Blackbox. Openbox 2 was based on the Blackbox 0.65.0 codebase.
+ .
+ Some of the things to look for in Openbox are:
+ .
+  * ICCCM and EWMH compliance!
+  * Very fast
+  * Chainable key bindings
+  * Customizable mouse actions
+  * Window resistance
+  * Multi-head Xinerama support!
+  * Pipe menus
 

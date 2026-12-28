@@ -1,0 +1,37 @@
+Package: openbox
+Format: 3.0 (quilt)
+Binary: openbox, libobt2v5, libobrender32v5, openbox-dev, gnome-panel-control, openbox-gnome-session, openbox-kde-session
+Architecture: any all
+Version: 3.6.1-12+gooseberry1
+Maintainer: Mateusz Łukasik <mati75@linuxmint.pl>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13), gettext, libstartup-notification0-dev, libxrender-dev, pkg-config, libglib2.0-dev, libxml2-dev, perl, libxt-dev, libxinerama-dev, libxrandr-dev, libpango1.0-dev, libx11-dev, autoconf, automake, libimlib2-dev, libxcursor-dev, autopoint, librsvg2-dev, libxi-dev
+Homepage: http://www.openbox.org
+Vcs-Browser: https://github.com/mati75/openbox-debian
+Vcs-Git: https://github.com/mati75/openbox-debian.git
+Directory: pool/main/o/openbox
+Package-List:
+ gnome-panel-control deb x11 optional arch=any
+ libobrender32v5 deb libs optional arch=any
+ libobt2v5 deb libs optional arch=any
+ openbox deb x11 optional arch=any
+ openbox-dev deb libdevel optional arch=any
+ openbox-gnome-session deb x11 optional arch=all
+ openbox-kde-session deb x11 optional arch=all
+Files:
+ 60b064fced625cbf091724ae80dbf315 1616 openbox_3.6.1-12+gooseberry1.dsc
+ b72794996c6a3ad94634727b95f9d204 962665 openbox_3.6.1.orig.tar.gz
+ 2c04c7da10d1aa4e461afbbcf94adb23 61900 openbox_3.6.1-12+gooseberry1.debian.tar.xz
+Checksums-Sha1:
+ c1f91e584d4b267edf752adcc7224214a903e516 1616 openbox_3.6.1-12+gooseberry1.dsc
+ 0a1b878cc5a64bcf2488dbd19260554a22f4dac2 962665 openbox_3.6.1.orig.tar.gz
+ 59952cefa55450f84bf2a08b59a790b06308b4d2 61900 openbox_3.6.1-12+gooseberry1.debian.tar.xz
+Checksums-Sha256:
+ 3988b7a17d923db92c0786836c74fb89baa597f4bfa728877421e5eac1c92e8b 1616 openbox_3.6.1-12+gooseberry1.dsc
+ 8b4ac0760018c77c0044fab06a4f0c510ba87eae934d9983b10878483bde7ef7 962665 openbox_3.6.1.orig.tar.gz
+ cabab90832692ca1a0d367042a323b2439bf472f345c8e01a6b038ac65fdff16 61900 openbox_3.6.1-12+gooseberry1.debian.tar.xz
+Checksums-Sha512:
+ a736ff8ced2c7caddaa60b087ab91c67ffbcdaef0beff01ee113f3df44c0343c22f7c3fe09ce31509b44268cc5ac9e3317ac132c30e4d0f677177284a3e2a40f 1616 openbox_3.6.1-12+gooseberry1.dsc
+ 5e6f4a214005bea8b26bc8959fe5bb67356a387ddd317e014f43cb5b5bf263ec617a5973e2982eb76a08dc7d3ca5ec9e72e64c9b5efd751001a8999b420b1ad0 962665 openbox_3.6.1.orig.tar.gz
+ c0dc4a8beb0f2bb86e685f6d4f34581ddbc0f500c01a9e886017a5164fd31e5ff4654066e8adf428563df84f2764659a8c9b14de9d17557087e4516ac3016106 61900 openbox_3.6.1-12+gooseberry1.debian.tar.xz
+

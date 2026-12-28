@@ -1,24 +1,36 @@
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Sun, 27 Dec 2026 16:41:18 +0000
+Date: Mon, 28 Dec 2026 08:52:18 +0000
 Description: Gooseberry OS desktop packages for Debian 13
 Label: Gooseberry OS
 Origin: Gooseberry OS
 Suite: trixie
 MD5Sum:
- 6c49aa61ff8b914cfe3d447be7546113            12085 main/binary-amd64/Packages
- ec1ef527d6b7d9f288adb87dcd355715             5264 main/binary-amd64/Packages.gz
- 7ac0ac8d667d10316442b8b1a26c8c8e             5096 main/binary-amd64/Packages.xz
+ 954f3b1d5bda1ed0ffa6ba40dfb748d5            17857 main/binary-amd64/Packages
+ 3bfc1177634a7b57eb2d6091e8196933             6915 main/binary-amd64/Packages.gz
+ 3b4add6d250641aa30d9d9883b5cfa80             6608 main/binary-amd64/Packages.xz
+ abaf3180da63461734294fc42a9b26a2             2433 main/source/Sources
+ 58b6ec36faa2a62a1e731f7f50205809             1111 main/source/Sources.gz
+ eb8d431b242b8f1ec5187c91e97387a1             1152 main/source/Sources.xz
 SHA1:
- ac6bd1c36cb750e145535278c4ed46cb87c04eaf            12085 main/binary-amd64/Packages
- 66561ec839acd5c7710737f744a26bfc0ec52e70             5264 main/binary-amd64/Packages.gz
- 1e9a1ae67371375bd8966c511780953fe0098a88             5096 main/binary-amd64/Packages.xz
+ 29253b04b9b4c239f1599e4e5b3512d01e303485            17857 main/binary-amd64/Packages
+ 53a45fd1f20e038624388f410813a4ec6956cbd7             6915 main/binary-amd64/Packages.gz
+ 9001388dd11cc476964f3c975ba6774f17132328             6608 main/binary-amd64/Packages.xz
+ 2431db0a5c0a2051b1f772a5577e1d6ac5ecf498             2433 main/source/Sources
+ f115ffd425fd04091d51928597d15a30111a5e43             1111 main/source/Sources.gz
+ bf3f79933784a65a0e139f9bb24967949b46c30c             1152 main/source/Sources.xz
 SHA256:
- 24579b569f64c840d759b15b895d225c094b337040b8865ad938ab303de8a3b8            12085 main/binary-amd64/Packages
- 7014b62cfb76634930694cdaca4bc16c71edcc945316660c665c790003d6ed3a             5264 main/binary-amd64/Packages.gz
- ced27164673785d1fc367da87eee5d2ae672bc5c8ee0a579108eb527429d2f2c             5096 main/binary-amd64/Packages.xz
+ cd9a97243e24f35ff1f677bc985e32904bcfab14c62551a499110f66dfb282db            17857 main/binary-amd64/Packages
+ 92d1a8483ffccd80f7b176e8ca05e8cc1e1ca1fb66fac1e3b81c04ea4ce59313             6915 main/binary-amd64/Packages.gz
+ fcecb0529907c3b6dd72dfa9f2323b8f0a9af135425c4f8c010e660502673199             6608 main/binary-amd64/Packages.xz
+ d17ccfa69688167ae650778531c1eca3d86abd04642ef2e9eb9c3d2e03e56903             2433 main/source/Sources
+ 4d6ca3d8a51483d2de9a0373b0e6117c734d191441fa0ec19502be8db450c62a             1111 main/source/Sources.gz
+ 8e0a72c673ac7e85dd4de4ae2d32217b3dc7098704891cf3a8bf0c75676fad3c             1152 main/source/Sources.xz
 SHA512:
- 8e4c6ba78376cd8af641c8d6bc6b51576b574c66927b82fd8a3387279f2ac8987a80e0f0736a8eb23fbc6471621856c8741ae8d4dccee863890410fde10a4404            12085 main/binary-amd64/Packages
- 7e6bb03636e48ffcae62a74c693483712ff747d8233f00c9b74bf099a15f082d6a809238717a61d610656c8fd5826f45d459ad740a9fe4d3a2a94d4883412e76             5264 main/binary-amd64/Packages.gz
- 3cde3bd61587ad1826089c96c1746e3b2d7f028b46b32bee757269c478577c8f604d966b894f2e35a8bac2a914b96f236830e9e3dcf1270aea3255ae7839c688             5096 main/binary-amd64/Packages.xz
+ ab91210f87131a928e8347f4db01e43c4dfe424296b1a8baa9018456c8fbb877bd976bbd99bdcaf1d9104eb97cc4b1e1b7b87edf19a8f617acd14bc79b74840a            17857 main/binary-amd64/Packages
+ f84a64e7b855f417b27bde9703d1143162d70b701c58bbcd8165239f53161d4d61e57893943a2cc521c7cecd303ff7a4b62d718bac8150221878d5b0d5e08c36             6915 main/binary-amd64/Packages.gz
+ 8b35465cd45e053dd1f7ada345c036e40991d887f8d2ec433cd97ba9395e5f88d7320b6e490be3fd49182b37dab36901996a7cbdd569a680b607d65bcbc0a6c2             6608 main/binary-amd64/Packages.xz
+ fcaedcbd8ad21075a06fb9fd1900556ee43164a8ef70863be71a59d788f50ef535e8794d036a1e3727e41e920665e5227aff56f2895d3c079a0f569dae7fb0c8             2433 main/source/Sources
+ dd9e6509357ef937bce28faff6a55a1122e832698a88ff2ffdbe3b4680d3af700bf18bf513afe5fc6914295d43facd0590ae0c6bff0406704106e48b3cdd7b60             1111 main/source/Sources.gz
+ abf5aff0b904659b71a248db4feaac33fa20cff06334d04485477842f14cc20cefb5247a09b6bf24dd501613d2fc8f4b25eed27a3339cd8674dbc586e56fb0c7             1152 main/source/Sources.xz
