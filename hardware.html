@@ -119,17 +119,17 @@
           <li class="pass"><span class="badge">Pass</span><span>Battery and charger read correctly <span class="detail">Battery health 100 % of its design capacity</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>Suspend and resume <span class="detail">Deep sleep (S3); Wi-Fi, sound and the desktop work after waking up</span></span></li>
           <li class="warn"><span class="badge">Check</span><span>Brightness and volume keys <span class="detail">Failed in the live test: the brightness key sent F2 instead of a brightness key, as it does when the laptop’s function-key mode is on. On the installed system, simulated brightness, volume and mute key presses all work. The physical keys need a new test.</span></span></li>
-          <li class="warn"><span class="badge">Note</span><span>Wi-Fi regulatory database missing <span class="detail">regulatory.db is not installed, so Wi-Fi uses the cautious worldwide settings. A fix is planned.</span></span></li>
+          <li class="warn"><span class="badge">Note</span><span>Wi-Fi regulatory database missing <span class="detail">regulatory.db was not installed in 0.6.0, so Wi-Fi used the cautious worldwide settings. Fixed in 0.6.1.</span></span></li>
           <li class="info"><span class="badge">Info</span><span>Memory in use after login: 831 MiB of 7.5 GiB <span class="detail">Live session, with the hardware test running</span></span></li>
         </ul>
 
         <h2 id="help">Test your computer</h2>
-        <p>Reports from more computers are what the beta needs most. The next release adds a
-        <strong>Test this computer</strong> entry to the boot menu of the USB stick. It runs the
+        <p>Reports from more computers are what the beta needs most. Choose
+        <strong>Test this computer</strong> in the boot menu of the USB stick. It runs the
         same hardware test in the live session, changes nothing on your disks, and saves a report
-        without serial numbers, network names or addresses. Until then, please
-        <a href="https://github.com/gooseberryos/gooseberry-live/issues">open an issue</a> with your
-        computer model, BIOS or UEFI, Secure Boot on or off, and what worked.</p>
+        without serial numbers, network names or addresses. Then please
+        <a href="https://github.com/gooseberryos/gooseberry-live/issues">open an issue</a> with the
+        report, your computer model and what worked.</p>
       </div>
     </section>
   </main>

@@ -61,7 +61,7 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "Can I use Gooseberry OS today?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, as a beta. Every build passes hundreds of automated checks in virtual machines, including Secure Boot and encrypted installs. Real-hardware reports are what the beta needs most, so keep backups and tell us how it goes." } },
+      { "@type": "Question", "name": "Can I use Gooseberry OS today?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, as a beta. Every release passes hundreds of automated checks in virtual machines, including Secure Boot and encrypted installs. Real-hardware reports are what the beta needs most, so keep backups and tell us how it goes." } },
       { "@type": "Question", "name": "Is Gooseberry OS Debian?", "acceptedAnswer": { "@type": "Answer", "text": "It is based on Debian 13 and uses Debian's packages, kernel and security updates, but it is an independent project, not made, endorsed or supported by the Debian project." } },
       { "@type": "Question", "name": "What is Cocon?", "acceptedAnswer": { "@type": "Answer", "text": "Cocon is a lightweight GTK desktop written by Christophe Lincoln and other SliTaz contributors for SliTaz GNU/Linux, under a BSD license. Gooseberry packages it for Debian and adds patches, a theme and settings." } },
       { "@type": "Question", "name": "Does Gooseberry OS collect data?", "acceptedAnswer": { "@type": "Answer", "text": "The operating system itself has no telemetry and no account. This website uses Google Analytics to understand traffic; no data is collected from Gooseberry OS installs." } }
@@ -137,7 +137,7 @@
           </div>
           <div class="chip c1" aria-hidden="true"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M4 18V9m5 9V5m5 13v-6m5 6V8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span><span><strong>~⅓ of GNOME</strong>session memory</span></div>
           <div class="chip c2" aria-hidden="true"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>Secure Boot</strong>signed boot chain</span></div>
-          <div class="chip c3" aria-hidden="true"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>319 checks</strong>passed on every build</span></div>
+          <div class="chip c3" aria-hidden="true"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>335 checks</strong>passed by 0.6.4</span></div>
         </div>
       </div>
     </section>
@@ -185,7 +185,7 @@
           <article class="tile span2 reveal">
             <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             <h3>Updates that just arrive</h3>
-            <p>Debian’s security fixes and Gooseberry’s own packages come from signed repositories. A quiet notification offers them, one click installs them.</p>
+            <p>Debian’s fixes and Gooseberry’s own packages come from signed repositories. Since 0.6.10, Debian’s security updates install by themselves once a day, with a switch to turn that off. A quiet notification offers the rest.</p>
           </article>
           <article class="tile span2 reveal">
             <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></span>
@@ -205,7 +205,7 @@
           <article class="tile span3 reveal">
             <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
             <h3>Private by default</h3>
-            <p>No telemetry, no accounts, no ads. The only automatic connections are Debian’s update check and the network connectivity test. This website uses Google Analytics to understand visitor traffic.</p>
+            <p>No telemetry, no accounts, no ads. The system connects by itself only for upkeep: updates, the clock and a network connectivity test. This website uses Google Analytics to understand visitor traffic.</p>
           </article>
         </div>
       </div>
@@ -449,6 +449,7 @@ sudo apt install gooseberry-desktop</code></pre>
                 <li><strong>Touchpads</strong> in X11 sessions: tap to click and natural scrolling.</li>
                 <li><strong>Defaults in other X11 desktops:</strong> the Gooseberry GTK theme, the Cantarell font and the settings in /etc/xdg/gooseberry, unless a desktop or user sets its own.</li>
                 <li><strong>Daily package list refresh</strong> (APT::Periodic::Update-Package-Lists) and a notification when packages can be upgraded.</li>
+                <li><strong>Automatic security updates:</strong> Debian’s security updates install once a day (unattended-upgrades), never with a restart, and not on battery or a metered connection. Software Update has a switch to turn this off.</li>
                 <li><strong>Obsolete hardware drivers</strong> (floppy, parallel port, ISDN, ATM, ARCnet, FDDI, amateur radio, AppleTalk, X.25, gameport) are not loaded, and new kernel packages install without them. Delete <code>/etc/dpkg/dpkg.cfg.d/gooseberry-legacy-modules</code> and <code>/etc/modprobe.d/gooseberry-legacy.conf</code> to get them back.</li>
                 <li><strong>Captive portals:</strong> NetworkManager checks connectivity against Debian’s test page (network-test.debian.org), as on Debian’s own desktops, so hotel and café sign-in pages open by themselves. Remove <code>network-manager-config-connectivity-debian</code> to turn it off.</li>
               </ul>
@@ -464,7 +465,7 @@ sudo apt install gooseberry-desktop</code></pre>
         <div class="community reveal">
           <span class="eyebrow">Help shape the beta</span>
           <h2>The beta needs your computer.</h2>
-          <p class="lead">Every build passes hundreds of checks in virtual machines. What it needs now is real laptops and desktops: tell us what worked and what did not, star the project, and pass it on.</p>
+          <p class="lead">Every release passes hundreds of checks in virtual machines. What it needs now is real laptops and desktops: tell us what worked and what did not, star the project, and pass it on.</p>
           <div class="cta">
             <a class="btn primary" href="https://github.com/gooseberryos/gooseberry-live/issues/new">Report how it ran</a>
             <a class="btn ghost" href="https://github.com/gooseberryos">Star on GitHub</a>
@@ -490,7 +491,7 @@ sudo apt install gooseberry-desktop</code></pre>
         </div>
         <details>
           <summary>Can I use it today?</summary>
-          <p>Yes, as a beta. Every build passes hundreds of automated checks in virtual machines, including Secure Boot and encrypted installs. Real-hardware reports are what the beta needs most, so keep backups and <a href="#community">tell us how it goes</a>.</p>
+          <p>Yes, as a beta. Every release passes hundreds of automated checks in virtual machines, including Secure Boot and encrypted installs. Real-hardware reports are what the beta needs most, so keep backups and <a href="#community">tell us how it goes</a>.</p>
         </details>
         <details>
           <summary>Is this Debian?</summary>
@@ -510,7 +511,7 @@ sudo apt install gooseberry-desktop</code></pre>
         </details>
         <details>
           <summary>Does it collect data?</summary>
-          <p>Gooseberry OS itself has no telemetry. The only automatic connections are Debian’s: the daily package list update and NetworkManager’s connectivity check (to open captive portal sign-in pages). This website uses Google Analytics to understand visitor traffic.</p>
+          <p>Gooseberry OS itself has no telemetry. It does connect by itself for upkeep: package updates from Debian’s servers and from gooseberryos.org, firmware update information (fwupd), the time (NTP), and NetworkManager’s connectivity check on a Debian server (to open captive portal sign-in pages). This website uses Google Analytics to understand visitor traffic.</p>
         </details>
         <details>
           <summary>How can I help?</summary>
