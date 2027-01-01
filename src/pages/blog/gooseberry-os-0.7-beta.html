@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- include:analytics -->
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gooseberry OS 0.7 Beta: Software Update, keyboard layouts</title>
+  <meta name="description" content="Gooseberry OS 0.7 Beta adds a Software Update app, automatic security updates, keyboard layouts and an overview that follows your fingers.">
+  <link rel="canonical" href="https://gooseberryos.org/blog/gooseberry-os-0.7-beta.html">
+  <meta name="theme-color" content="#0c1013" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Gooseberry OS">
+  <meta property="og:title" content="Gooseberry OS 0.7 Beta: Software Update, keyboard layouts">
+  <meta property="og:description" content="The second beta of Gooseberry OS: a Software Update app, automatic security updates, keyboard layouts, and an overview that follows your fingers.">
+  <meta property="og:url" content="https://gooseberryos.org/blog/gooseberry-os-0.7-beta.html">
+  <meta property="og:image" content="https://gooseberryos.org/assets/img/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Gooseberry OS logo, a green gooseberry, with the tagline: a light, modern desktop on a Debian base.">
+  <meta property="article:published_time" content="2027-01-01">
+  <meta name="twitter:card" content="summary_large_image">
+<!-- include:head-icons -->
+  <link rel="alternate" type="application/atom+xml" title="Gooseberry OS blog" href="/feed.xml">
+<!-- include:head-font -->
+<!-- include:head-css -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Gooseberry OS 0.7 Beta: Software Update, keyboard layouts",
+    "datePublished": "2027-01-01",
+    "image": "https://gooseberryos.org/assets/img/social.png",
+    "url": "https://gooseberryos.org/blog/gooseberry-os-0.7-beta.html",
+    "author": { "@type": "Organization", "name": "Gooseberry OS", "url": "https://gooseberryos.org/" },
+    "publisher": { "@type": "Organization", "name": "Gooseberry OS", "url": "https://gooseberryos.org/" }
+  }
+  </script>
+  <script>
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') r.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+<!-- include:header home="/" active="blog" -->
+
+  <main id="main">
+    <article class="section post">
+      <div class="wrap narrow">
+        <p class="post-meta"><a href="/blog/">Blog</a> · <time datetime="2027-01-01">1 January 2027</time> · <span class="tag">Beta release</span></p>
+        <h1>Gooseberry OS 0.7 Beta: Software Update, keyboard layouts</h1>
+        <p class="section-lead">Gooseberry OS gives you the familiar, GNOME-like way of working on a Debian 13 base, using about half of GNOME’s RAM. The second beta makes updates something you see and choose, adds keyboard layouts, and brings the overview and the keyboard shortcuts closer to GNOME.</p>
+
+        <div class="download-box">
+          <p><a class="btn primary" href="https://github.com/gooseberryos/gooseberry-live/releases/download/v0.7.0/gooseberry-os-0.7.0-amd64.iso">Download the ISO (1.2 GB)</a>
+          <a class="btn ghost" href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.7.0">Release page</a></p>
+          <p class="fine">gooseberry-os-0.7.0-amd64.iso · 64-bit PCs (amd64) · BIOS and UEFI, Secure Boot supported</p>
+          <p class="fine">SHA-256: <code class="fpr">a67b1c92ccad06171f02838944843a7036f3a6d3dbb9ae85993bbb7bf8c21f4c</code></p>
+        </div>
+
+        <h2 id="new">What is new since 0.6.4</h2>
+        <ul>
+          <li><strong>Software Update is an app.</strong> It lists the available updates, security first, with their size and versions. Tick what to install and give the password once. Before, updates ran in a terminal.</li>
+          <li><strong>Debian’s security updates install on their own</strong> once a day, never with a restart, and not on battery or a metered connection. A switch in Software Update turns this off. All other updates wait for you.</li>
+          <li><strong>Keyboard layouts.</strong> Add and order them in Settings and change between them with Super+Space; the top bar shows the one in use. They can be used on the login screen too.</li>
+          <li><strong>An overview that follows your fingers.</strong> A three-finger swipe moves between the overview and the app grid as you swipe, and sideways between desktops with the overview open. One dot per desktop shows where you are.</li>
+          <li><strong>More of GNOME’s keys.</strong> Super+Tab switches windows, now with a row of icons, Super+1 to 9 opens the apps of the dock, Super+Page Up and Page Down change desktop, Super+H minimizes, and the Print keys take screenshots.</li>
+          <li><strong>Better windows.</strong> Maximized windows with their own header bar, such as Firefox and Chrome, can be dragged off and snapped to a side. Title bar buttons have smooth edges.</li>
+          <li><strong>USB printers and scanners without a driver</strong> work after installing Printing or Scanner in Optional Features (IPP over USB).</li>
+          <li><strong>Restart and Shut Down wait for a running update</strong> instead of doing nothing, and say so.</li>
+          <li><strong>A cleaner start.</strong> Firmware error lines that many laptops print no longer show before the boot logo.</li>
+        </ul>
+        <p>Secure Boot, full-disk encryption, the Welcome tour and its profiles came with the <a href="/blog/gooseberry-os-0.6-beta.html">0.6 Beta</a>.</p>
+
+        <h2>How it was tested</h2>
+        <p>This image passed 445 of 446 checks of the automated install test, with Secure Boot firmware and an encrypted disk. The one that failed: on one start, the screen stayed black for more than two seconds between the boot logo and the login screen. Six more starts of the same installation took about one second each. The <a href="/test-results.html">test results page</a> shows each check with screenshots.</p>
+        <p>All of that runs in virtual machines. Only <a href="/hardware.html">one real computer</a> has been tested so far, with version 0.6.0. <strong>Reports from real computers are what we need most before 1.0</strong>, above all with AMD and NVIDIA graphics.</p>
+
+        <h2>System requirements</h2>
+        <ul>
+          <li>A 64-bit PC (amd64) with BIOS or UEFI firmware. Secure Boot can stay on.</li>
+          <li>2 GB of memory (the installer needs at least 1 GB).</li>
+          <li>10 GB of disk space.</li>
+        </ul>
+
+        <h2>How to try it</h2>
+        <p><strong>In a virtual machine:</strong> create a new machine in GNOME Boxes, virt-manager or VirtualBox with 2 GB of memory and a 10 GB disk, and start it from the ISO.</p>
+        <p><strong>On a computer:</strong> write the ISO to a USB stick of 2 GB or more with GNOME Disks (“Restore Disk Image”), balenaEtcher or <code>dd</code>, then start the computer from the stick. Writing the image erases everything on the stick.</p>
+        <p>First check that the download is complete. On Linux:</p>
+<pre class="code"><code>sha256sum gooseberry-os-0.7.0-amd64.iso</code></pre>
+        <p>The result must match the SHA-256 above. The live session starts without a password. To install, click <strong>Install Gooseberry OS</strong> at the top of the dock. <strong>Back up your files first.</strong></p>
+
+        <h2 id="upgrade">Upgrading</h2>
+        <p>Systems with the Gooseberry repository turned on already have almost everything above: install the offered updates, or in a terminal:</p>
+<pre class="code"><code>sudo apt update
+sudo apt full-upgrade</code></pre>
+        <p>Then restart. A new install is not needed.</p>
+
+        <h2>Known issues</h2>
+        <ul>
+          <li>On UEFI computers, the firmware’s boot menu names the installed system “debian”: Debian’s signed boot loader, needed for Secure Boot, only looks in that folder.</li>
+          <li>On an encrypted install, the passphrase is asked on a plain text screen before the boot logo appears.</li>
+          <li>On some laptops (seen on an HP 15s) the brightness and volume keys act as F1 to F12 by default. Press them together with <kbd>Fn</kbd>, or change “Action Keys Mode” in the firmware setup.</li>
+          <li>Settings has no page yet for what closing the lid does: the computer sleeps, unless an external screen is connected.</li>
+          <li>Only English is available. Translations are next.</li>
+          <li>No blur behind the panels yet.</li>
+        </ul>
+
+        <h2 id="feedback">Feedback</h2>
+        <p>If you try it, especially on real hardware, please tell us what worked and what did not. Open an issue at <a href="https://github.com/gooseberryos/gooseberry-live/issues">github.com/gooseberryos/gooseberry-live/issues</a> with your computer model, BIOS or UEFI, Secure Boot on or off, and what you saw. Stars on <a href="https://github.com/gooseberryos">GitHub</a> and a share help others find the project.</p>
+
+        <h2>Source code</h2>
+        <p>Gooseberry OS is free software. The image is built from Debian packages, the Cocon desktop and our own packages:</p>
+        <ul>
+          <li><a href="https://github.com/gooseberryos/gooseberry-live">gooseberry-live</a>: the ISO build (live-build) and the installer settings.</li>
+          <li><a href="https://github.com/gooseberryos/gooseberry-desktop">gooseberry-desktop</a>: theme, settings, boot look, the Welcome tour and the system identity.</li>
+          <li><a href="https://github.com/gooseberryos/cocon">cocon</a>: the Debian packaging of the Cocon desktop, with our patches. Cocon’s own sources are at <a href="https://hg.slitaz.org/cocon/">hg.slitaz.org/cocon</a>.</li>
+          <li><a href="https://github.com/gooseberryos/gooseberry-tests">gooseberry-tests</a>: the automated tests behind the results page.</li>
+        </ul>
+        <p>The sources of the Debian packages in the image are in the Debian archive; the list of packages and versions is attached to the <a href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.7.0">release page</a>.</p>
+        <p>Thanks to Christophe Lincoln and the <a href="https://www.slitaz.org/">SliTaz</a> contributors for <a href="https://lab.slitaz.org/cocon/">Cocon</a>, to Lasse Kongo for adw-gtk3, and to the Debian, GNOME and Calamares projects, whose work this release is built on. The <a href="/#credits">credits</a> list them all.</p>
+
+        <div class="post-share" role="group" aria-label="Share this post">
+          <span>Share:</span>
+          <a href="https://mastodonshare.com/?text=Gooseberry%20OS%200.7%20Beta%3A%20Software%20Update%2C%20keyboard%20layouts&amp;url=https%3A%2F%2Fgooseberryos.org%2Fblog%2Fgooseberry-os-0.7-beta.html">Mastodon</a>
+          <a href="https://bsky.app/intent/compose?text=Gooseberry%20OS%200.7%20Beta%3A%20Software%20Update%2C%20keyboard%20layouts%20https%3A%2F%2Fgooseberryos.org%2Fblog%2Fgooseberry-os-0.7-beta.html">Bluesky</a>
+          <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fgooseberryos.org%2Fblog%2Fgooseberry-os-0.7-beta.html&amp;title=Gooseberry%20OS%200.7%20Beta%3A%20Software%20Update%2C%20keyboard%20layouts">Reddit</a>
+          <a href="https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgooseberryos.org%2Fblog%2Fgooseberry-os-0.7-beta.html&amp;t=Gooseberry%20OS%200.7%20Beta%3A%20Software%20Update%2C%20keyboard%20layouts">Hacker News</a>
+          <a href="https://x.com/intent/post?text=Gooseberry%20OS%200.7%20Beta%3A%20Software%20Update%2C%20keyboard%20layouts&amp;url=https%3A%2F%2Fgooseberryos.org%2Fblog%2Fgooseberry-os-0.7-beta.html">X</a>
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgooseberryos.org%2Fblog%2Fgooseberry-os-0.7-beta.html">LinkedIn</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+<!-- include:footer -->

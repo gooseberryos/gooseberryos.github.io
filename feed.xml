@@ -5,9 +5,17 @@
   <link href="https://gooseberryos.org/feed.xml" rel="self"/>
   <link href="https://gooseberryos.org/blog/"/>
   <id>https://gooseberryos.github.io/blog/</id>
-  <updated>2026-12-22T12:00:00Z</updated>
+  <updated>2027-01-01T12:00:00Z</updated>
   <author><name>Gooseberry OS</name></author>
   <icon>https://gooseberryos.org/assets/img/icon-192.png</icon>
+  <entry>
+    <title>Gooseberry OS 0.7 Beta: Software Update, keyboard layouts</title>
+    <link href="https://gooseberryos.org/blog/gooseberry-os-0.7-beta.html"/>
+    <id>https://gooseberryos.org/blog/gooseberry-os-0.7-beta.html</id>
+    <published>2027-01-01T12:00:00Z</published>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <summary>The second beta: a Software Update app, automatic security updates, keyboard layouts, more of GNOME’s keys, and an overview that follows your fingers.</summary>
+  </entry>
   <entry>
     <title>Gooseberry OS 0.6 Beta: Secure Boot, encryption, profiles</title>
     <link href="https://gooseberryos.org/blog/gooseberry-os-0.6-beta.html"/>

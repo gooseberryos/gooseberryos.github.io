@@ -6,7 +6,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Test results — Gooseberry OS</title>
-  <meta name="description" content="Automated test results of Gooseberry OS 0.6.4: 335 of 335 checks passed on the live system, the installer and the installed system.">
+  <meta name="description" content="Automated test results of Gooseberry OS 0.7.0: 445 of 446 checks passed on the live system, the installer and the installed system.">
   <link rel="canonical" href="https://gooseberryos.org/test-results.html">
   <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gooseberry OS">
   <meta property="og:title" content="Test results — Gooseberry OS">
-  <meta property="og:description" content="Automated test results of Gooseberry OS 0.6.4: 335 of 335 checks passed on the live system, the installer and the installed system.">
+  <meta property="og:description" content="Automated test results of Gooseberry OS 0.7.0: 445 of 446 checks passed on the live system, the installer and the installed system.">
   <meta property="og:url" content="https://gooseberryos.org/test-results.html">
   <meta property="og:image" content="https://gooseberryos.org/assets/img/social.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -44,9 +44,9 @@
         installer, then the installed system from its first boot to logout. This page
         shows the latest run, so you can follow the progress.</p>
 
-        <div class="verdict pass">
-          <p class="verdict-main">All checks passed</p>
-          <p class="fine">22 December 2026, 15:10 IST · gooseberry-os-0.6.4-amd64.iso (1.2G)</p>
+        <div class="verdict fail">
+          <p class="verdict-main">1 of 446 checks failed</p>
+          <p class="fine">1 January 2027, 11:41 IST · gooseberry-os-0.7.0-amd64.iso (1.2G)</p>
         </div>
 
         <div class="cards stages">
@@ -55,13 +55,18 @@
             <p class="big"><strong>35</strong> passed · <strong>0</strong> failed</p>
             <p class="fine">VM: 3072 MiB, 2 CPUs, UEFI, Secure Boot, encrypted install</p>
           </div>
-          <div class="card stage pass">
+          <div class="card stage fail">
             <h3>Installed system</h3>
-            <p class="big"><strong>300</strong> passed · <strong>0</strong> failed</p>
+            <p class="big"><strong>410</strong> passed · <strong>1</strong> failed</p>
             <p class="fine">VM: 2048 MiB, 2 CPUs</p>
           </div>
         </div>
 
+        <h2 id="failures">Open failures</h2>
+        <p class="section-lead">These checks failed in the latest run. They are being worked on; the next build is tested again.</p>
+        <ul class="results">
+          <li class="fail"><span class="badge">Fail</span><span>Installed system: boot: themed GRUB menu, no text up to the splash, no console or black frame before the greeter <span class="detail">3 black frames after the splash (allowed 1): frame-0175.png</span></span></li>
+        </ul>
 
         <h2 id="history">Recent runs</h2>
         <div class="table-wrap">
@@ -70,6 +75,7 @@
             <th scope="col">Live and installer (passed / failed)</th>
             <th scope="col">Installed system (passed / failed)</th><th scope="col">Result</th></tr></thead>
             <tbody>
+            <tr class="fail"><td>2027-01-01 11:41</td><td>0.7.0</td><td>35 / 0</td><td>410 / 1</td><td><span class="badge">Fail</span></td></tr>
             <tr class="pass"><td>2026-12-22 15:10</td><td>0.6.4</td><td>35 / 0</td><td>300 / 0</td><td><span class="badge">Pass</span></td></tr>
             <tr class="pass"><td>2026-12-21 00:13</td><td>0.6.3</td><td>34 / 0</td><td>285 / 0</td><td><span class="badge">Pass</span></td></tr>
             <tr class="pass"><td>2026-12-20 23:39</td><td>0.6.3</td><td>34 / 0</td><td>284 / 0</td><td><span class="badge">Pass</span></td></tr>
@@ -120,6 +126,7 @@
           <figure><a href="/assets/test-results/latest/installed-01-greeter.webp"><img src="/assets/test-results/latest/installed-01-greeter.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Greeter"></a><figcaption>Greeter</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-01b-greeter-resized.webp"><img src="/assets/test-results/latest/installed-01b-greeter-resized.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Greeter resized"></a><figcaption>Greeter resized</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-02-greeter-wrong-password.webp"><img src="/assets/test-results/latest/installed-02-greeter-wrong-password.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Greeter wrong password"></a><figcaption>Greeter wrong password</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-02b-greeter-restart-waits.webp"><img src="/assets/test-results/latest/installed-02b-greeter-restart-waits.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Greeter restart waits"></a><figcaption>Greeter restart waits</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-03-desktop.webp"><img src="/assets/test-results/latest/installed-03-desktop.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Desktop"></a><figcaption>Desktop</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-03b-dock-shown.webp"><img src="/assets/test-results/latest/installed-03b-dock-shown.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Dock shown"></a><figcaption>Dock shown</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-03b-dock.webp"><img src="/assets/test-results/latest/installed-03b-dock.webp" width="960" height="108" loading="lazy" decoding="async" alt="Test screenshot: Dock"></a><figcaption>Dock</figcaption></figure>
@@ -138,6 +145,7 @@
           <figure><a href="/assets/test-results/latest/installed-08-cocon-su.webp"><img src="/assets/test-results/latest/installed-08-cocon-su.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Cocon su"></a><figcaption>Cocon su</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-09-locked.webp"><img src="/assets/test-results/latest/installed-09-locked.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Locked"></a><figcaption>Locked</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-10-greeter-after-logout.webp"><img src="/assets/test-results/latest/installed-10-greeter-after-logout.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Greeter after logout"></a><figcaption>Greeter after logout</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-10b-greeter-layout-ml.webp"><img src="/assets/test-results/latest/installed-10b-greeter-layout-ml.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Greeter layout ml"></a><figcaption>Greeter layout ml</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-11-gooseberry-desktop.webp"><img src="/assets/test-results/latest/installed-11-gooseberry-desktop.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Gooseberry desktop"></a><figcaption>Gooseberry desktop</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-12-mixed-mode.webp"><img src="/assets/test-results/latest/installed-12-mixed-mode.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Mixed mode"></a><figcaption>Mixed mode</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-12b-light-mode.webp"><img src="/assets/test-results/latest/installed-12b-light-mode.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Light mode"></a><figcaption>Light mode</figcaption></figure>
@@ -148,11 +156,39 @@
           <figure><a href="/assets/test-results/latest/installed-12g-empty-overview.webp"><img src="/assets/test-results/latest/installed-12g-empty-overview.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Empty overview"></a><figcaption>Empty overview</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-12h-power-dialog.webp"><img src="/assets/test-results/latest/installed-12h-power-dialog.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Power dialog"></a><figcaption>Power dialog</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-12i-corner-leave.webp"><img src="/assets/test-results/latest/installed-12i-corner-leave.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Corner leave"></a><figcaption>Corner leave</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-12i-restart-waits.webp"><img src="/assets/test-results/latest/installed-12i-restart-waits.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Restart waits"></a><figcaption>Restart waits</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-12j-one-layout.webp"><img src="/assets/test-results/latest/installed-12j-one-layout.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: One layout"></a><figcaption>One layout</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-12k-layout-en.webp"><img src="/assets/test-results/latest/installed-12k-layout-en.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Layout en"></a><figcaption>Layout en</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-12l-layout-ml.webp"><img src="/assets/test-results/latest/installed-12l-layout-ml.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Layout ml"></a><figcaption>Layout ml</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-12m-one-layout.webp"><img src="/assets/test-results/latest/installed-12m-one-layout.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: One layout"></a><figcaption>One layout</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-13-dark-mode.webp"><img src="/assets/test-results/latest/installed-13-dark-mode.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Dark mode"></a><figcaption>Dark mode</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-14-dark-blue-accent.webp"><img src="/assets/test-results/latest/installed-14-dark-blue-accent.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Dark blue accent"></a><figcaption>Dark blue accent</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-15-software-update.webp"><img src="/assets/test-results/latest/installed-15-software-update.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Software update"></a><figcaption>Software update</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-15-update-notification.webp"><img src="/assets/test-results/latest/installed-15-update-notification.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Update notification"></a><figcaption>Update notification</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-15b-software-update-all.webp"><img src="/assets/test-results/latest/installed-15b-software-update-all.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Software update all"></a><figcaption>Software update all</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-15c-software-update-chosen.webp"><img src="/assets/test-results/latest/installed-15c-software-update-chosen.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Software update chosen"></a><figcaption>Software update chosen</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-15d-software-update-password.webp"><img src="/assets/test-results/latest/installed-15d-software-update-password.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Software update password"></a><figcaption>Software update password</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-15e-software-update-running.webp"><img src="/assets/test-results/latest/installed-15e-software-update-running.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Software update running"></a><figcaption>Software update running</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-15f-software-update-done.webp"><img src="/assets/test-results/latest/installed-15f-software-update-done.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Software update done"></a><figcaption>Software update done</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-15g-software-update-none.webp"><img src="/assets/test-results/latest/installed-15g-software-update-none.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Software update none"></a><figcaption>Software update none</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-15h-security-switch.webp"><img src="/assets/test-results/latest/installed-15h-security-switch.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Security switch"></a><figcaption>Security switch</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-16-swipe-next-desktop.webp"><img src="/assets/test-results/latest/installed-16-swipe-next-desktop.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Swipe next desktop"></a><figcaption>Swipe next desktop</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-17-swipe-up.webp"><img src="/assets/test-results/latest/installed-17-swipe-up.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Swipe up"></a><figcaption>Swipe up</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17a-overview-desktop-1.webp"><img src="/assets/test-results/latest/installed-17a-overview-desktop-1.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Overview desktop 1"></a><figcaption>Overview desktop 1</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17b-overview-desktop-2.webp"><img src="/assets/test-results/latest/installed-17b-overview-desktop-2.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Overview desktop 2"></a><figcaption>Overview desktop 2</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17c-overview-back.webp"><img src="/assets/test-results/latest/installed-17c-overview-back.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Overview back"></a><figcaption>Overview back</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17d-overview-first.webp"><img src="/assets/test-results/latest/installed-17d-overview-first.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Overview first"></a><figcaption>Overview first</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17e-overview-quick.webp"><img src="/assets/test-results/latest/installed-17e-overview-quick.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Overview quick"></a><figcaption>Overview quick</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17f-overview-typing.webp"><img src="/assets/test-results/latest/installed-17f-overview-typing.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Overview typing"></a><figcaption>Overview typing</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17g-follow-overview.webp"><img src="/assets/test-results/latest/installed-17g-follow-overview.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Follow overview"></a><figcaption>Follow overview</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17h-follow-middle.webp"><img src="/assets/test-results/latest/installed-17h-follow-middle.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Follow middle"></a><figcaption>Follow middle</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17i-follow-grid.webp"><img src="/assets/test-results/latest/installed-17i-follow-grid.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Follow grid"></a><figcaption>Follow grid</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17j-switcher-none.webp"><img src="/assets/test-results/latest/installed-17j-switcher-none.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Switcher none"></a><figcaption>Switcher none</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17k-switcher-desktop.webp"><img src="/assets/test-results/latest/installed-17k-switcher-desktop.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Switcher desktop"></a><figcaption>Switcher desktop</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17l-switcher-key.webp"><img src="/assets/test-results/latest/installed-17l-switcher-key.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Switcher key"></a><figcaption>Switcher key</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17m-switcher-quick.webp"><img src="/assets/test-results/latest/installed-17m-switcher-quick.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Switcher quick"></a><figcaption>Switcher quick</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17n-switcher-first.webp"><img src="/assets/test-results/latest/installed-17n-switcher-first.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Switcher first"></a><figcaption>Switcher first</figcaption></figure>
+          <figure><a href="/assets/test-results/latest/installed-17o-switcher-overview.webp"><img src="/assets/test-results/latest/installed-17o-switcher-overview.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Switcher overview"></a><figcaption>Switcher overview</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-18-wifi-networks.webp"><img src="/assets/test-results/latest/installed-18-wifi-networks.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Wi-Fi networks"></a><figcaption>Wi-Fi networks</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-19-wifi-connected.webp"><img src="/assets/test-results/latest/installed-19-wifi-connected.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Wi-Fi connected"></a><figcaption>Wi-Fi connected</figcaption></figure>
           <figure><a href="/assets/test-results/latest/installed-19b-networks-footer.webp"><img src="/assets/test-results/latest/installed-19b-networks-footer.webp" width="960" height="600" loading="lazy" decoding="async" alt="Test screenshot: Networks footer"></a><figcaption>Networks footer</figcaption></figure>
@@ -181,7 +217,7 @@
         <details class="all-checks">
           <summary>Live system and installer: all 35 checks</summary>
           <ul class="results">
-          <li class="pass"><span class="badge">Pass</span><span>ISO size under 2.2 GB <span class="detail">1127 MiB</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>ISO size under 2.2 GB <span class="detail">1128 MiB</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>ISO checksum file matches</span></li>
           <li class="pass"><span class="badge">Pass</span><span>boot menu shows the Gooseberry GRUB theme</span></li>
           <li class="pass"><span class="badge">Pass</span><span>boot menu text does not move when the selection moves</span></li>
@@ -219,7 +255,7 @@
           </ul>
         </details>
         <details class="all-checks">
-          <summary>Installed system: all 300 checks</summary>
+          <summary>Installed system: all 411 checks</summary>
           <ul class="results">
           <li class="pass"><span class="badge">Pass</span><span>package installed</span></li>
           <li class="pass"><span class="badge">Pass</span><span>installed system: Gooseberry apt repository configured and signed</span></li>
@@ -230,9 +266,10 @@
           <li class="pass"><span class="badge">Pass</span><span>GRUB uses the gooseberry theme</span></li>
           <li class="pass"><span class="badge">Pass</span><span>GRUB hides the Loading lines</span></li>
           <li class="pass"><span class="badge">Pass</span><span>greeter running at boot</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>boot splash: logo and progress bar <span class="detail">14 splash frames</span></span></li>
-          <li class="pass"><span class="badge">Pass</span><span>boot: themed GRUB menu, no text up to the splash, no console or black frame before the greeter</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>boot splash: logo and progress bar <span class="detail">32 splash frames</span></span></li>
+          <li class="fail"><span class="badge">Fail</span><span>boot: themed GRUB menu, no text up to the splash, no console or black frame before the greeter <span class="detail">3 black frames after the splash (allowed 1): frame-0175.png</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>kernel command line has quiet splash</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>kernel errors stay off the console (loglevel 3)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Plymouth theme is gooseberry</span></li>
           <li class="pass"><span class="badge">Pass</span><span>initramfs holds the gooseberry theme</span></li>
           <li class="pass"><span class="badge">Pass</span><span>X started with -background none (splash kept)</span></li>
@@ -240,7 +277,9 @@
           <li class="pass"><span class="badge">Pass</span><span>login screen on the Gooseberry background (greeter.conf)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>login screen covers the screen again after a size change <span class="detail">Virtual-1 1024x768 -&gt; 1280x800</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>wrong password refused</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>login creates a seat0 logind session <span class="detail">session 28</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>login screen: Restart waits for an update</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>login screen: a second click gives the restart up</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>login creates a seat0 logind session <span class="detail">session 37</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>session Type=x11</span></li>
           <li class="pass"><span class="badge">Pass</span><span>session Class=user</span></li>
           <li class="pass"><span class="badge">Pass</span><span>session State=active</span></li>
@@ -257,8 +296,8 @@
           <li class="pass"><span class="badge">Pass</span><span>Welcome closes with Start Using Gooseberry</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Welcome is not shown again (welcome-done)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>dock shows on an empty desktop</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>memory after login within budget <span class="detail">386 MiB used of 2048 MiB, budget 700</span></span></li>
-          <li class="pass"><span class="badge">Pass</span><span>left dock: x=0, full height under the panel <span class="detail">20971523 0 30 50 770</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>memory after login within budget <span class="detail">384 MiB used of 2048 MiB, budget 700</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>left dock: x=0, full height under the panel <span class="detail">18874371 0 30 50 770</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>left dock reserves its width (_NET_WM_STRUT_PARTIAL)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>maximized window starts right of the dock <span class="detail">x=50, dock width 50</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>left dock stays shown beside a maximized window</span></li>
@@ -266,7 +305,7 @@
           <li class="pass"><span class="badge">Pass</span><span>first Show Applications shows the app icons on the dimmed wallpaper</span></li>
           <li class="pass"><span class="badge">Pass</span><span>auto-hide: a covering window hides the left dock</span></li>
           <li class="pass"><span class="badge">Pass</span><span>auto-hide: the left dock returns on an empty desktop</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>dock on the left without a user setting (gooseberry-settings) <span class="detail">20971523 0 30 50 770</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>dock on the left without a user setting (gooseberry-settings) <span class="detail">18874371 0 30 50 770</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>a web browser is installed</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Terminal launcher installed</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Terminal launcher opens a terminal</span></li>
@@ -296,7 +335,7 @@
           <li class="pass"><span class="badge">Pass</span><span>removing gooseberry-base brings Debian&#x27;s files back; reinstalling renames again</span></li>
           <li class="pass"><span class="badge">Pass</span><span>cocon-polkit maps no libGL</span></li>
           <li class="pass"><span class="badge">Pass</span><span>XDG_DATA_DIRS starts with /usr/share/gooseberry in the session</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>app grid hides tools and duplicate entries <span class="detail">17 entries</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>app grid hides tools and duplicate entries <span class="detail">18 entries</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>app grid names: Files, Settings, Image Viewer, Text Editor</span></li>
           <li class="pass"><span class="badge">Pass</span><span>icon theme Gooseberry has GNOME&#x27;s icons (no Cocon drawings)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Optional Features uses the GNOME Software icon</span></li>
@@ -324,9 +363,11 @@
           <li class="pass"><span class="badge">Pass</span><span>a second click closes it</span></li>
           <li class="pass"><span class="badge">Pass</span><span>panel: a click on a desktop dot opens the overview, no switch</span></li>
           <li class="pass"><span class="badge">Pass</span><span>app grid: arrow keys and Enter launch the chosen app</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>Super+A opens the app grid (categories, not the overview)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Super+A opens the app grid</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Super+A again closes the app grid</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Super+A in the overview opens the app grid</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>app grid: the category list shows when it is turned on</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>app grid: no category list by default</span></li>
           <li class="pass"><span class="badge">Pass</span><span>the work area leaves the top panel and the dock out (50,30,1230,770)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>the dash covers the work area: panel and dock stay visible <span class="detail">50,30,1230,770</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>no app found: Enter searches the web (DuckDuckGo in the default browser)</span></li>
@@ -337,6 +378,18 @@
           <li class="pass"><span class="badge">Pass</span><span>top bar: no window buttons (the dock lists the apps)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>dock: a click on the focused app minimizes it</span></li>
           <li class="pass"><span class="badge">Pass</span><span>dock: a second click brings it back</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: a dock click on a running app closes it</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: that app&#x27;s window has the focus</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: a dock click on an app of another desktop closes it</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: that desktop and window are shown</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: a dock click on an app that is not running closes it</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: the app opens</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: a click on quick settings closes it</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: quick settings opens and stays open</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: a click on the clock closes it</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: the clock opens and stays open</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: a click on the power button closes it</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: the power button opens and stays open</span></li>
           <li class="pass"><span class="badge">Pass</span><span>the SVG icon loader is installed (librsvg2-common)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>picom keeps compositing under the dash</span></li>
           <li class="pass"><span class="badge">Pass</span><span>XSETTINGS gtk-theme-name = Gooseberry</span></li>
@@ -349,6 +402,9 @@
           <li class="pass"><span class="badge">Pass</span><span>mixed mode (default): dark wallpaper, dark top bar and dock: top bar <span class="detail">brightness 18</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>mixed mode (default): dark wallpaper, dark top bar and dock: dock <span class="detail">brightness 58</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>the panel and the dock use the dark variant by default</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Openbox is Gooseberry&#x27;s <span class="detail">3.6.1-12+gooseberry1</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>it is based on Debian&#x27;s newest Openbox <span class="detail">3.6.1-12</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the theme has the pictures for smooth buttons</span></li>
           <li class="pass"><span class="badge">Pass</span><span>title bars: GNOME&#x27;s headerbar grey with a close button only</span></li>
           <li class="pass"><span class="badge">Pass</span><span>login screen names the session Gooseberry (Cocon&#x27;s file diverted)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>theme: GNOME&#x27;s greys and the Gooseberry green (GTK 3 and GTK 4)</span></li>
@@ -359,6 +415,17 @@
           <li class="pass"><span class="badge">Pass</span><span>quick settings: Leave… opens the Leave dialog</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Leave dialog: the red Shut Down tile is there</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Leave dialog: Escape cancels</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>keyboard layouts: both are loaded</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>keyboard layouts: the panel names the one in use</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>keyboard layouts: the name follows</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>keyboard layouts: Super+Space changes them</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>keyboard layouts: Super+Space does not open the overview</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>keyboard layouts: loaded again when another keymap comes</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>keyboard layouts: one alone, no name in the panel</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Restart during an update: a dialog waits</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Restart during an update: follows when it is finished</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Restart during an update: Escape gives it up</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Restart without an update: at once</span></li>
           <li class="pass"><span class="badge">Pass</span><span>top bar: the power icon in the corner opens the Leave dialog</span></li>
           <li class="pass"><span class="badge">Pass</span><span>top bar: the corner icon leaves the quick settings closed</span></li>
           <li class="pass"><span class="badge">Pass</span><span>top bar: a click on the battery opens the quick settings <span class="detail">x=1172</span></span></li>
@@ -402,21 +469,78 @@
           <li class="pass"><span class="badge">Pass</span><span>four fingers left: next desktop</span></li>
           <li class="pass"><span class="badge">Pass</span><span>three fingers up: the dash opens</span></li>
           <li class="pass"><span class="badge">Pass</span><span>three fingers down: the dash closes</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>follow: during a swipe up the pages are on their way <span class="detail">differs by 67.2 from the overview, 37.0 from the grid</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>follow: three fingers up in the overview: the app grid</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>follow: a short slow swipe down goes back to the grid</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>follow: three fingers down in the grid: the overview</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>follow: a short slow swipe up goes back to the overview</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>follow: a quick flick up finishes</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>follow: typing during a swipe searches</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>follow: down from a search: the overview</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>follow: Escape during a swipe closes</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: the window of the first desktop <span class="detail">desktop 0, brightness 226</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: three fingers left, it stays and shows the next desktop <span class="detail">desktop 1, brightness 21</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: three fingers right, back to the first desktop&#x27;s window <span class="detail">desktop 0, brightness 226</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: three fingers right on the first desktop, nothing changes <span class="detail">desktop 0, brightness 226</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: quick swipes there and back <span class="detail">desktop 0, brightness 226</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: the search hint stays while the desktop changes <span class="detail">37 frames, 605 to 605 bright pixels</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: the search hint stays after opening <span class="detail">28 frames, 605 to 605 bright pixels</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: the keyboard focus stays in the dash after a swipe</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>overview: typing after a swipe searches the applications</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>desktop switcher: a swipe on the desktop shows it for a moment <span class="detail">pill 2, 1 window(s), 8 of 22 looks, at the end: none</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>desktop switcher: Openbox&#x27;s own box does not show <span class="detail">the middle differs by 0 at most</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>desktop switcher: a key shows it <span class="detail">pill 3, 1 window(s), 7 of 22 looks, at the end: none</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>desktop switcher: quick switches, one pop-up at the last desktop <span class="detail">pill 2, 1 window(s), 10 of 22 looks, at the end: none</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>desktop switcher: a click goes through it</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>desktop switcher: not at the first desktop, where nothing changes</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>desktop switcher: above the overview after a swipe <span class="detail">pill 2, 1 window(s), 7 of 22 looks, at the end: none</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>desktop switcher: the overview stays open</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>desktop switcher: typing while it shows searches</span></li>
           <li class="pass"><span class="badge">Pass</span><span>zram swap active (zram-tools)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>update-check timer enabled for the user</span></li>
           <li class="pass"><span class="badge">Pass</span><span>update-check timer active</span></li>
           <li class="pass"><span class="badge">Pass</span><span>update-check: notification for 3 updates</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>update-check: the notification has an Install Updates button</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-check: the notification opens Software Update (desktop-entry hint)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-check: the panel opens it (x-cocon-open-entry hint)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-check: nothing stays running for the notification</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the panel announces x-cocon-open-entry</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update is in the app menu</span></li>
           <li class="pass"><span class="badge">Pass</span><span>update-check: the same count is not told twice</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a click on the update notification opens Software Update</span></li>
           <li class="pass"><span class="badge">Pass</span><span>update-check service runs with the real apt count</span></li>
           <li class="pass"><span class="badge">Pass</span><span>package lists refreshed daily (APT::Periodic::Update-Package-Lists 1)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>the Gooseberry key belongs to gooseberry-archive-keyring</span></li>
           <li class="pass"><span class="badge">Pass</span><span>the Gooseberry apt source is the packaged one</span></li>
           <li class="pass"><span class="badge">Pass</span><span>apt-daily.service refreshes the lists: the new version is seen</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>update-check with the real apt count: &quot;1 package can be updated&quot;</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>Install Updates reports success</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>Install Updates installs the new version</span></li>
-          <li class="pass"><span class="badge">Pass</span><span>after Install Updates nothing is left to update</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-check with the real apt count: &quot;5 packages can be updated&quot;</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update: launched twice, one window <span class="detail">1</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update lists as many updates as the notification says <span class="detail">5</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update shows the installed and the new version</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update names what the selection needs</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update: no password for the list</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Update asks for the password</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update: a cancelled password changes nothing <span class="detail">one 1, two 1, app 1, lib 1, new</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update installs what is ticked and what that needs, not the rest <span class="detail">one 2, two 1, app 2, lib 2, new 2</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update cannot be closed while it installs <span class="detail">1</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update keeps the automatic marks <span class="detail">gb-probe-lib gb-probe-one</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a package left out is still offered <span class="detail">1</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a package left out is not notified again <span class="detail">3</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-helper refuses a package without an update</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-helper refuses an unknown package</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-helper refuses an option</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-helper changed nothing when it refused <span class="detail">1</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update: the rest installs next time <span class="detail">2, 0 left</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update says the system is up to date</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update: nothing stays running after closing</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>unattended-upgrades: no process waits in memory</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>unattended-upgrades: its shutdown unit is active</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>automatic updates: Debian security only <span class="detail">&quot;origin=Debian,codename=${distro_codename}-security,label=Debian-Security&quot;;</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>automatic updates: switched off, nothing is installed <span class="detail">1 1</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>automatic updates: the security update is installed, the other one waits <span class="detail">1 2</span></span></li>
+          <li class="pass"><span class="badge">Pass</span><span>automatic updates: a restart is not refused meanwhile</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>update-helper security: only on or off</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Software Update: the switch turns automatic security updates off</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a needed restart is told once <span class="detail">1 0</span></span></li>
           <li class="pass"><span class="badge">Pass</span><span>gooseberry-archive-keyring: source removed with the key, hand-written one taken over, mirror kept</span></li>
           <li class="pass"><span class="badge">Pass</span><span>apt update clean after the keyring checks</span></li>
           <li class="pass"><span class="badge">Pass</span><span>NetworkManager manages the Wi-Fi radio</span></li>
@@ -484,6 +608,20 @@
           <li class="pass"><span class="badge">Pass</span><span>Super+Up maximizes</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Super+Down on a window maximized from a half: the half again</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Super+Down on a half: the size from before</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Super+H minimizes the window</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Super+3 brings the dock&#x27;s third app up (the terminal)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Super+3 again does not minimize it</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Super+Shift+Page Down takes the window to the next desktop</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Super+Shift+Page Up takes it back</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Super+Page Down goes to the next desktop</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Super+Page Up goes back</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Alt+Tab goes to the window used before</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Super+Tab does too</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the window switcher has the light theme&#x27;s colours</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>releasing Alt goes to the chosen window (light)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>the window switcher has the dark theme&#x27;s colours</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>releasing Alt goes to the chosen window (dark)</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>Print opens the screenshot tool</span></li>
           <li class="pass"><span class="badge">Pass</span><span>a preview shows while a window is held at the top</span></li>
           <li class="pass"><span class="badge">Pass</span><span>a window dragged to the top is maximized</span></li>
           <li class="pass"><span class="badge">Pass</span><span>a maximized window dragged away gets its size from before</span></li>
@@ -491,6 +629,9 @@
           <li class="pass"><span class="badge">Pass</span><span>a window dragged to the right edge fills the right half</span></li>
           <li class="pass"><span class="badge">Pass</span><span>dragging to an edge does not switch the desktop</span></li>
           <li class="pass"><span class="badge">Pass</span><span>a half-screen window dragged away gets its size from before</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a header bar window maximizes</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a maximized header bar window can be dragged off</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>a maximized header bar window dragged to the dock&#x27;s edge fills the left half</span></li>
           <li class="pass"><span class="badge">Pass</span><span>a maximized window has square corners</span></li>
           <li class="pass"><span class="badge">Pass</span><span>no desktop icon behind the overview</span></li>
           <li class="pass"><span class="badge">Pass</span><span>no desktop icon behind the app grid</span></li>
@@ -518,8 +659,14 @@
           <li class="pass"><span class="badge">Pass</span><span>cocon-lock locks the screen</span></li>
           <li class="pass"><span class="badge">Pass</span><span>lock screen on the Gooseberry background (lock.conf)</span></li>
           <li class="pass"><span class="badge">Pass</span><span>cocon-lock unlocks with the password</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>login screen layouts: written to /etc/default/keyboard, the rest kept</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>login screen layouts: only layout names are written</span></li>
           <li class="pass"><span class="badge">Pass</span><span>logout ends the session</span></li>
           <li class="pass"><span class="badge">Pass</span><span>greeter back after logout</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>login screen layouts: loaded without a restart</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>login screen layouts: the name of the one in use</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>login screen layouts: Super+Space changes them</span></li>
+          <li class="pass"><span class="badge">Pass</span><span>login screen layouts: back to one, the settings are as before</span></li>
           <li class="pass"><span class="badge">Pass</span><span>Shut Down in the power dialog powers the machine off</span></li>
           </ul>
         </details>

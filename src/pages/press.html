@@ -6,7 +6,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Press kit — Gooseberry OS</title>
-  <meta name="description" content="Press kit for Gooseberry OS 0.6.4 Beta: facts, short and long descriptions, screenshots, logos and links for writers covering the light GNOME-style desktop on Debian 13.">
+  <meta name="description" content="Press kit for Gooseberry OS 0.7 Beta: facts, short and long descriptions, screenshots, logos and links for writers covering the light GNOME-style desktop on Debian 13.">
   <link rel="canonical" href="https://gooseberryos.org/press.html">
   <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gooseberry OS">
   <meta property="og:title" content="Press kit — Gooseberry OS">
-  <meta property="og:description" content="Facts, descriptions, screenshots and logos of Gooseberry OS 0.6.4 Beta, the light GNOME-style desktop on Debian 13.">
+  <meta property="og:description" content="Facts, descriptions, screenshots and logos of Gooseberry OS 0.7 Beta, the light GNOME-style desktop on Debian 13.">
   <meta property="og:url" content="https://gooseberryos.org/press.html">
   <meta property="og:image" content="https://gooseberryos.org/assets/img/social.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -51,7 +51,7 @@
         <h2 id="facts">Facts</h2>
         <ul class="spec">
           <li><span>Name</span><span>Gooseberry OS</span></li>
-          <li><span>Current release</span><span>0.6.4 Beta, 22 December 2026</span></li>
+          <li><span>Current release</span><span>0.7 Beta, 1 January 2027</span></li>
           <li><span>Base</span><span>Debian 13 “trixie”</span></li>
           <li><span>Desktop</span><span>Cocon (C and GTK 3), from SliTaz GNU/Linux</span></li>
           <li><span>RAM used, idle</span><span>500 MiB for the whole system, against 505 MiB with Xfce 4.20, 537 MiB with LXQt 2.1, 984 MiB with GNOME 48 and 1130 MiB with KDE Plasma 6.3 (<a href="/#light">how we measured</a>)</span></li>
@@ -62,7 +62,7 @@
           <li><span>Updates</span><span>Debian’s archive and a signed Gooseberry apt repository</span></li>
           <li><span>Download</span><span>1.2 GB ISO, live session and installer</span></li>
           <li><span>Price and license</span><span>Free; Gooseberry’s own code is GPL-2+, Cocon is BSD</span></li>
-          <li><span>Automated checks</span><span>335 on the release build (<a href="/test-results.html">results</a>)</span></li>
+          <li><span>Automated checks</span><span>445 of 446 passed on the release build (<a href="/test-results.html">results</a>)</span></li>
         </ul>
 
         <h2 id="short">Short description</h2>
@@ -77,31 +77,26 @@
         by the SliTaz GNU/Linux project, which Gooseberry packages for Debian and shapes into a
         familiar flow: a top bar, an activities overview, an app grid, quick settings, and windows
         that snap to the screen edges.</p>
-        <p>The 0.6 Beta boots with Secure Boot on, can encrypt the whole disk from the installer,
+        <p>Gooseberry OS boots with Secure Boot on, can encrypt the whole disk from the installer,
         and keeps itself up to date from a signed repository. On first login, a Welcome tour asks
         what the computer is for (development, office and study, creative work or gaming) and
-        installs the matching apps after one password. Release 0.6.4 trims memory further: the
-        desktop now answers Bluetooth pairing requests itself, and services such as the print
-        queue applet and the mobile-modem manager only start when they are needed.</p>
+        installs the matching apps after one password. The
+        0.7 Beta adds a Software Update app, automatic security updates and keyboard layouts.</p>
         <p>Every build is installed and checked in virtual machines by automated tests, and the
         results are published. Gooseberry OS is an independent project, not affiliated with or
         endorsed by Debian or SliTaz.</p>
 
-        <h2 id="new">New in 0.6.4</h2>
+        <h2 id="new">New in 0.7</h2>
         <ul>
-          <li><strong>Less memory with common features.</strong> Bluetooth pairing is answered by
-          the desktop itself instead of a 34 MiB Python applet; the print queue applet,
-          ModemManager on computers without a mobile modem, and the 3D attempt of the graphics
-          stack in virtual machines no longer run. In a 3 GB virtual machine with Bluetooth and
-          printing installed, the whole system uses 510 MiB after login instead of 573 MiB.</li>
-          <li><strong>A smoother start.</strong> The boot logo fades in, a progress line glides,
-          and the login screen fades in over the splash. The startup image carries only the
-          graphics drivers the computer needs (94 MB → 65 MB), so encrypted systems unlock
-          sooner.</li>
-          <li><strong>Its own name in the boot menu,</strong> with Secure Boot still working
-          through Debian’s signed boot loader.</li>
-          <li><strong>Safer optional features.</strong> Removing a feature takes away only what
-          it installed, never software that was there before.</li>
+          <li><strong>Software Update is an app.</strong> It lists the available updates, security first, with their size and versions. Tick what to install and give the password once. Before, updates ran in a terminal.</li>
+          <li><strong>Debian’s security updates install on their own</strong> once a day, never with a restart, and not on battery or a metered connection. A switch in Software Update turns this off. All other updates wait for you.</li>
+          <li><strong>Keyboard layouts.</strong> Add and order them in Settings and change between them with Super+Space; the top bar shows the one in use. They can be used on the login screen too.</li>
+          <li><strong>An overview that follows your fingers.</strong> A three-finger swipe moves between the overview and the app grid as you swipe, and sideways between desktops with the overview open. One dot per desktop shows where you are.</li>
+          <li><strong>More of GNOME’s keys.</strong> Super+Tab switches windows, now with a row of icons, Super+1 to 9 opens the apps of the dock, Super+Page Up and Page Down change desktop, Super+H minimizes, and the Print keys take screenshots.</li>
+          <li><strong>Better windows.</strong> Maximized windows with their own header bar, such as Firefox and Chrome, can be dragged off and snapped to a side. Title bar buttons have smooth edges.</li>
+          <li><strong>USB printers and scanners without a driver</strong> work after installing Printing or Scanner in Optional Features (IPP over USB).</li>
+          <li><strong>Restart and Shut Down wait for a running update</strong> instead of doing nothing, and say so.</li>
+          <li><strong>A cleaner start.</strong> Firmware error lines that many laptops print no longer show before the boot logo.</li>
         </ul>
 
         <h2 id="screenshots">Screenshots</h2>
@@ -199,7 +194,7 @@
 
         <h2 id="links">Links</h2>
         <ul>
-          <li><a href="/blog/gooseberry-os-0.6-beta.html">Release notes of the 0.6 Beta</a>, with what is new in 0.6.4</li>
+          <li><a href="/blog/gooseberry-os-0.7-beta.html">Release notes of the 0.7 Beta</a></li>
           <li><a href="/test-results.html">Test results</a> of the release build, with screenshots of every step</li>
           <li><a href="/hardware.html">Hardware status</a>: what real computers reported</li>
           <li><a href="https://github.com/gooseberryos">Source code on GitHub</a></li>
