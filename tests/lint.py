@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Static checks for the Gooseberry OS website (standard library only).
 
-Checks every *.html page in the site root and in blog/:
+Checks every *.html page in the site root, blog/ and apt/:
 - lang attribute, exactly one <h1>, <title> and meta description lengths
 - canonical URL, Open Graph tags (index page), JSON-LD parses
 - every <img> has an alt attribute; width and height are set
@@ -88,9 +88,10 @@ def parse(path):
 
 def main():
     pages = sorted(f for f in os.listdir(ROOT) if f.endswith(".html"))
-    blog = os.path.join(ROOT, "blog")
-    if os.path.isdir(blog):
-        pages += sorted("blog/" + f for f in os.listdir(blog) if f.endswith(".html"))
+    for sub in ("blog", "apt"):
+        d = os.path.join(ROOT, sub)
+        if os.path.isdir(d):
+            pages += sorted(f"{sub}/{f}" for f in os.listdir(d) if f.endswith(".html"))
     parsed = {f: parse(os.path.join(ROOT, f)) for f in pages}
     errors = []
 

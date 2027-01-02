@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js): queued here, Google's script loaded after the page (assets/js/analytics.js) -->
+  <script src="/assets/js/analytics.js" defer></script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>apt repository for Debian 13 — Gooseberry OS</title>
+  <meta name="description" content="The signed Gooseberry OS apt repository for Debian 13 (trixie, amd64): setup commands, signing key fingerprint and how to remove it.">
+  <link rel="canonical" href="https://gooseberryos.org/apt/">
+  <meta name="theme-color" content="#0c1013" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <script>
+    /* Apply the saved theme before first paint to avoid a flash. */
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') r.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gooseberry OS">
+  <meta property="og:title" content="apt repository for Debian 13 — Gooseberry OS">
+  <meta property="og:description" content="The signed Gooseberry OS apt repository for Debian 13 (trixie, amd64): setup commands, signing key fingerprint and how to remove it.">
+  <meta property="og:url" content="https://gooseberryos.org/apt/">
+  <meta property="og:image" content="https://gooseberryos.org/assets/img/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Gooseberry OS logo, a green gooseberry, with the tagline: a light, modern desktop on a Debian base.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="application/atom+xml" title="Gooseberry OS blog" href="/feed.xml">
+  <link rel="preload" href="/assets/fonts/Cantarell-VF-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gooseberryos.org/" },
+      { "@type": "ListItem", "position": 2, "name": "apt repository", "item": "https://gooseberryos.org/apt/" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Gooseberry OS home">
+        <img src="/assets/img/logo.svg" width="34" height="34" alt="">
+        <span class="wordmark">Gooseberry <span>OS</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="/#features">Features</a>
+        <a href="/#tour">Tour</a>
+        <a href="/#light">Lightweight</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/blog/">Blog</a>
+        <a href="/test-results.html">Test results</a>
+        <a class="gh" href="https://github.com/gooseberryos"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+        <a class="nav-cta" href="/#download">Download</a>
+        <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme">
+          <svg class="sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+          <svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section results-page">
+      <div class="wrap narrow">
+        <span class="eyebrow">Packages</span>
+        <h1>apt repository</h1>
+        <p class="section-lead">The signed package repository of Gooseberry OS, for Debian 13 “trixie” on 64-bit PCs
+        (amd64). Systems installed from Gooseberry OS 0.6 or later already use it; there is nothing to set up.</p>
+
+        <h2 id="setup">Add it to Debian 13</h2>
+        <p>These commands add the repository and install the Gooseberry desktop next to your current one. Then pick
+        the <strong>Gooseberry</strong> session at login.</p>
+<pre class="code"><code>sudo apt install curl
+sudo curl -fsSLo /usr/share/keyrings/gooseberry-archive-keyring.asc \
+  https://gooseberryos.org/apt/gooseberry-archive-keyring.asc
+printf '%s\n' 'Types: deb' 'URIs: https://gooseberryos.org/apt' \
+  'Suites: trixie' 'Components: main' \
+  'Signed-By: /usr/share/keyrings/gooseberry-archive-keyring.asc' \
+  | sudo tee /etc/apt/sources.list.d/gooseberry.sources
+sudo apt update
+sudo apt install gooseberry-desktop</code></pre>
+        <p>A few system-wide defaults change too. The <a href="/#install">download section</a> lists them under “What
+        else changes on the system”, with the command to remove everything.</p>
+
+        <h2 id="key">Signing key</h2>
+        <p>Fingerprint: <code class="fpr">1199 C23A D5B7 8F80 5390 7EA0 91F5 0419 C0C5 8D3F</code></p>
+        <p>To check the <a href="/apt/gooseberry-archive-keyring.asc">key file</a> after downloading it:</p>
+<pre class="code"><code>gpg --show-keys /usr/share/keyrings/gooseberry-archive-keyring.asc</code></pre>
+
+        <h2 id="details">Details</h2>
+        <ul class="spec">
+          <li><span>Address</span><span>https://gooseberryos.org/apt</span></li>
+          <li><span>Suite</span><span>trixie</span></li>
+          <li><span>Component</span><span>main</span></li>
+          <li><span>Architecture</span><span>amd64</span></li>
+          <li><span>Index files</span><span><a href="/apt/dists/trixie/InRelease">InRelease</a>, <a href="/apt/dists/trixie/main/binary-amd64/Packages">Packages</a></span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="about">
+        <a class="brand small" href="/">
+          <img src="/assets/img/logo.svg" width="28" height="28" alt="">
+          <span class="wordmark">Gooseberry <span>OS</span></span>
+        </a>
+        <p>A light, modern desktop on a Debian base. An independent project, not affiliated with or endorsed by Debian or SliTaz.</p>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="/#download">Download</a></li>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/feed.xml">RSS feed</a></li>
+          <li><a rel="me" href="https://bsky.app/profile/gooseberryos.org">Bluesky</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="/test-results.html">Test results</a></li>
+          <li><a href="/hardware.html">Hardware status</a></li>
+          <li><a href="/press.html">Press kit</a></li>
+          <li><a href="/apt/">apt repository</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Source</h2>
+        <ul>
+          <li><a href="https://github.com/gooseberryos">GitHub</a></li>
+          <li><a href="https://github.com/gooseberryos/gooseberry-live/issues">Report an issue</a></li>
+          <li><a href="https://lab.slitaz.org/cocon/">Cocon</a></li>
+        </ul>
+      </div>
+      <div class="legal">
+        <p>© 2026–2027 Gooseberry OS contributors. Also known as GooseberryOS.</p>
+        <p>Debian is a registered trademark owned by Software in the Public Interest, Inc.</p>
+        <p>Cantarell font: SIL Open Font License 1.1 (<a href="/assets/fonts/OFL.txt">license</a>).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>
