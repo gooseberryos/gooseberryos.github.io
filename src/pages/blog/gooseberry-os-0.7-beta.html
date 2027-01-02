@@ -8,9 +8,7 @@
   <title>Gooseberry OS 0.7 Beta: Software Update, keyboard layouts</title>
   <meta name="description" content="Gooseberry OS 0.7 Beta adds a Software Update app, automatic security updates, keyboard layouts and an overview that follows your fingers.">
   <link rel="canonical" href="https://gooseberryos.org/blog/gooseberry-os-0.7-beta.html">
-  <meta name="theme-color" content="#0c1013" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
-  <meta name="color-scheme" content="dark light">
+<!-- include:head-theme -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Gooseberry OS">
   <meta property="og:title" content="Gooseberry OS 0.7 Beta: Software Update, keyboard layouts">
@@ -29,24 +27,27 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gooseberryos.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://gooseberryos.org/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Gooseberry OS 0.7 Beta: Software Update, keyboard layouts", "item": "https://gooseberryos.org/blog/gooseberry-os-0.7-beta.html" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "Gooseberry OS 0.7 Beta: Software Update, keyboard layouts",
     "datePublished": "2027-01-01",
+    "dateModified": "2027-01-01",
+    "mainEntityOfPage": "https://gooseberryos.org/blog/gooseberry-os-0.7-beta.html",
     "image": "https://gooseberryos.org/assets/img/social.png",
     "url": "https://gooseberryos.org/blog/gooseberry-os-0.7-beta.html",
     "author": { "@type": "Organization", "name": "Gooseberry OS", "url": "https://gooseberryos.org/" },
     "publisher": { "@type": "Organization", "name": "Gooseberry OS", "url": "https://gooseberryos.org/" }
   }
-  </script>
-  <script>
-    (function () {
-      var r = document.documentElement;
-      r.classList.add('js');
-      try {
-        var t = localStorage.getItem('theme');
-        if (t === 'light' || t === 'dark') r.dataset.theme = t;
-      } catch (e) {}
-    })();
   </script>
 </head>
 <body>
@@ -57,7 +58,7 @@
   <main id="main">
     <article class="section post">
       <div class="wrap narrow">
-        <p class="post-meta"><a href="/blog/">Blog</a> · <time datetime="2027-01-01">1 January 2027</time> · <span class="tag">Beta release</span></p>
+        <p class="post-meta"><a href="/blog/">Blog</a> · <time datetime="2027-01-01">1 January 2027</time> <span class="tag">Beta release</span></p>
         <h1>Gooseberry OS 0.7 Beta: Software Update, keyboard layouts</h1>
         <p class="section-lead">Gooseberry OS gives you the familiar, GNOME-like way of working on a Debian 13 base, using about half of GNOME’s RAM. The second beta makes updates something you see and choose, adds keyboard layouts, and brings the overview and the keyboard shortcuts closer to GNOME.</p>
 

@@ -105,6 +105,18 @@ def main():
         t = p.title.strip()
         if not 10 <= len(t) <= 70:
             err(name, f"title length {len(t)} (want 10-70): {t!r}")
+        if p.meta.get("robots") != "noindex":
+            d = p.meta.get("description", "")
+            if not 70 <= len(d) <= 170:
+                err(name, f"meta description length {len(d)} (want 70-170)")
+            want = SITE + "/" + (name[:-len("index.html")] if name.endswith("index.html") else name)
+            if p.canonical != want:
+                err(name, f"canonical is {p.canonical!r}, want {want!r}")
+            for k in ("og:title", "og:description", "og:image", "og:image:alt", "og:url", "twitter:card"):
+                if not p.meta.get(k):
+                    err(name, f"missing meta {k}")
+            if not p.jsonld:
+                err(name, "missing JSON-LD")
         for img in p.imgs:
             if "alt" not in img:
                 err(name, f"<img src={img.get('src')!r}> has no alt")
@@ -133,16 +145,6 @@ def main():
 
     idx = parsed.get("index.html")
     if idx:
-        d = idx.meta.get("description", "")
-        if not 70 <= len(d) <= 170:
-            err("index.html", f"meta description length {len(d)} (want 70-170)")
-        if idx.canonical != SITE + "/":
-            err("index.html", f"canonical is {idx.canonical!r}")
-        for k in ("og:title", "og:description", "og:image", "og:url", "twitter:card"):
-            if not idx.meta.get(k):
-                err("index.html", f"missing meta {k}")
-        if not idx.jsonld:
-            err("index.html", "missing JSON-LD")
         img = idx.meta.get("og:image", "")
         if img.startswith(SITE) and not os.path.exists(os.path.join(ROOT, img[len(SITE):].lstrip("/"))):
             err("index.html", f"og:image file missing: {img}")

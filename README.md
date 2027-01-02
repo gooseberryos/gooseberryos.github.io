@@ -8,7 +8,7 @@ on every page via `assets/js/analytics.js`.
 
 ## Work on it
 
-The 6 main pages (everything but `404.html`) are generated from `src/pages/*.html` by
+All pages are generated from `src/pages/*.html` by
 `scripts/build.py`, which stitches in the shared bits from `src/includes/` (the Google tag,
 icon/font/CSS links, the header and the footer) wherever a page has an
 `<!-- include:name --> ` marker. **Edit the files under `src/`, not the generated HTML at the

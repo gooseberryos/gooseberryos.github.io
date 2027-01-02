@@ -47,7 +47,7 @@ echo "PASS  screenshots in $OUT/shots"
 echo "== HTML validation (vnu)"
 VNU="${VNU:-tests/vendor/vnu.jar}"
 if [ -f "$VNU" ] && command -v java >/dev/null; then
-	if java -jar "$VNU" --errors-only --skip-non-html index.html 404.html; then echo "PASS  vnu"
+	if java -jar "$VNU" --errors-only --skip-non-html *.html blog/*.html; then echo "PASS  vnu"
 	else echo "FAIL  vnu"; fail=1; fi
 elif [ "${STRICT:-0}" = 1 ]; then echo "FAIL  vnu.jar missing"; fail=1
 else echo "SKIP  vnu.jar not present (runs in CI)"; fi

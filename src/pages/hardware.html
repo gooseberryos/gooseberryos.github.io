@@ -5,29 +5,33 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hardware status — Gooseberry OS</title>
+  <title>Hardware compatibility and test reports — Gooseberry OS</title>
   <meta name="description" content="Gooseberry OS on real computers: hardware test reports for the 0.7 Beta, with what works and what does not. First computer: HP Laptop 15s-fq1xxx.">
   <link rel="canonical" href="https://gooseberryos.org/hardware.html">
-  <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
-  <meta name="color-scheme" content="dark light">
+<!-- include:head-theme -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gooseberry OS">
-  <meta property="og:title" content="Hardware status — Gooseberry OS">
+  <meta property="og:title" content="Hardware compatibility and test reports — Gooseberry OS">
   <meta property="og:description" content="Gooseberry OS on real computers: hardware test reports for the 0.7 Beta, with what works and what does not. First computer: HP Laptop 15s-fq1xxx.">
   <meta property="og:url" content="https://gooseberryos.org/hardware.html">
   <meta property="og:image" content="https://gooseberryos.org/assets/img/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Gooseberry OS logo, a green gooseberry, with the tagline: a light, modern desktop on a Debian base.">
   <meta name="twitter:card" content="summary_large_image">
 <!-- include:head-icons -->
+  <link rel="alternate" type="application/atom+xml" title="Gooseberry OS blog" href="/feed.xml">
 <!-- include:head-font -->
 <!-- include:head-css -->
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('theme');
-        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
-      } catch (e) {}
-    })();
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gooseberryos.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Hardware status", "item": "https://gooseberryos.org/hardware.html" }
+    ]
+  }
   </script>
 </head>
 <body>
@@ -38,6 +42,7 @@
   <main id="main">
     <section class="section results-page">
       <div class="wrap">
+        <span class="eyebrow">Real computers</span>
         <h1>Hardware status</h1>
         <p class="section-lead">The <a href="/test-results.html">automated tests</a> run in
         virtual machines. This page lists what real computers reported. Each report comes from
@@ -45,7 +50,7 @@
         and suspend, and asks the tester what they can see and hear.</p>
 
         <div class="verdict pass">
-          <p class="verdict-main">1 computer tested: works, with notes</p>
+          <p class="verdict-main">1 computer tested so far: works, with notes</p>
           <p class="fine">Last report 1 January 2027 · Gooseberry OS 0.7.0</p>
         </div>
 

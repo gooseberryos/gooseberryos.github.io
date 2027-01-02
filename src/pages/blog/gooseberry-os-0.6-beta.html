@@ -8,9 +8,7 @@
   <title>Gooseberry OS 0.6 Beta: Secure Boot, encryption, profiles</title>
   <meta name="description" content="Gooseberry OS 0.6 Beta boots with Secure Boot, encrypts the disk, and sets itself up for developers, office work, creators and gamers.">
   <link rel="canonical" href="https://gooseberryos.org/blog/gooseberry-os-0.6-beta.html">
-  <meta name="theme-color" content="#0c1013" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
-  <meta name="color-scheme" content="dark light">
+<!-- include:head-theme -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Gooseberry OS">
   <meta property="og:title" content="Gooseberry OS 0.6 Beta: Secure Boot, encryption, profiles">
@@ -29,24 +27,27 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gooseberryos.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://gooseberryos.org/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Gooseberry OS 0.6 Beta: Secure Boot, encryption, profiles", "item": "https://gooseberryos.org/blog/gooseberry-os-0.6-beta.html" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "Gooseberry OS 0.6 Beta: Secure Boot, encryption, profiles",
     "datePublished": "2026-12-17",
+    "dateModified": "2026-12-22",
+    "mainEntityOfPage": "https://gooseberryos.org/blog/gooseberry-os-0.6-beta.html",
     "image": "https://gooseberryos.org/assets/img/social.png",
     "url": "https://gooseberryos.org/blog/gooseberry-os-0.6-beta.html",
     "author": { "@type": "Organization", "name": "Gooseberry OS", "url": "https://gooseberryos.org/" },
     "publisher": { "@type": "Organization", "name": "Gooseberry OS", "url": "https://gooseberryos.org/" }
   }
-  </script>
-  <script>
-    (function () {
-      var r = document.documentElement;
-      r.classList.add('js');
-      try {
-        var t = localStorage.getItem('theme');
-        if (t === 'light' || t === 'dark') r.dataset.theme = t;
-      } catch (e) {}
-    })();
   </script>
 </head>
 <body>
@@ -57,15 +58,15 @@
   <main id="main">
     <article class="section post">
       <div class="wrap narrow">
-        <p class="post-meta"><a href="/blog/">Blog</a> · <time datetime="2026-12-17">17 December 2026</time> · <span class="tag">Beta release</span></p>
+        <p class="post-meta"><a href="/blog/">Blog</a> · <time datetime="2026-12-17">17 December 2026</time> <span class="tag">Beta release</span></p>
         <h1>Gooseberry OS 0.6 Beta: Secure Boot, encryption, profiles</h1>
+        <p class="download-box"><strong>A newer release is out: <a href="/blog/gooseberry-os-0.7-beta.html">Gooseberry OS 0.7 Beta</a>.</strong> For a new install, download that one instead of the 0.6.4 image below.</p>
         <p class="section-lead">Gooseberry OS gives you the familiar, GNOME-like way of working on a Debian 13 base, using about half of GNOME’s RAM. Eight days after the first alpha, it reaches beta with version 0.6.1: it now boots with Secure Boot on, encrypts the whole disk if you ask, keeps itself up to date from a signed repository, asks what you use the computer for so it can set itself up, and snaps windows to the screen edges as GNOME does. It already includes the fixes from its first test on a real laptop.</p>
 
         <div class="download-box">
           <p><a class="btn primary" href="https://github.com/gooseberryos/gooseberry-live/releases/download/v0.6.4/gooseberry-os-0.6.4-amd64.iso">Download the ISO (1.2 GB)</a>
           <a class="btn ghost" href="https://github.com/gooseberryos/gooseberry-live/releases/tag/v0.6.4">Release page</a></p>
           <p class="fine">gooseberry-os-0.6.4-amd64.iso · 64-bit PCs (amd64) · BIOS and UEFI, Secure Boot supported</p>
-          <p class="fine"><strong>A newer release is out: <a href="/blog/gooseberry-os-0.7-beta.html">Gooseberry OS 0.7 Beta</a>.</strong></p>
           <p class="fine">Updated 22 December 2026: the download is now 0.6.4, with less memory for Bluetooth and printing, a smoother start and its own name in the boot menu (<a href="#new-in-0.6.4">what is new</a>).</p>
           <p class="fine">SHA-256: <code class="fpr">c9af32286bfc5acaeda5827e4ef431e92818ca7f88ff836f7dc90b44467e98ab</code></p>
         </div>
@@ -79,7 +80,7 @@
         </figure>
 
         <h2 id="new-in-0.6.4">New in 0.6.4</h2>
-        <p>Released 22 December 2026. Installed systems get it through the usual update notification. The image passed all 335 checks of the install test (<a href="/test-results.html">results</a>).</p>
+        <p>Released 22 December 2026. Installed systems get it through the usual update notification. The image passed all 335 checks of the install test (<a href="/test-results.html#history">published runs</a>).</p>
         <ul>
           <li><strong>Less memory with common features.</strong> The desktop now answers Bluetooth pairing requests itself, on a small card, so Blueman’s 34 MiB applet no longer stays in memory; it starts with the Bluetooth window and quits with it. The print queue applet is gone, ModemManager starts only when a mobile modem is plugged in, and in virtual machines the graphics stack no longer loads its 3D driver for nothing. In a 3 GB virtual machine with Bluetooth and printing installed, the whole system uses 510 MiB after login instead of 573 MiB.</li>
           <li><strong>A smoother start.</strong> The boot logo fades in and breathes, a thin progress line glides instead of a bar that stalled, and the login screen fades in over the splash. The startup image carries only the graphics drivers the computer needs (65 MB instead of 94 MB), so encrypted systems ask for the passphrase sooner.</li>
@@ -171,7 +172,7 @@
         <p>Gooseberry OS packages Cocon for Debian, adds patches so it fits a Debian system and the GNOME-like flow, and brings its own theme and settings. Our thanks go to the SliTaz developers: without their work this release would not exist. Gooseberry OS is an independent project, not affiliated with or endorsed by SliTaz; please report problems in Gooseberry OS to us, not to SliTaz.</p>
 
         <h2>What “beta” means here</h2>
-        <p>Every build is tested automatically in virtual machines: the boot menu, the live session, a full install with Secure Boot firmware and an encrypted disk, then the installed system from first boot to shutdown. This release passed all 319 checks of that test, and the desktop checks also ran on a fresh Debian 13 system with the packages from our repository. The <a href="/test-results.html">test results page</a> shows each check with screenshots.</p>
+        <p>Every build is tested automatically in virtual machines: the boot menu, the live session, a full install with Secure Boot firmware and an encrypted disk, then the installed system from first boot to shutdown. This release passed all 319 checks of that test, and the desktop checks also ran on a fresh Debian 13 system with the packages from our repository. The <a href="/test-results.html">test results page</a> shows the checks and screenshots of the latest published run.</p>
         <p>Before the beta went out, it had its first test on a real computer, an HP laptop. That test found a handful of problems, all fixed in 0.6.1: the battery showed 101 or 102 % when full, the Wi-Fi regulatory database was missing, Build tools could fail to install while the system updated itself in the background, light pixels showed in the corners of maximized windows, and the boot menu text jumped when the selection moved. The <a href="/hardware.html">hardware status page</a> has the results.</p>
         <p>The features for 1.0 are in place. What the beta needs now is testing on real computers, which differ in graphics, Wi-Fi, sleep and touchpads in ways a virtual machine does not show. Keep a backup, and please tell us how it went.</p>
 

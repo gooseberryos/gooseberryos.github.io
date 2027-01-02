@@ -1,0 +1,14 @@
+  <meta name="theme-color" content="#0c1013" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
+  <meta name="color-scheme" content="dark light">
+  <script>
+    /* Apply the saved theme before first paint to avoid a flash. */
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') r.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>

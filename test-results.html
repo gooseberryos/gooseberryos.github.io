@@ -6,32 +6,49 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Test results — Gooseberry OS</title>
+  <title>Automated test results — Gooseberry OS</title>
   <meta name="description" content="Automated test results of Gooseberry OS 0.7.0: 445 of 446 checks passed on the live system, the installer and the installed system.">
   <link rel="canonical" href="https://gooseberryos.org/test-results.html">
-  <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0c1013" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
   <meta name="color-scheme" content="dark light">
+  <script>
+    /* Apply the saved theme before first paint to avoid a flash. */
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js');
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') r.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gooseberry OS">
-  <meta property="og:title" content="Test results — Gooseberry OS">
+  <meta property="og:title" content="Automated test results — Gooseberry OS">
   <meta property="og:description" content="Automated test results of Gooseberry OS 0.7.0: 445 of 446 checks passed on the live system, the installer and the installed system.">
   <meta property="og:url" content="https://gooseberryos.org/test-results.html">
   <meta property="og:image" content="https://gooseberryos.org/assets/img/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Gooseberry OS logo, a green gooseberry, with the tagline: a light, modern desktop on a Debian base.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="application/atom+xml" title="Gooseberry OS blog" href="/feed.xml">
   <link rel="preload" href="/assets/fonts/Cantarell-VF-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css">
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('theme');
-        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
-      } catch (e) {}
-    })();
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gooseberryos.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Test results", "item": "https://gooseberryos.org/test-results.html" }
+    ]
+  }
   </script>
 </head>
 <body>
@@ -67,17 +84,19 @@
   <main id="main">
     <section class="section results-page">
       <div class="wrap">
+        <span class="eyebrow">Tested in the open</span>
         <h1>Test results</h1>
         <p class="section-lead">Every Gooseberry OS image is tested automatically in a
         virtual machine (KVM): the boot menu, the live session, a full install with the
         installer, then the installed system from its first boot to logout. This page
-        shows the latest run, so you can follow the progress.</p>
+        shows the latest published run.</p>
 
         <div class="verdict fail">
-          <p class="verdict-main">1 of 446 checks failed</p>
+          <p class="verdict-main">445 of 446 checks passed, 1 failed</p>
           <p class="fine">1 January 2027, 11:41 IST · gooseberry-os-0.7.0-amd64.iso (1.2G)</p>
         </div>
 
+        <h2 class="sr-only">Summary</h2>
         <div class="cards stages">
           <div class="card stage pass">
             <h3>Live system and installer</h3>
@@ -97,7 +116,7 @@
           <li class="fail"><span class="badge">Fail</span><span>Installed system: boot: themed GRUB menu, no text up to the splash, no console or black frame before the greeter <span class="detail">3 black frames after the splash (allowed 1): frame-0175.png</span></span></li>
         </ul>
 
-        <h2 id="history">Recent runs</h2>
+        <h2 id="history">Published runs</h2>
         <div class="table-wrap">
           <table class="history">
             <thead><tr><th scope="col">Date</th><th scope="col">Version</th>
@@ -702,7 +721,7 @@
 
         <p class="gallery-note">The test scripts are in
         <a href="https://github.com/gooseberryos/gooseberry-tests">gooseberry-tests</a>. Gooseberry OS is in beta: a
-        failing check here is work in progress, not a release.</p>
+        release can have a failing check, and its release notes then say which.</p>
       </div>
     </section>
   </main>
@@ -714,22 +733,28 @@
           <img src="/assets/img/logo.svg" width="28" height="28" alt="">
           <span class="wordmark">Gooseberry <span>OS</span></span>
         </a>
-        <p>A light, modern desktop on Debian. An independent project, not affiliated with or endorsed by Debian or SliTaz.</p>
+        <p>A light, modern desktop on a Debian base. An independent project, not affiliated with or endorsed by Debian or SliTaz.</p>
       </div>
       <div>
-        <h3>Project</h3>
+        <h2>Project</h2>
         <ul>
           <li><a href="/#download">Download</a></li>
+          <li><a href="/#features">Features</a></li>
           <li><a href="/blog/">Blog</a></li>
-          <li><a href="/test-results.html">Test results</a></li>
-          <li><a href="/hardware.html">Hardware status</a></li>
-          <li><a href="/press.html">Press kit</a></li>
           <li><a href="/feed.xml">RSS feed</a></li>
-          <li><a rel="me" href="https://bsky.app/profile/did:plc:wldymlou32douoo6ddlchahl">Bluesky</a></li>
+          <li><a rel="me" href="https://bsky.app/profile/gooseberryos.org">Bluesky</a></li>
         </ul>
       </div>
       <div>
-        <h3>Source</h3>
+        <h2>Resources</h2>
+        <ul>
+          <li><a href="/test-results.html">Test results</a></li>
+          <li><a href="/hardware.html">Hardware status</a></li>
+          <li><a href="/press.html">Press kit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Source</h2>
         <ul>
           <li><a href="https://github.com/gooseberryos">GitHub</a></li>
           <li><a href="https://github.com/gooseberryos/gooseberry-live/issues">Report an issue</a></li>
@@ -737,7 +762,7 @@
         </ul>
       </div>
       <div class="legal">
-        <p>© 2026 Gooseberry OS contributors.</p>
+        <p>© 2026–2027 Gooseberry OS contributors. Also known as GooseberryOS.</p>
         <p>Debian is a registered trademark owned by Software in the Public Interest, Inc.</p>
         <p>Cantarell font: SIL Open Font License 1.1 (<a href="/assets/fonts/OFL.txt">license</a>).</p>
       </div>

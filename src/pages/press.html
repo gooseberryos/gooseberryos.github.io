@@ -5,29 +5,33 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Press kit — Gooseberry OS</title>
+  <title>Press kit: facts, screenshots and logos — Gooseberry OS</title>
   <meta name="description" content="Press kit for Gooseberry OS 0.7 Beta: facts, short and long descriptions, screenshots, logos and links for writers covering the light GNOME-style desktop on Debian 13.">
   <link rel="canonical" href="https://gooseberryos.org/press.html">
-  <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
-  <meta name="color-scheme" content="dark light">
+<!-- include:head-theme -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gooseberry OS">
-  <meta property="og:title" content="Press kit — Gooseberry OS">
+  <meta property="og:title" content="Press kit: facts, screenshots and logos — Gooseberry OS">
   <meta property="og:description" content="Facts, descriptions, screenshots and logos of Gooseberry OS 0.7 Beta, the light GNOME-style desktop on Debian 13.">
   <meta property="og:url" content="https://gooseberryos.org/press.html">
   <meta property="og:image" content="https://gooseberryos.org/assets/img/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Gooseberry OS logo, a green gooseberry, with the tagline: a light, modern desktop on a Debian base.">
   <meta name="twitter:card" content="summary_large_image">
 <!-- include:head-icons -->
+  <link rel="alternate" type="application/atom+xml" title="Gooseberry OS blog" href="/feed.xml">
 <!-- include:head-font -->
 <!-- include:head-css -->
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('theme');
-        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
-      } catch (e) {}
-    })();
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gooseberryos.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Press kit", "item": "https://gooseberryos.org/press.html" }
+    ]
+  }
   </script>
 </head>
 <body>
@@ -38,20 +42,21 @@
   <main id="main">
     <section class="section results-page">
       <div class="wrap">
+        <span class="eyebrow">For writers</span>
         <h1>Press kit</h1>
         <p class="section-lead">Everything you need to write about Gooseberry OS: the facts, two
-        descriptions you may copy, screenshots and logos. Every number on this page comes from
-        the project’s automated tests, which are public.</p>
+        descriptions you may copy, screenshots and logos. The memory figures
+        and test counts come from the project’s own scripts, which are public.</p>
 
         <p><strong>Not a GNOME spin.</strong> Gooseberry OS looks like GNOME on purpose, but its
         desktop is <a href="https://lab.slitaz.org/cocon/">Cocon</a>, the lightweight C and GTK 3
-        desktop of SliTaz GNU/Linux. It does not use GNOME Shell or Mutter; that is why it needs
-        about half of GNOME’s RAM.</p>
+        desktop of SliTaz GNU/Linux. It does not use GNOME Shell or Mutter, and needs about half
+        of GNOME’s RAM.</p>
 
         <h2 id="facts">Facts</h2>
         <ul class="spec">
-          <li><span>Name</span><span>Gooseberry OS</span></li>
-          <li><span>Current release</span><span>0.7 Beta, 1 January 2027</span></li>
+          <li><span>Name</span><span>Gooseberry OS (people also search for “GooseberryOS”)</span></li>
+          <li><span>Current release</span><span>0.7 Beta (0.7.0), 1 January 2027</span></li>
           <li><span>Base</span><span>Debian 13 “trixie”</span></li>
           <li><span>Desktop</span><span>Cocon (C and GTK 3), from SliTaz GNU/Linux</span></li>
           <li><span>RAM used, idle</span><span>483 MiB for the whole system, against 502 MiB with Xfce 4.20, 536 MiB with LXQt 2.1, 973 MiB with GNOME 48 and 1136 MiB with KDE Plasma 6.3 (<a href="/#light">how we measured</a>)</span></li>
@@ -82,8 +87,8 @@
         what the computer is for (development, office and study, creative work or gaming) and
         installs the matching apps after one password. The
         0.7 Beta adds a Software Update app, automatic security updates and keyboard layouts.</p>
-        <p>Every build is installed and checked in virtual machines by automated tests, and the
-        results are published. Gooseberry OS is an independent project, not affiliated with or
+        <p>Every release image is installed and checked in virtual machines by automated tests, and
+        the results are published. Gooseberry OS is an independent project, not affiliated with or
         endorsed by Debian or SliTaz.</p>
 
         <h2 id="new">New in 0.7</h2>
@@ -100,7 +105,7 @@
         </ul>
 
         <h2 id="screenshots">Screenshots</h2>
-        <p>Taken by the automated tests in a virtual machine, unedited. Click a picture for the
+        <p>Gooseberry OS 0.7, captured by a script in a virtual machine, unedited. Click a picture for the
         full-size PNG. You may use them to write about Gooseberry OS.</p>
         <div class="shots">
           <figure>
@@ -129,14 +134,14 @@
               <source srcset="/assets/img/shot-dark-1280.webp" type="image/webp">
               <img src="/assets/img/shot-dark-1280.png" width="1280" height="720" loading="lazy" alt="Dark mode: the Image Viewer showing the dark wallpaper and a terminal with fastfetch listing Gooseberry OS 0.7.1, the Cocon desktop and the dark theme.">
             </picture></a>
-            <figcaption>Dark style</figcaption>
+            <figcaption>Dark mode</figcaption>
           </figure>
           <figure>
             <a href="/assets/img/shot-light-1280.png"><picture>
               <source srcset="/assets/img/shot-light-1280.webp" type="image/webp">
               <img src="/assets/img/shot-light-1280.png" width="1280" height="720" loading="lazy" alt="Light mode: the Files window showing a Documents folder and the Text Editor showing a weekend trip plan, on a light green wallpaper.">
             </picture></a>
-            <figcaption>Light style</figcaption>
+            <figcaption>Light mode</figcaption>
           </figure>
           <figure>
             <a href="/assets/img/shot-browser-1280.png"><picture>
@@ -174,7 +179,7 @@
           <li><a href="/assets/img/icon-512.png">Logo, PNG, 512 × 512</a></li>
           <li><a href="/assets/img/social.png">Logo with name and tagline, PNG, 1200 × 630</a></li>
         </ul>
-        <p>Please don’t change the logo’s colors or shape. Write the name as “Gooseberry OS”.</p>
+        <p>Please don’t change the logo’s colours or shape. Write the name as “Gooseberry OS”.</p>
 
         <h2 id="coverage">Coverage</h2>
         <ul>
@@ -195,7 +200,7 @@
         <h2 id="links">Links</h2>
         <ul>
           <li><a href="/blog/gooseberry-os-0.7-beta.html">Release notes of the 0.7 Beta</a></li>
-          <li><a href="/test-results.html">Test results</a> of the release build, with screenshots of every step</li>
+          <li><a href="/test-results.html">Test results</a> of the release build, with screenshots</li>
           <li><a href="/hardware.html">Hardware status</a>: what real computers reported</li>
           <li><a href="https://github.com/gooseberryos">Source code on GitHub</a></li>
           <li><a href="https://lab.slitaz.org/cocon/">Cocon</a>, the desktop, by Christophe Lincoln and the SliTaz contributors</li>

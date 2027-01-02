@@ -5,16 +5,14 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Blog — Gooseberry OS</title>
-  <meta name="description" content="News and release announcements from Gooseberry OS, a light, modern desktop on a Debian 13 base with the Cocon desktop.">
+  <title>Blog: releases and news — Gooseberry OS</title>
+  <meta name="description" content="Release announcements and news from Gooseberry OS, the lightweight, Debian-based Linux distribution with the Cocon desktop.">
   <link rel="canonical" href="https://gooseberryos.org/blog/">
-  <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f7f9f6" media="(prefers-color-scheme: light)">
-  <meta name="color-scheme" content="dark light">
+<!-- include:head-theme -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gooseberry OS">
-  <meta property="og:title" content="Blog — Gooseberry OS">
-  <meta property="og:description" content="News and release announcements from Gooseberry OS.">
+  <meta property="og:title" content="Blog: releases and news — Gooseberry OS">
+  <meta property="og:description" content="Release announcements and news from Gooseberry OS, the lightweight, Debian-based Linux distribution with the Cocon desktop.">
   <meta property="og:url" content="https://gooseberryos.org/blog/">
   <meta property="og:image" content="https://gooseberryos.org/assets/img/social.png">
   <meta property="og:image:width" content="1200">
@@ -25,13 +23,15 @@
   <link rel="alternate" type="application/atom+xml" title="Gooseberry OS blog" href="/feed.xml">
 <!-- include:head-font -->
 <!-- include:head-css -->
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('theme');
-        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
-      } catch (e) {}
-    })();
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gooseberryos.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://gooseberryos.org/blog/" }
+    ]
+  }
   </script>
 </head>
 <body>
@@ -39,23 +39,24 @@
 <!-- include:header home="/" active="blog" -->
 
   <main id="main">
-    <section class="section">
+    <section class="section results-page">
       <div class="wrap narrow">
+        <span class="eyebrow">News</span>
         <h1>Blog</h1>
         <p class="section-lead">Release announcements and news from Gooseberry OS.</p>
         <ul class="post-list">
           <li>
-            <p class="post-meta"><time datetime="2027-01-01">1 January 2027</time> · <span class="tag">Beta release</span></p>
+            <p class="post-meta"><time datetime="2027-01-01">1 January 2027</time> <span class="tag">Beta release</span></p>
             <h2><a href="/blog/gooseberry-os-0.7-beta.html">Gooseberry OS 0.7 Beta: Software Update, keyboard layouts</a></h2>
             <p>The second beta lists updates in an app of their own, installs Debian’s security updates by itself, adds keyboard layouts, and has an overview that follows your fingers.</p>
           </li>
           <li>
-            <p class="post-meta"><time datetime="2026-12-17">17 December 2026</time> · <span class="tag">Beta release</span></p>
+            <p class="post-meta"><time datetime="2026-12-17">17 December 2026</time> <span class="tag">Beta release</span></p>
             <h2><a href="/blog/gooseberry-os-0.6-beta.html">Gooseberry OS 0.6 Beta: Secure Boot, encryption, profiles</a></h2>
             <p>The first beta boots with Secure Boot on, encrypts the disk, keeps itself up to date from a signed repository, and sets itself up for developers, office work, creators and gamers.</p>
           </li>
           <li>
-            <p class="post-meta"><time datetime="2026-12-09">9 December 2026</time> · <span class="tag">Alpha release</span></p>
+            <p class="post-meta"><time datetime="2026-12-09">9 December 2026</time> <span class="tag">Alpha release</span></p>
             <h2><a href="/blog/gooseberry-os-0.5.3-alpha.html">Gooseberry OS 0.5.3 Alpha: the first ISO</a></h2>
             <p>The first installable image: a live session and a graphical installer, on a Debian 13 base with the Cocon desktop. What is in it, how to try it, and the known issues.</p>
           </li>

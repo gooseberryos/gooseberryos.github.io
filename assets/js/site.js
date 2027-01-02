@@ -1,5 +1,5 @@
 /* Gooseberry OS website: theme toggle, mobile menu, screenshot tabs and
- * lightbox, reveal on scroll, copy buttons. No tracking, no cookies. */
+ * lightbox, reveal on scroll, copy buttons. Analytics are in analytics.js. */
 (function () {
   var root = document.documentElement;
   root.classList.add('js');
