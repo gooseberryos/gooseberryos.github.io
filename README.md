@@ -32,6 +32,7 @@ tests/check.sh                      # build, then run the checks
 - screenshots at 360, 768, 1280 and 1920 px in light and dark (`reports/shots/`)
 - the Nu HTML Checker, when `tests/vendor/vnu.jar` exists
 - Lighthouse on mobile and desktop, each category at least 95, when `npx` exists
+  (mobile runs three times; the run with the middle speed score counts)
 
 GitHub Actions (`.github/workflows/site.yml`) runs everything with `STRICT=1`, so a missing tool
 fails the run, and publishes to GitHub Pages only when all checks pass. In the repository

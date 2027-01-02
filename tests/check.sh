@@ -54,23 +54,17 @@ else echo "SKIP  vnu.jar not present (runs in CI)"; fi
 
 echo "== Lighthouse (performance, accessibility, best practices, SEO >= 95)"
 if command -v npx >/dev/null; then
+	# The mobile speed score swings with the load of the machine: mobile runs
+	# three times and the run with the middle performance score counts. One
+	# after the other, as parallel runs would slow each other down.
 	for preset in mobile desktop; do
-		flag=""; [ "$preset" = desktop ] && flag="--preset=desktop"
-		CHROME_PATH="$CHROME" npx --yes lighthouse@12 "$URL/" $flag --quiet --chrome-flags="--headless=new" \
-			--output=json --output-path="$OUT/lighthouse-$preset.json" >/dev/null 2>&1 || true
-		if [ -f "$OUT/lighthouse-$preset.json" ]; then
-			python3 - "$OUT/lighthouse-$preset.json" "$preset" <<'EOF' || fail=1
-import json, sys
-r = json.load(open(sys.argv[1]))
-bad = 0
-for k, c in r["categories"].items():
-    s = round((c["score"] or 0) * 100)
-    ok = s >= 95
-    bad |= not ok
-    print(("PASS " if ok else "FAIL ") + f" {sys.argv[2]} {c['title']}: {s}")
-sys.exit(1 if bad else 0)
-EOF
-		else echo "FAIL  lighthouse $preset did not run"; fail=1; fi
+		flag=""; runs="1 2 3"
+		[ "$preset" = desktop ] && { flag="--preset=desktop"; runs=1; }
+		for i in $runs; do
+			CHROME_PATH="$CHROME" npx --yes lighthouse@12 "$URL/" $flag --quiet --chrome-flags="--headless=new" \
+				--output=json --output-path="$OUT/lighthouse-$preset-$i.json" >/dev/null 2>&1 || true
+		done
+		python3 tests/lighthouse.py "$preset" $(for i in $runs; do echo "$OUT/lighthouse-$preset-$i.json"; done) || fail=1
 	done
 elif [ "${STRICT:-0}" = 1 ]; then echo "FAIL  npx missing"; fail=1
 else echo "SKIP  npx not available (runs in CI)"; fi
